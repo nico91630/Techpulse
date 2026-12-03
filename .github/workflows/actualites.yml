@@ -4,7 +4,8 @@ name: Actualites automatiques
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/30 * * * *'
+    - cron: '7,37 * * * *'
+    - cron: '19,49 * * * *'
 
 concurrency:
   group: techpulse-actualites-main
@@ -21,24 +22,53 @@ jobs:
       - name: Recuperer le depot
         uses: actions/checkout@v4
 
+      - name: Vérifier la fraîcheur pour le déclenchement de secours
+        id: freshness
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python - <<'PY'
+          import os, json, datetime
+          skip = False
+          if os.environ.get('EVENT_NAME') == 'schedule' and os.environ.get('SCHEDULE') == '19,49 * * * *':
+              try:
+                  stamp = json.load(open('articles.json'))['updated_at']
+                  age = (datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(stamp.replace('Z', '+00:00'))).total_seconds() / 60
+                  skip = 0 <= age < 90
+                  print(f'Dernière collecte : {age:.1f} minutes')
+              except (OSError, ValueError, KeyError, TypeError):
+                  pass
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'skip={str(skip).lower()}\n')
+          PY
+
       - name: Installer Python
+        if: steps.freshness.outputs.skip != 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Collecter les actualites
+        if: steps.freshness.outputs.skip != 'true'
         run: python collect.py
 
       - name: Installer l'extracteur de texte
+        if: steps.freshness.outputs.skip != 'true'
+        continue-on-error: true
         run: pip install 'trafilatura>=1.12,<3'
 
       - name: Résumés gratuits de secours
+        if: steps.freshness.outputs.skip != 'true'
         run: python scripts/free_summaries.py
 
       - name: Extraire et résumer les articles accessibles
+        if: steps.freshness.outputs.skip != 'true'
+        continue-on-error: true
         run: python scripts/full_article_summaries.py
 
       - name: Enregistrer les articles
+        if: steps.freshness.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
