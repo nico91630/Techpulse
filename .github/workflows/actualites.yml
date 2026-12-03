@@ -3,6 +3,10 @@ name: Actualites automatiques
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/actualites.yml'
   schedule:
     - cron: '7,37 * * * *'
     - cron: '19,49 * * * *'
