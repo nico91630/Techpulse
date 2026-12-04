@@ -371,6 +371,7 @@ if successful == 0:
 seen = set()
 seen_titles = set()
 recent_titles = []
+representatives = {}
 unique = []
 def title_fingerprint(value):
     words = re.findall(r"[a-z0-9]{3,}", normalize(value))
@@ -398,13 +399,16 @@ for article in sorted(
     key = article["url"].split("?")[0]
     fingerprint = title_fingerprint(article["title"])
     tokens = set(fingerprint.split())
-    near_duplicate = len(tokens) >= 6 and any(
-        category == article["category"] and
-        len(tokens & other) / max(1, len(tokens | other)) >= 0.85
-        for category, other in recent_titles
-    )
+    match = next((rep for category, other, rep in recent_titles if category == article["category"] and len(tokens) >= 6 and len(tokens & other) / max(1, len(tokens | other)) >= 0.85), None)
+    rep = representatives.get(fingerprint) or match
+    if rep is not None and key != rep["url"].split("?")[0]:
+        links = rep.setdefault("related_sources", [])
+        if article["source"] != rep["source"] and not any(x["url"] == article["url"] for x in links):
+            links.append({k: article[k] for k in ("title", "source", "url", "date")})
+    near_duplicate = match is not None
     if key not in seen and fingerprint not in seen_titles and not near_duplicate:
-        recent_titles.append((article["category"], tokens))
+        recent_titles.append((article["category"], tokens, article))
+        representatives[fingerprint] = article
         seen.add(key)
         seen_titles.add(fingerprint)
         if not article.get("image") and previous_images.get(key):
