@@ -116,6 +116,31 @@ SPECIALIZED_SEARCHES["Automatisme"] += [
     "site:abb.com instrumentation automation release",
     "site:rockwellautomation.com FactoryTalk release",
 ]
+SPECIALIZED_SEARCHES["Automatisme"] += [
+    "Sofrel S4W S550 firmware télégestion eau",
+    "WAGO PFC200 CODESYS structured text tutorial",
+    "Schneider Machine Expert Control Expert Modicon firmware",
+    "Panorama Suite Codra PCVue Topkapi SCADA version",
+    "Weintek EasyBuilder Pro cMT firmware release",
+    "Modbus RTU TCP diagnostic communication automate",
+    "OPC UA MQTT Sparkplug industrial gateway",
+    "automatisme station pompage eau potable régulation PID",
+    "instrumentation eau potable débit pression niveau radar",
+    "automatisation station épuration télégestion",
+    "simulateur automate PLC gratuit structured text",
+    "CODESYS PLC open source tools industrial automation",
+    "site:inductiveautomation.com Ignition release",
+    "site:vega.com Modbus radar level",
+    "site:endress.com water wastewater instrumentation",
+]
+# Independent technical feeds; failures remain visible in feed_health.
+DIRECT_INDUSTRY = {
+    "https://www.plcopen.org/news/rss.xml",
+    "https://www.controlglobal.com/rss",
+    "https://www.automation.com/en-us/rss",
+    "https://www.waterworld.com/rss",
+}
+FEEDS.extend(sorted(DIRECT_INDUSTRY))
 SPECIALIZED_FEEDS = {}
 for category, searches in SPECIALIZED_SEARCHES.items():
     for search in searches:
@@ -344,7 +369,7 @@ def collect_feed(url):
         request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 TechpulsePersonal/1.0", "Accept": "application/rss+xml, application/xml, text/xml, */*"})
         with urllib.request.urlopen(request, timeout=9) as response:
             raw = response.read(2_000_000)
-        forced = SPECIALIZED_FEEDS.get(url) or ("Automatisme" if urlparse(url).netloc in ("www.controleng.com", "www.automationworld.com", "www.industrialcyber.co") else None)
+        forced = SPECIALIZED_FEEDS.get(url) or ("Automatisme" if url in DIRECT_INDUSTRY else None) or ("Automatisme" if urlparse(url).netloc in ("www.controleng.com", "www.automationworld.com", "www.industrialcyber.co") else None)
         found = parse_feed(raw, urlparse(url).netloc.replace("www.", ""), forced)
         return url, found, None
     except Exception as error:
