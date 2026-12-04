@@ -10,6 +10,35 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from urllib.parse import urlparse
 import trafilatura
+import urllib.request
+import urllib.parse
+
+def french(text):
+    return len(re.findall(r"\b(?:le|la|les|des|une|dans|pour|avec|est|sont|sur|qui|que|cette|aux|leur|plus|par|du)\b", text.lower())) >= 4
+
+def translate(text):
+    if french(text):
+        return text
+    # Public MyMemory endpoint: best effort, no key, bounded requests.
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    translated = []
+    for part in parts:
+        if len(part.encode('utf-8')) > 500:
+            return None
+        try:
+            query = urllib.parse.urlencode({'q': part, 'langpair': 'en|fr'})
+            with urllib.request.urlopen('https://api.mymemory.translated.net/get?' + query, timeout=8) as response:
+                payload = json.load(response)
+            if str(payload.get('responseStatus')) != '200':
+                return None
+            value = payload.get('responseData', {}).get('translatedText', '')
+            if not value or 'MYMEMORY WARNING' in value.upper():
+                return None
+            translated.append(value)
+        except Exception:
+            return None
+    result = ' '.join(translated)
+    return result if french(result) else None
 
 FILE = Path("articles.json")
 data = json.loads(FILE.read_text(encoding="utf-8"))
@@ -65,6 +94,7 @@ def fetch(article):
         if not body or len(body) < 700:
             return None
         result = summary(body, article.get("title", ""))
+        result = translate(result) if result else None
         return (url, result) if result else None
     except Exception:
         return None
