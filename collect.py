@@ -32,6 +32,14 @@ FEEDS = [
     "https://www.clubic.com/feed/antivirus-securite-informatique/rss",
 ]
 
+# Sources directes complémentaires (disponibilité suivie par feed_health).
+FEEDS += [
+    "https://www.home-assistant.io/atom.xml",
+    "https://www.pv-magazine.fr/feed/",
+    "https://www.cert.ssi.gouv.fr/avis/feed/",
+    "https://www.cert.ssi.gouv.fr/alerte/feed/",
+]
+
 # Veille francophone sur les nouveautes industrielles et logiciels SCADA.
 SPECIALIZED_SEARCHES = {
     "Automatisme": [
@@ -91,6 +99,20 @@ SPECIALIZED_SEARCHES = {
         "nouveauté onduleur solaire photovoltaïque",
     ],
 }
+SPECIALIZED_SEARCHES["Automatisme"] += [
+    "site:codesys.com release security update",
+    "site:beckhoff.com TwinCAT nouveauté",
+    "site:siemens.com TIA Portal firmware update",
+    "site:se.com Modicon firmware security advisory",
+    "site:pcvue.com release SCADA",
+    "site:codra.net Panorama version",
+    "site:areal-topkapi.com Topkapi version",
+    "site:endress.com débitmètre instrumentation nouveauté",
+    "site:vega.com capteur radar niveau nouveauté",
+    "site:prominent.com pompe doseuse nouveauté",
+    "site:abb.com instrumentation automation release",
+    "site:rockwellautomation.com FactoryTalk release",
+]
 SPECIALIZED_FEEDS = {}
 for category, searches in SPECIALIZED_SEARCHES.items():
     for search in searches:
@@ -295,12 +317,15 @@ def parse_feed(raw, source, forced_category=None):
                 if candidate.startswith("http") and (tag.endswith("}thumbnail") or medium == "image" or kind.startswith("image/")):
                     image = candidate
                     break
+        publisher = get_text(entry, ["source"]) or source
+        if source == "news.google.com" and title.endswith(" - " + publisher):
+            title = title[:-(len(publisher) + 3)]
         results.append({
             "image": image,
             "title": title,
             "url": link,
             "category": forced_category or category_for(title, description),
-            "source": source,
+            "source": publisher,
             "date": date,
             "description": description
         })
@@ -345,6 +370,7 @@ if successful == 0:
 
 seen = set()
 seen_titles = set()
+recent_titles = []
 unique = []
 def title_fingerprint(value):
     words = re.findall(r"[a-z0-9]{3,}", normalize(value))
@@ -371,7 +397,14 @@ for article in sorted(
 ):
     key = article["url"].split("?")[0]
     fingerprint = title_fingerprint(article["title"])
-    if key not in seen and fingerprint not in seen_titles:
+    tokens = set(fingerprint.split())
+    near_duplicate = len(tokens) >= 6 and any(
+        category == article["category"] and
+        len(tokens & other) / max(1, len(tokens | other)) >= 0.85
+        for category, other in recent_titles
+    )
+    if key not in seen and fingerprint not in seen_titles and not near_duplicate:
+        recent_titles.append((article["category"], tokens))
         seen.add(key)
         seen_titles.add(fingerprint)
         if not article.get("image") and previous_images.get(key):
