@@ -35,7 +35,9 @@ def summary(text, title):
             continue
         common = sum(min(freq.get(w, 0), 6) for w in set(ws)) / math.sqrt(len(ws))
         focus = len(titlewords.intersection(ws)) / max(1, len(titlewords))
-        boilerplate = bool(re.search(r"abonnez-vous|newsletter|publicité|cookies|partagez|cliquez ici|lire aussi|copyright", sent, re.I))
+        boilerplate = bool(re.search(r"abonnez-vous|newsletter|publicité|cookies|partagez|cliquez ici|lire aussi|copyright|subscribe|sign up|affiliate links|read more|advertisement", sent, re.I))
+        if boilerplate:
+            continue
         ranked.append((common + 3 * focus + (2 if i < 6 else 0) - (12 if boilerplate else 0), i, sent))
     selected = []
     for _, i, sent in sorted(ranked, reverse=True):
@@ -43,13 +45,13 @@ def summary(text, title):
         if any(len(sw & set(words(other))) / max(1, min(len(sw), len(set(words(other))))) > .63 for _, other in selected):
             continue
         selected.append((i, sent))
-        if len(selected) == 3:
+        if len(selected) == 4:
             break
     selected.sort()
     result = " ".join(sent for _, sent in selected)
     if len(result) < 180:
         return None
-    return result[:850].rsplit(" ", 1)[0] + ("…" if len(result) > 850 else "")
+    return result if len(result) <= 850 else result[:850].rsplit(" ", 1)[0] + "…"
 def fetch(article):
     url = article.get("url", "")
     host = urlparse(url).hostname or ""
@@ -68,7 +70,8 @@ def fetch(article):
         return None
 # Priorité au contenu industriel et aux articles récents, maximum 15 par collecte.
 candidates = [a for a in articles if not a.get("full_summary") and not (a.get("url", "").startswith("https://news.google.com/"))]
-candidates.sort(key=lambda a: (a.get("category") not in ("Automatisme", "IA", "Cybersécurité"), -(len(a.get("description", "")) < 90), a.get("date", "")), reverse=False)
+candidates.sort(key=lambda a: a.get("date", ""), reverse=True)
+candidates.sort(key=lambda a: (a.get("category") not in ("Automatisme", "Industrie 4.0", "IA", "Cybersécurité"), len(a.get("description", "")) >= 90))
 candidates = candidates[:15]
 results = {}
 with ThreadPoolExecutor(max_workers=4) as pool:
