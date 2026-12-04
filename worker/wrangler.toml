@@ -4,3 +4,7 @@ compatibility_date = "2026-11-01"
 
 [triggers]
 crons = ["*/30 * * * *"]
+
+[[kv_namespaces]]
+binding = "COOLDOWN"
+id = "8e2ed0c75960408e80e02cd0cafa0f4f"
