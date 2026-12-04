@@ -35,6 +35,9 @@ FEEDS = [
 # Sources directes complémentaires (disponibilité suivie par feed_health).
 FEEDS += [
     "https://www.home-assistant.io/atom.xml",
+    "https://www.controleng.com/feed/",
+    "https://www.automationworld.com/rss.xml",
+    "https://www.industrialcyber.co/feed/",
     "https://www.pv-magazine.fr/feed/",
     "https://www.cert.ssi.gouv.fr/avis/feed/",
     "https://www.cert.ssi.gouv.fr/alerte/feed/",
@@ -341,7 +344,8 @@ def collect_feed(url):
         request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 TechpulsePersonal/1.0", "Accept": "application/rss+xml, application/xml, text/xml, */*"})
         with urllib.request.urlopen(request, timeout=9) as response:
             raw = response.read(2_000_000)
-        found = parse_feed(raw, urlparse(url).netloc.replace("www.", ""), SPECIALIZED_FEEDS.get(url))
+        forced = SPECIALIZED_FEEDS.get(url) or ("Automatisme" if urlparse(url).netloc in ("www.controleng.com", "www.automationworld.com", "www.industrialcyber.co") else None)
+        found = parse_feed(raw, urlparse(url).netloc.replace("www.", ""), forced)
         return url, found, None
     except Exception as error:
         return url, [], str(error)[:150]
@@ -418,6 +422,26 @@ for article in sorted(
         if previous_full_summaries.get(key):
             article["full_summary"] = previous_full_summaries[key]
         unique.append(article)
+
+# Preserve recent industrial coverage during specialized-feed outages.
+if path.exists():
+    try:
+        old = json.loads(path.read_text(encoding="utf-8")).get("articles", [])
+        cutoff = datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=30)
+        current_industry = sum(a["category"] in ("Automatisme", "Industrie 4.0") for a in unique)
+        if current_industry < 30:
+            for a in old:
+                if a.get("category") not in ("Automatisme", "Industrie 4.0"):
+                    continue
+                key = a.get("url", "").split("?")[0]
+                fp = title_fingerprint(a.get("title", ""))
+                if key and key not in seen and fp not in seen_titles and datetime.datetime.fromisoformat(parse_date(a.get("date", ""))) >= cutoff:
+                    unique.append(a)
+                    seen.add(key)
+                    seen_titles.add(fp)
+            print("Couverture industrielle conservée:", sum(a["category"] in ("Automatisme", "Industrie 4.0") for a in unique))
+    except (OSError, ValueError, TypeError):
+        pass
 
 # Protect the public feed against an abnormally degraded collection.
 if path.exists():
