@@ -1,8 +1,8 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 102,
-    "failed": 14,
+    "successful": 100,
+    "failed": 16,
     "sources": [
       {
         "source": "numerama.com",
@@ -10,9 +10,29 @@
         "articles": 15
       },
       {
-        "source": "journaldugeek.com",
+        "source": "frandroid.com",
+        "ok": true,
+        "articles": 15
+      },
+      {
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
+      },
+      {
+        "source": "01net.com",
         "ok": true,
         "articles": 30
+      },
+      {
+        "source": "usinenouvelle.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "actuia.com",
+        "ok": true,
+        "articles": 15
       },
       {
         "source": "maddyness.com",
@@ -25,34 +45,14 @@
         "articles": 15
       },
       {
-        "source": "frandroid.com",
-        "ok": true,
-        "articles": 15
-      },
-      {
-        "source": "clubic.com",
-        "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "usinenouvelle.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "01net.com",
-        "ok": true,
-        "articles": 30
-      },
-      {
-        "source": "actuia.com",
-        "ok": true,
-        "articles": 15
-      },
-      {
         "source": "lesnumeriques.com",
         "ok": true,
         "articles": 9
+      },
+      {
+        "source": "journaldugeek.com",
+        "ok": true,
+        "articles": 30
       },
       {
         "source": "controleng.com",
@@ -60,9 +60,9 @@
         "articles": 0
       },
       {
-        "source": "01net.com",
+        "source": "lesnumeriques.com",
         "ok": true,
-        "articles": 30
+        "articles": 40
       },
       {
         "source": "blogdumoderateur.com",
@@ -75,9 +75,9 @@
         "articles": 20
       },
       {
-        "source": "lesnumeriques.com",
+        "source": "clubic.com",
         "ok": true,
-        "articles": 40
+        "articles": 50
       },
       {
         "source": "automationworld.com",
@@ -85,9 +85,9 @@
         "articles": 0
       },
       {
-        "source": "clubic.com",
+        "source": "01net.com",
         "ok": true,
-        "articles": 50
+        "articles": 30
       },
       {
         "source": "neozone.org",
@@ -101,6 +101,11 @@
       },
       {
         "source": "controlglobal.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "lembarque.com",
         "ok": false,
         "articles": 0
       },
@@ -120,11 +125,6 @@
         "articles": 40
       },
       {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
         "source": "cert.ssi.gouv.fr",
         "ok": true,
         "articles": 40
@@ -135,28 +135,28 @@
         "articles": 0
       },
       {
-        "source": "lembarque.com",
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
         "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 0
       },
       {
@@ -167,12 +167,17 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 2
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 2
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
       },
       {
         "source": "news.google.com",
@@ -187,12 +192,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 1
       },
       {
         "source": "news.google.com",
@@ -212,11 +212,6 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 0
       },
       {
@@ -236,18 +231,18 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 4
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 14
       },
       {
         "source": "news.google.com",
@@ -257,12 +252,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 14
-      },
-      {
-        "source": "plcopen.org",
-        "ok": false,
-        "articles": 0
+        "articles": 4
       },
       {
         "source": "news.google.com",
@@ -272,7 +262,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 7
+        "articles": 0
+      },
+      {
+        "source": "plcopen.org",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -287,12 +282,22 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 7
       },
       {
         "source": "news.google.com",
         "ok": true,
         "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -317,41 +322,11 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 1
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
         "articles": 0
       },
       {
@@ -401,7 +376,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -467,7 +442,22 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 3
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -482,7 +472,17 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 23
+        "articles": 3
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 7
       },
       {
         "source": "news.google.com",
@@ -492,7 +492,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 23
       },
       {
         "source": "news.google.com",
@@ -502,7 +507,37 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 26
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 10
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 2
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -517,47 +552,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 74
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 66
       },
       {
         "source": "news.google.com",
@@ -568,6 +563,11 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 6
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 66
       },
       {
         "source": "news.google.com",
@@ -586,8 +586,8 @@
       }
     ]
   },
-  "updated_at": "2026-12-08T03:01:25.693837+00:00",
-  "successful_feeds": 102,
+  "updated_at": "2026-12-08T03:31:24.395045+00:00",
+  "successful_feeds": 100,
   "articles": [
     {
       "image": "",
@@ -702,6 +702,15 @@
     },
     {
       "image": "",
+      "title": "E1.2C 1600 Ekip Dip LSI 3p F F",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUJDb1JCdFZvZWlEX3dLS2VpX0JXVS1RY3FhWUVQM1gzZ0xlb2VPdC1kVFFTZUFxbDBXUVZ6aTR0eHJyZDlRNzB0MzdwX3EwRkZHRkhaZ2F0dlFCOUZCYTM0N2VTWUtqUW8zMEVNcEwtcnZmU2Q1YkxFMkh0djI3RnpPVkM?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-05T16:14:12+00:00",
+      "description": "E1.2C 1600 Ekip Dip LSI 3p F F ABB"
+    },
+    {
+      "image": "",
       "title": "« Trois mondes qui avaient du mal à se parler » : entre la Mayenne et la Sarthe, élus et industriels avancent désormais ensemble",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNYVVCOXJkNnE4SEM5V052YV80RVc3MTNCUHFUWnZha0xBcmpJTXhBYWVtTlpyd3pTRjlGZ3YxazMxSlk3MnhPTkdaVGFGSWo3azdYQ3FLNVFiODhzRUphLXRzcWNEaGdVSEpGTVRWc0xoeE4zbkcwQ3hVUDQ4bzM2dS14NDZlamZNS3RyTVNpTWkwMlZ4dlFGYnJYOW9ZYy1mLTRraV81OVdTZnNxQ1hQajRsRG1YLVNMZkUwM2pzYmVnNnhhY2xZYkNWNTRydVRfZ0VVS0F5TnYwOFE1ZUJzYWZDRlRsY1REV2Z2RGhZRmU3SXBXMmVzbU5KVXkwM2o2b1lLR2hFcC1NcXpXeU9ldmNoRzI4Ti1ZYkxyLWhwWE5IdVM5VkFwQXB3?oc=5",
       "category": "Automatisme",
@@ -802,6 +811,15 @@
       "source": "Siemens SiePortal",
       "date": "2026-12-04T09:55:39+00:00",
       "description": "6ES7134-6JF00-2CA1 Siemens SiePortal"
+    },
+    {
+      "image": "",
+      "title": "PMA/A1.1-885",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCalB3ZXJKckhvSXg0SVdxeTU4Z1JKR3YxRXV5ZWdmRDFfMnJxTExfbXV6WEFTTWoxWUJMcVJOa3NBamVpOW02RlI4S083TktPOTM4d00zRkhManc?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-04T09:02:28+00:00",
+      "description": "PMA/A1.1-885 ABB"
     },
     {
       "image": "",
@@ -933,6 +951,15 @@
     },
     {
       "image": "",
+      "title": "Enact Intelligence lève 30 millions pour le toucher robotique",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ0JBMnYyZHJSSjlxNW5FeUZCMXhmcV9ZaU1Vb3RheTBqWG9aNFBXS3NUSkttMFhwTDN2cjhzYkpSVGkyQmdoam5oRjJPMVlYeTJPRElDMUwxcnh4blhNSm83SU9tNC1VQ2ZSa0RGRVVSY2dHN0ZNb2VWbmhFV0FvQUpFek1jZm1mQXFUYjcwTzlaZmhyOVhN?oc=5",
+      "category": "Automatisme",
+      "source": "Brief IA",
+      "date": "2026-11-30T14:23:14+00:00",
+      "description": "Enact Intelligence lève 30 millions pour le toucher robotique Brief IA"
+    },
+    {
+      "image": "",
       "title": "UBTECH dévoile Walker S3, son nouveau robot humanoïde industriel",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU0Rjd3dkbi0yYkY1UUtZcDV4eFkwSzRwdWVPT2ZUZE5wdGlSRXJEeDZyWk5GTHZoSGdpOGxfYjRJMmlaWEtkTi03ZGoteU5DNldrZU04MHBmMVliTGdEaEpwUjRUaW0xRGFrSmFTc19ZQ0MzSUZYQkVjc2dfQTdHN2tEb3B3ell1cjJqaHpRdF9ZUklFOUc0SWxB?oc=5",
       "category": "Automatisme",
@@ -996,6 +1023,24 @@
     },
     {
       "image": "",
+      "title": "Volvo embauche des robots !",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWRNWjJkc3IwNV93YmNqUDc0SmNCWGROcXVpeFU1TF8zUFQyMzhJOUlna1B1dV9xXzlEY3BRSGZNNTVtdTd3cDlpQVhXbThlTk1iOFMzTnF2cXFoNzd2Xy1sbU5RRHdhSHdHU2YtM0gtRkxqTXAtdWZ4THIwc3czUGlablJ2dXJmVVAybzVEdnJfZGM?oc=5",
+      "category": "Automatisme",
+      "source": "20 Minutes",
+      "date": "2026-11-27T08:00:00+00:00",
+      "description": "Volvo embauche des robots ! 20 Minutes"
+    },
+    {
+      "image": "",
+      "title": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0JqTGdwOFk1U2pHMHFQMEpZcURJTEgzSTl5ek1EbmRJMGVTUVItTk9qd2lMc1hfN3FOcVJCSFlCTXZjLUllOThPZkYyb210bWNxb2gyOTRLOEwxcFhvaFFVbXV2UDRTY2hXZWRtdkxIZUdXZzlrRDVORDlmR2JXOFdUdjkwSzlGZmgyOExaZTUyNFRfdWM0UkRpLVpNZHBkeFVIbktMX29WemREV3VmajFuVnZSU3RXSmI3aGh0X0ZqcVA1MEdEX3F3OU9naGNVNVE?oc=5",
+      "category": "Automatisme",
+      "source": "Presse-citron",
+      "date": "2026-11-26T15:10:58+00:00",
+      "description": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique Presse-citron"
+    },
+    {
+      "image": "",
       "title": "Omron Ventures investit dans Salvador Technologies",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd193andPOUxRRHBtZ183WHFCWm4zRS1BclZlV0tIeVc3a210VFJlSTlaUFNwY2VnMW55Vk9JNTlZUXoyNG5vcWIyQ0hnTUdyNVhEa2I1Z1l5SVFqNG1mM0d2T3NWbjJ2V3pEc243d0dNZlU1TlRWNmk2ZE5xOEIyWFh0THdVd0VjNUNQWkRPT2VFenltMDlPSXdHR2tDVTkwR0c4?oc=5",
       "category": "Automatisme",
@@ -1014,6 +1059,15 @@
     },
     {
       "image": "",
+      "title": "Volvo forme des robots humanoïdes AEON dans son usine belge de Gand : après BMW, un deuxième constructeur européen s'y met",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRDVNcWZFQlV4UzhrSE5zM18ydlFXSGFkNjVUbnBBeWRwbnNIdy1CZzB5YXNnX194cGZ6QXVvTFVJZ1JaLTBKeHR3TnJhRm5XdExCeUFjMndPRWJ5ZzVfalRycGNteHhIR0E4aHlEaFRBa0tMU0RGUENWSTBMeFkzRWo5NEZfV2NJM0xkWDU1MnJFem1yMUVIS1BVVlMtTUJOUGQyUDJsRnpkV1UtOUxtaVB3OWwyajVrRlRmTG0zRE1ZMEhkOFpVUG01QkU0X3ZNVExCSEZ2ZmVrUEloendDX1h3Z1k1blNWNE1WY2RBYWlMSUhtT0ZHc1l3?oc=5",
+      "category": "Automatisme",
+      "source": "Frandroid",
+      "date": "2026-11-26T08:00:00+00:00",
+      "description": "Volvo forme des robots humanoïdes AEON dans son usine belge de Gand : après BMW, un deuxième constructeur européen s'y met Frandroid"
+    },
+    {
+      "image": "",
       "title": "SEPEM Industries Grenoble : les lauréats aux Trophées",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnQ1Rm1fd3Nqc0NhUXc0bVhyOVZ6Wi15cnFqQmFhcmFnc1RWOXFtSno4Z2pEZ0t1dlRmSDZuUDVlVHlTMDF2WUtyTi1XMGdKZVNGcHNzSWM1V3NieXhYdVQ5M05sdzdkUHRDMGxIOF9Tck1mNEdzUHJnVTA4NVNZNG5aMzZBV184RzZNc3Q4OW0?oc=5",
       "category": "Automatisme",
@@ -1023,21 +1077,21 @@
     },
     {
       "image": "",
-      "title": "Wi-care 300 : I-care connecte les capteurs industriels",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSzNLLVp6dWVVWkxLTkx4bDc1dlAwOU1sVU5vZEFiNDRTQ3FrMUgzOVNWVUtfOE9ncHg4bXZWYmozTmF2UWkxbEdRc1FwX3oxOGt1d3B2SnJUYVFRZXdGaGc4UlJjMWdndU9sV1BuQUkwNHY5YmZWOFJ5ZFcxM0pINmhhZWRiNWQ2dkI2VUVZSVpva3dHcjZ1VjhHZTY?oc=5",
-      "category": "Automatisme",
-      "source": "Planet Sans Fil",
-      "date": "2026-11-25T08:00:00+00:00",
-      "description": "Wi-care 300 : I-care connecte les capteurs industriels Planet Sans Fil"
-    },
-    {
-      "image": "",
       "title": "Taille, part et prévisions de croissance du marché des robots humanoïdes 2034",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzd1hjUVZjWXplLWphRjVGMG1KNU5jUTEzWmdSMHlNYUM3NGt4cmtEWW8xTHc3VlJGZk8yeF9BdkpYMV9uV1ZkNGw5SFZ2NXRCX3dMdnU4dEI4cDNJdDhvZkR4cTRZN25wc0RTN2hLNURpMVFfTG5TZ19oMWQ?oc=5",
       "category": "Automatisme",
       "source": "Fortune Business Insights",
       "date": "2026-11-25T08:00:00+00:00",
       "description": "Taille, part et prévisions de croissance du marché des robots humanoïdes 2034 Fortune Business Insights"
+    },
+    {
+      "image": "",
+      "title": "Wi-care 300 : I-care connecte les capteurs industriels",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSzNLLVp6dWVVWkxLTkx4bDc1dlAwOU1sVU5vZEFiNDRTQ3FrMUgzOVNWVUtfOE9ncHg4bXZWYmozTmF2UWkxbEdRc1FwX3oxOGt1d3B2SnJUYVFRZXdGaGc4UlJjMWdndU9sV1BuQUkwNHY5YmZWOFJ5ZFcxM0pINmhhZWRiNWQ2dkI2VUVZSVpva3dHcjZ1VjhHZTY?oc=5",
+      "category": "Automatisme",
+      "source": "Planet Sans Fil",
+      "date": "2026-11-25T08:00:00+00:00",
+      "description": "Wi-care 300 : I-care connecte les capteurs industriels Planet Sans Fil"
     },
     {
       "image": "",
@@ -1083,6 +1137,15 @@
       "source": "InformatiqueNews",
       "date": "2026-11-23T14:30:00+00:00",
       "description": "Le robot industriel commence à se programmer comme un agent logiciel, par modèle et par API InformatiqueNews"
+    },
+    {
+      "image": "",
+      "title": "Robots humanoïdes et domestiques : toute l’actualité",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wbElNUVhUX3k4WktTYWUxQ0UtUXF1T1JFVmxFOGtLckVIcU9wdDM1SmlVUkFXdHpUVm94QnhjOEZjVVJZSW5vTERJVUliOW9IRDNQOVlSdmNjQQ?oc=5",
+      "category": "Automatisme",
+      "source": "LaboMaison",
+      "date": "2026-11-23T08:00:00+00:00",
+      "description": "Robots humanoïdes et domestiques : toute l’actualité LaboMaison"
     },
     {
       "image": "",
@@ -1204,12 +1267,12 @@
     },
     {
       "image": "",
-      "title": "Décarbonation et numérique : des leviers pour séduire les talents industriels",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGtxS1lSdm02NTB4UXotZWVWMHpHZnA4Mnc3V3R2WDM0YUl5UWNOd3pScWRUSnBlYWM2azRKYUxfSjhwS0xKQTlFbkpQR3QxSjZpUDBRUnQwUXpNZmQzMHhaS3VSaFVOVktwbTRyUVlUVlo2MWJIS042YmQ0OXMyNEttVjJMZFYtRzJremNMRUNIamJQQld5ZUZ1cFRhaFVBbnhobUN0V0k3SlJuUV9ONEhOU0ZZcnVFQ0JkNkRaNA?oc=5",
+      "title": "La start-up tricolore Genesis AI lève 500 millions de dollars pour accélérer dans la robotique humanoïde",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNHFQSWhOUGl5WThFSWV3X0JfdW9mbEJxdGptcXIwMkJmV3pBVFZqZ01sN3dQMWtCMzlFNHlVZU9tTHRwTWhEVmtibU9xUWFBUjlGQ1J1aEJDRnZIeTlfMmhrcDdib3EtazJTSkROTEROamJEYnhERUtZMjdTVEZvdnF4QS1yT1dXcUs4aklVaTVJOXVEQW5YX2VBZzNCNTJiSVFiTENNVUt3c0x0b1FwVXU2V0NZVk9vZzlFakRSNVFRSjVSVVk3dzAwbzlycm5OdWNmWkl0SnNwclVkdmZQRXJpcmVzbFpWTmhSN1FvbTZOX2l1Qmp3d0JocnNodkExMHdqUy1OWFJyanNlVXBFZmdRQXVSY1lYUzZsS2g4Y29FOW1XUXRmd0xldmt3WXc?oc=5",
       "category": "Automatisme",
-      "source": "Les Echos",
+      "source": "L'Usine Digitale",
       "date": "2026-11-17T08:00:00+00:00",
-      "description": "Décarbonation et numérique : des leviers pour séduire les talents industriels Les Echos"
+      "description": "La start-up tricolore Genesis AI lève 500 millions de dollars pour accélérer dans la robotique humanoïde L'Usine Digitale"
     },
     {
       "image": "",
@@ -1222,12 +1285,21 @@
     },
     {
       "image": "",
-      "title": "La start-up tricolore Genesis AI lève 500 millions de dollars pour accélérer dans la robotique humanoïde",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNHFQSWhOUGl5WThFSWV3X0JfdW9mbEJxdGptcXIwMkJmV3pBVFZqZ01sN3dQMWtCMzlFNHlVZU9tTHRwTWhEVmtibU9xUWFBUjlGQ1J1aEJDRnZIeTlfMmhrcDdib3EtazJTSkROTEROamJEYnhERUtZMjdTVEZvdnF4QS1yT1dXcUs4aklVaTVJOXVEQW5YX2VBZzNCNTJiSVFiTENNVUt3c0x0b1FwVXU2V0NZVk9vZzlFakRSNVFRSjVSVVk3dzAwbzlycm5OdWNmWkl0SnNwclVkdmZQRXJpcmVzbFpWTmhSN1FvbTZOX2l1Qmp3d0JocnNodkExMHdqUy1OWFJyanNlVXBFZmdRQXVSY1lYUzZsS2g4Y29FOW1XUXRmd0xldmt3WXc?oc=5",
+      "title": "Décarbonation et numérique : des leviers pour séduire les talents industriels",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGtxS1lSdm02NTB4UXotZWVWMHpHZnA4Mnc3V3R2WDM0YUl5UWNOd3pScWRUSnBlYWM2azRKYUxfSjhwS0xKQTlFbkpQR3QxSjZpUDBRUnQwUXpNZmQzMHhaS3VSaFVOVktwbTRyUVlUVlo2MWJIS042YmQ0OXMyNEttVjJMZFYtRzJremNMRUNIamJQQld5ZUZ1cFRhaFVBbnhobUN0V0k3SlJuUV9ONEhOU0ZZcnVFQ0JkNkRaNA?oc=5",
       "category": "Automatisme",
-      "source": "L'Usine Digitale",
+      "source": "Les Echos",
       "date": "2026-11-17T08:00:00+00:00",
-      "description": "La start-up tricolore Genesis AI lève 500 millions de dollars pour accélérer dans la robotique humanoïde L'Usine Digitale"
+      "description": "Décarbonation et numérique : des leviers pour séduire les talents industriels Les Echos"
+    },
+    {
+      "image": "",
+      "title": "Chez Novares, un robot humanoïde apprend sa tâche en onze minutes sur la ligne",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZXUwTkt4QThjdXBwOFFWaDlQc3ZLbjRfNHZuNmQzSGh0alZ1blI5Tl9pY2NvTHBldHpaakhWZFBOVGItdXFqanpfdEh5REFRZFQwX0JSYUVtMVJfd1FWeHZaaEExQ0cyZU9BTGpJZTRwTWl0LTRQVTJiTWRydDJLb3FtY2NRN0NoTkNDckVYSVRkazBTWjdhLS1KeUVycENrU0s4RnF0d3BlbVd1dUI4UQ?oc=5",
+      "category": "Automatisme",
+      "source": "ActuIA",
+      "date": "2026-11-17T08:00:00+00:00",
+      "description": "Chez Novares, un robot humanoïde apprend sa tâche en onze minutes sur la ligne ActuIA"
     },
     {
       "image": "",
@@ -1240,21 +1312,21 @@
     },
     {
       "image": "",
+      "title": "GENERA 2026: Meet PcVue at our booth | 24-26 Nov",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3SjNuV0JHUFdNVkFJQ1h2SUVIRzhURWtzQzdDLU9XdWlZdEoxVmhNTTJ0eWlwdmREQy0tN3E1WVRhRWNmR1RGc29ZNnREVG1ENGp4REZVeUQ5ZlFyZDF5MWl0RXZJWmU5Z2ZpNklBSDJPR1hPemNubGlIMkRidw?oc=5",
+      "category": "Automatisme",
+      "source": "PcVue",
+      "date": "2026-11-16T17:25:08+00:00",
+      "description": "GENERA 2026: Meet PcVue at our booth | 24-26 Nov PcVue"
+    },
+    {
+      "image": "",
       "title": "WEBINAR : Comment archiver, traiter et mettre à disposition vos données ?",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXN2Ui15ZE1YMTB3RHA5Snd1Z29xeUI4UWZFMWpSbmI0ajZWVVU1ZDRKMEFZa2dZSV9XODlwTGxMdE9TUzJ0QkJONEZpS3RBeUdRbGJFdWVYT0FSbXAyTVVqZk9YTEEzd1VtZnkwNFMyUlhmM0NKTTMxNkh4SE5Lcmx3V05SZ3lRanV0aHFYN28wTFBnRHYxTHZ6Z3lhTkZLekplQndjVzV4bHNqRm95bl9jUEg4RTJwa016TTFR?oc=5",
       "category": "Automatisme",
       "source": "areal-topkapi.com",
       "date": "2026-11-16T08:00:00+00:00",
       "description": "WEBINAR : Comment archiver, traiter et mettre à disposition vos données ? areal-topkapi.com"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-16T08:00:00+00:00",
-      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1300,6 +1372,15 @@
       "source": "Fortune Business Insights",
       "date": "2026-11-16T08:00:00+00:00",
       "description": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034] Fortune Business Insights"
+    },
+    {
+      "image": "",
+      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-11-16T08:00:00+00:00",
+      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1375,6 +1456,15 @@
     },
     {
       "image": "",
+      "title": "Apprendre une tâche à un robot en cinq démonstrations et sans téléopération : Nvidia change de braquet avec son modèle de fondation GR00T 2",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNS3ZhQlFPTnU2dGc1VXhxaUd0UHo0ZTNCUkwyTlVNbzNwRml6RnJVcmhyTUhKQ2RNYWZ6d21qMHFKUjMwWUV5aG8yckNqM1FxdndmdHd4aFBqU2FzMTI5eEc5UXJ0VHZwS18wbGlvN1h6a3RXckxCSEdRM213eTdkN1R2WXNaV0xXVDZYMVB1UXpDX0hCTExsZ0pKZTdUZ0N1bkFYMUlYMGxIU1dJUmJQeU82d215eDVzUUJWb0JlSGM3RzF3STV1ZkdqWE80azlDWHdBdnU0UGR0b1hiQ2lCdGxqbzQyTThra2wzVUdMMDZFQm9UVTFoN0U5VHRoTXAxQXJoMThpazRfQWFpWExqeHg3SmJIRWRwQnRJYzV3UDdKcnZVd0J2Y3dRNEpleTRsWkJpQUhZZUtZNHE2TkN6TTR4bExTMjRVc3VJUG5Kd1FBeGdEMFE?oc=5",
+      "category": "Automatisme",
+      "source": "L'Usine Digitale",
+      "date": "2026-11-10T08:00:00+00:00",
+      "description": "Apprendre une tâche à un robot en cinq démonstrations et sans téléopération : Nvidia change de braquet avec son modèle de fondation GR00T 2 L'Usine Digitale"
+    },
+    {
+      "image": "",
       "title": "IA dans l’industrie : du projet pilote au déploiement à grande échelle, les industriels partagent leur retour d’expérience",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPU21lZTBodUVEWnVGUTJYU2xWbURhcmdhaHVNR000X1diRktkektyWTdWYlZ0SG5mR3REck81WnUwX1d4VDdoTlFjTVBOMTQ5S2FIemdtSlp5ZDFnZHFuclo0NEQwNHJpN3VBVllvdTNNOFhnZGdPSHRteXZYNWRoSW1wVVRGUkVGYWZQbEhoM1FnODVaTVFTdVQyLU5ZYmx1dmQ5aEVabVJfWlh5azNIWVJ0ZmlTZFFTWDBNWVRBYkI4NXhvOFQxczJURkw2bHl4VFhlNU9XM3ZtYjBUSVhiVG5OWktXQnNHY0x3RU95bjhpN2RISnNoZGZJTERFbHdMOTNzdEVFbGJSZzk4QnhRUlNrOU5EaXpJMFRZUmJoZw?oc=5",
       "category": "Automatisme",
@@ -1402,15 +1492,6 @@
     },
     {
       "image": "",
-      "title": "Apprendre une tâche à un robot en cinq démonstrations et sans téléopération : Nvidia change de braquet avec son modèle de fondation GR00T 2",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNS3ZhQlFPTnU2dGc1VXhxaUd0UHo0ZTNCUkwyTlVNbzNwRml6RnJVcmhyTUhKQ2RNYWZ6d21qMHFKUjMwWUV5aG8yckNqM1FxdndmdHd4aFBqU2FzMTI5eEc5UXJ0VHZwS18wbGlvN1h6a3RXckxCSEdRM213eTdkN1R2WXNaV0xXVDZYMVB1UXpDX0hCTExsZ0pKZTdUZ0N1bkFYMUlYMGxIU1dJUmJQeU82d215eDVzUUJWb0JlSGM3RzF3STV1ZkdqWE80azlDWHdBdnU0UGR0b1hiQ2lCdGxqbzQyTThra2wzVUdMMDZFQm9UVTFoN0U5VHRoTXAxQXJoMThpazRfQWFpWExqeHg3SmJIRWRwQnRJYzV3UDdKcnZVd0J2Y3dRNEpleTRsWkJpQUhZZUtZNHE2TkN6TTR4bExTMjRVc3VJUG5Kd1FBeGdEMFE?oc=5",
-      "category": "Automatisme",
-      "source": "L'Usine Digitale",
-      "date": "2026-11-10T08:00:00+00:00",
-      "description": "Apprendre une tâche à un robot en cinq démonstrations et sans téléopération : Nvidia change de braquet avec son modèle de fondation GR00T 2 L'Usine Digitale"
-    },
-    {
-      "image": "",
       "title": "What are the syslog messages on M580 CPU?",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85R1VwRWtTLXlwLTFaQkpuSmZCUlY5T045NDRrbUhFVXBhTlJlVkU4b1EwZmk4eElHWGtkYlVaTUdGaW9yTmRpemU4S3F0UGZs?oc=5",
       "category": "Automatisme",
@@ -1420,12 +1501,12 @@
     },
     {
       "image": "",
-      "title": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjhWV3VoYmUtNjMyNmZicTlxNTZPZnJ6dXFYd3FGWGdUVktXTW1YQ3RheWJQTlFOeWRJbzFaR0x6OVd4VnZKbjlJWU1xbG9wVnpKaGpRNURRc2JJSlJ5RldSd25qWkZ6TzF3WEF3NkVYd1BOSXlVSUtBYlZ2MGw5Z29Rc05LQkdxWGhDblJ6bTZHb3c?oc=5",
+      "title": "La robotique industrielle et les cobots arrivent dans l'atelier de taille moyenne sans le ruiner",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNuV0tULXg3eG8ySENKTzZta0h3dTBEQWtScFFkbzFCWEx4SWxZLTdCaC05a20wajBoV2pHTzlhQkotMmtTYzhxZjR2eTVlR0t5WWwtclp0SHpPQlRPWjhONGNvbUxveDJZVGotbzJYMnZ0N0V5RWlxUGNZOGg2bFRKZXJ5V0Q2eEpWVTZIa2RUQmVZQTVSX3h4ai03dVkxVVU2dk5xSWh5RDVWdkcw?oc=5",
       "category": "Automatisme",
-      "source": "Fortune Business Insights",
+      "source": "Foro3D",
       "date": "2026-11-09T08:00:00+00:00",
-      "description": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034 Fortune Business Insights"
+      "description": "La robotique industrielle et les cobots arrivent dans l'atelier de taille moyenne sans le ruiner Foro3D"
     },
     {
       "image": "",
@@ -1465,12 +1546,12 @@
     },
     {
       "image": "",
-      "title": "La robotique industrielle et les cobots arrivent dans l'atelier de taille moyenne sans le ruiner",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcUNuV0tULXg3eG8ySENKTzZta0h3dTBEQWtScFFkbzFCWEx4SWxZLTdCaC05a20wajBoV2pHTzlhQkotMmtTYzhxZjR2eTVlR0t5WWwtclp0SHpPQlRPWjhONGNvbUxveDJZVGotbzJYMnZ0N0V5RWlxUGNZOGg2bFRKZXJ5V0Q2eEpWVTZIa2RUQmVZQTVSX3h4ai03dVkxVVU2dk5xSWh5RDVWdkcw?oc=5",
+      "title": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjhWV3VoYmUtNjMyNmZicTlxNTZPZnJ6dXFYd3FGWGdUVktXTW1YQ3RheWJQTlFOeWRJbzFaR0x6OVd4VnZKbjlJWU1xbG9wVnpKaGpRNURRc2JJSlJ5RldSd25qWkZ6TzF3WEF3NkVYd1BOSXlVSUtBYlZ2MGw5Z29Rc05LQkdxWGhDblJ6bTZHb3c?oc=5",
       "category": "Automatisme",
-      "source": "Foro3D",
+      "source": "Fortune Business Insights",
       "date": "2026-11-09T08:00:00+00:00",
-      "description": "La robotique industrielle et les cobots arrivent dans l'atelier de taille moyenne sans le ruiner Foro3D"
+      "description": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034 Fortune Business Insights"
     },
     {
       "image": "",
@@ -1871,8 +1952,8 @@
       "source": "01net.com",
       "date": "2026-12-07T18:32:28+00:00",
       "description": "Le Honor 600 est un smartphone de milieu de gamme aux caractéristiques très intéressantes, et à ce prix cassé, il risque de ne pas faire long feu.",
-      "auto_summary": "Le Honor 600 est un smartphone de milieu de gamme aux caractéristiques très intéressantes, et à ce prix cassé, il risque de ne pas faire long feu.",
-      "full_summary": "Au rayon des smartphones, l’excellent Honor 600 passe notamment à 348 euros au lieu de 499 euros dans sa version 256 Go avec le code 12CSFR39. Rendez-vous ici pour économiser 30% sur ce téléphone : Mieux vaut ne pas trop tarder, car bien que l’offre expire le 13 décembre, les stocks risquent de s’épuiser bien avant. Du côté de l’affichage, ce téléphone est également très bien loti avec sa dalle AMOLED de 6,57 pouces, qui assure une superbe expérience de lecture. Honor a également doté son smartphone d’une généreuse autonomie, qui peut atteindre jusqu’à trois jours en usage standard avec sa batterie de 6 400 mAh."
+      "full_summary": "Au rayon des smartphones, l’excellent Honor 600 passe notamment à 348 euros au lieu de 499 euros dans sa version 256 Go avec le code 12CSFR39. Rendez-vous ici pour économiser 30% sur ce téléphone : Mieux vaut ne pas trop tarder, car bien que l’offre expire le 13 décembre, les stocks risquent de s’épuiser bien avant. Du côté de l’affichage, ce téléphone est également très bien loti avec sa dalle AMOLED de 6,57 pouces, qui assure une superbe expérience de lecture. Honor a également doté son smartphone d’une généreuse autonomie, qui peut atteindre jusqu’à trois jours en usage standard avec sa batterie de 6 400 mAh.",
+      "auto_summary": "Le Honor 600 est un smartphone de milieu de gamme aux caractéristiques très intéressantes, et à ce prix cassé, il risque de ne pas faire long feu."
     },
     {
       "image": "",
@@ -1906,15 +1987,6 @@
       "description": "Utiliser l’IA pour gagner du temps oblige aussi à surveiller ce qu’elle coûte. Google met fin aux remises de lancement de plusieurs modèles Gemini avec des prix qui doublent pour les développeurs et une nouvelle échéance tarifaire en janvier 2027.",
       "full_summary": "Google met fin aux remises de lancement de plusieurs modèles Gemini avec des prix qui doublent pour les développeurs et une nouvelle échéance tarifaire en janvier 2027. À consommation identique, faire travailler Gemini 4 Carbon ou Argon coûte désormais deux fois plus cher. Le changement concerne les développeurs qui accèdent à ces modèles par API, depuis leurs logiciels ou leurs agents de programmation, avec une facturation à la consommation. La grille de Google détaille les tarifs standard suivants, exprimés en dollars par million de jetons : Le cache de contexte, qui permet de réutiliser des informations déjà traitées à un tarif réduit, devient lui aussi plus cher sur Carbon et Argon : son prix passe de 0,10 à 0,20 dollar par million de jetons.",
       "auto_summary": "Utiliser l’IA pour gagner du temps oblige aussi à surveiller ce qu’elle coûte. Google met fin aux remises de lancement de plusieurs modèles Gemini avec des prix qui doublent pour les développeurs et une nouvelle échéance tarifaire en janvier 2027."
-    },
-    {
-      "image": "",
-      "title": "Anything : fin des modifications après le 11 décembre",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSzU3TFVMWWJoQXZPVnU4LW5QeDJvckZuSEZWWXhHQkp2dFFNTF9GR0JDTkpyQmJGSFBtbEVRRXg5NUhnV29XOS1kWkNZUndPQkpRcUlSX2U0bFVoMkNaa3VYYmYxUWZUVXFHQmpxelFaYUprR1VHVWZBMUZ6S0FYcWVYY0xDVkVId3c?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-07T18:04:54+00:00",
-      "description": "Anything : fin des modifications après le 11 décembre Brief IA"
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2022/07/template-jdg-80.jpg",
@@ -2001,8 +2073,8 @@
       "source": "01net.com",
       "date": "2026-12-07T17:30:27+00:00",
       "description": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité des données.",
-      "auto_summary": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité des données.",
-      "full_summary": "Meta Muse est une IA agentique, à l’image de ChatGPT Dots (Open AI), Duet (Anthropic) et Grok Bot (SpaceX). Elle ne se contente donc pas de répondre à des questions : cette IA peut également effectuer des tâches sur votre appareil, comme envoyer un mail, remplir un formulaire, suivre une commande ou encore réserver un voyage. Cet assistant personnel peut également prendre en charge des travaux complexes en continuant de fonctionner même lorsque l’application est fermée (Muse fonctionne depuis les serveurs de Meta). Muse peut même effectuer des paiements en ligne lorsque vous lui donnez votre accord."
+      "full_summary": "Meta Muse est une IA agentique, à l’image de ChatGPT Dots (Open AI), Duet (Anthropic) et Grok Bot (SpaceX). Elle ne se contente donc pas de répondre à des questions : cette IA peut également effectuer des tâches sur votre appareil, comme envoyer un mail, remplir un formulaire, suivre une commande ou encore réserver un voyage. Cet assistant personnel peut également prendre en charge des travaux complexes en continuant de fonctionner même lorsque l’application est fermée (Muse fonctionne depuis les serveurs de Meta). Muse peut même effectuer des paiements en ligne lorsque vous lui donnez votre accord.",
+      "auto_summary": "Meta Muse, l’assistant IA agentique de Meta, est désormais disponible en Europe sur iOS et Android. Capable d’effectuer des tâches à votre place, cette IA soulève toutefois quelques questions concernant la confidentialité et la sécurité des données."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/11/samsung-galaxy-watch-ultra-2-1344x896.jpg",
@@ -2012,8 +2084,8 @@
       "source": "01net.com",
       "date": "2026-12-07T17:23:16+00:00",
       "description": "La Galaxy Watch Ultra 2 est le top du top en matière de montre connectée pour les smartphones Android, et à ce prix-là, vous ne regretterez pas de ne pas avoir un iPhone.",
-      "auto_summary": "La Galaxy Watch Ultra 2 est le top du top en matière de montre connectée pour les smartphones Android, et à ce prix-là, vous ne regretterez pas de ne pas avoir un iPhone.",
-      "full_summary": "La dernière Galaxy Watch Ultra 2 de Samsung n’est disponible que depuis août et pourtant, il est déjà possible de se la procurer à un tarif bien plus avantageux que sur la boutique officielle en passant par AliExpress. Dans ce cas, la Galaxy Watch Ultra 2 ne vous revient qu’à environ 112 euros par mois pendant quatre mois, sans le moindre frais supplémentaire. Galaxy Watch Ultra 2 : la meilleure montre Samsung La Samsung Galaxy Watch Ultra 2 n’est compatible qu’avec les téléphones Android (version 13.0 minimum). La Galaxy Watch Ultra 2 profite par ailleurs de jusqu’à 60 heures d’autonomie en usage standard et jusqu’à environ 20 heures avec le GPS."
+      "full_summary": "La dernière Galaxy Watch Ultra 2 de Samsung n’est disponible que depuis août et pourtant, il est déjà possible de se la procurer à un tarif bien plus avantageux que sur la boutique officielle en passant par AliExpress. Dans ce cas, la Galaxy Watch Ultra 2 ne vous revient qu’à environ 112 euros par mois pendant quatre mois, sans le moindre frais supplémentaire. Galaxy Watch Ultra 2 : la meilleure montre Samsung La Samsung Galaxy Watch Ultra 2 n’est compatible qu’avec les téléphones Android (version 13.0 minimum). La Galaxy Watch Ultra 2 profite par ailleurs de jusqu’à 60 heures d’autonomie en usage standard et jusqu’à environ 20 heures avec le GPS.",
+      "auto_summary": "La Galaxy Watch Ultra 2 est le top du top en matière de montre connectée pour les smartphones Android, et à ce prix-là, vous ne regretterez pas de ne pas avoir un iPhone."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2461369/raw",
@@ -2089,8 +2161,8 @@
       "source": "01net.com",
       "date": "2026-12-07T17:02:40+00:00",
       "description": "Un chercheur en sécurité a découvert 19 fausses versions de Meta Ads Manager sur l'App Store, validées par Apple en moins de deux semaines. Deux d'entre elles s'affichaient même en publicité au-dessus de l'application officielle.",
-      "auto_summary": "Un chercheur en sécurité a découvert 19 fausses versions de Meta Ads Manager sur l'App Store, validées par Apple en moins de deux semaines. Deux d'entre elles s'affichaient même en publicité au-dessus de l'application officielle.",
-      "full_summary": "Apple promet que chaque application de l’App Store est vérifiée avant publication, mais personne n’est infaillible et des petits malins arrivent à déjouer la sécurité de la firme de Cupertino. Dix-neuf fausses applications imitant Ads Manager de Meta sont passées entre les mailles du filet entre le 18 et le 30 novembre. Il explique même avoir constaté que deux d’entre elles, AdCampaign Analytics et Ads Manager Marketing Suit, avaient acheté l’emplacement publicitaire de la recherche « ads manager », au-dessus de l’appli officielle. Une fois publiée, un interrupteur activé à distance par les pirates la transforme en « Meta Ads Manager », sans soumettre la moindre mise à jour à Apple."
+      "full_summary": "Apple promet que chaque application de l’App Store est vérifiée avant publication, mais personne n’est infaillible et des petits malins arrivent à déjouer la sécurité de la firme de Cupertino. Dix-neuf fausses applications imitant Ads Manager de Meta sont passées entre les mailles du filet entre le 18 et le 30 novembre. Il explique même avoir constaté que deux d’entre elles, AdCampaign Analytics et Ads Manager Marketing Suit, avaient acheté l’emplacement publicitaire de la recherche « ads manager », au-dessus de l’appli officielle. Une fois publiée, un interrupteur activé à distance par les pirates la transforme en « Meta Ads Manager », sans soumettre la moindre mise à jour à Apple.",
+      "auto_summary": "Un chercheur en sécurité a découvert 19 fausses versions de Meta Ads Manager sur l'App Store, validées par Apple en moins de deux semaines. Deux d'entre elles s'affichaient même en publicité au-dessus de l'application officielle."
     },
     {
       "image": "",
@@ -2263,8 +2335,8 @@
       "source": "01net.com",
       "date": "2026-12-07T16:11:31+00:00",
       "description": "Google va durcir les règles de sécurité de Chrome dès le 15 mars 2027, en bloquant certains certificats utilisés par les sites web. Des milliers de sites pourraient être concernés, et le calendrier pourrait même être avancé si la situation l’exige.",
-      "auto_summary": "Google va durcir les règles de sécurité de Chrome dès le 15 mars 2027, en bloquant certains certificats utilisés par les sites web. Des milliers de sites pourraient être concernés, et le calendrier pourrait même être avancé si la situation l’exige.",
-      "full_summary": "Bien conscient de l’ampleur du problème dans son ensemble, Google a annoncé une mesure destinée à renforcer la sécurité de Chrome et à mieux protéger les internautes. La date du 15 mars 2027 est à retenir, mais Google n’exclut pas d’avancer cette date si la situation empire. Chrome va bientôt refuser l’accès à certains sites Le 15 mars 2027, Google bloquera les chaînes de certificats incluant des clés d’autorité de certification P-256. Après cette date, les sites qui continueront d’utiliser des chaînes de certificats concernées afficheront une erreur de sécurité dans Chrome."
+      "full_summary": "Bien conscient de l’ampleur du problème dans son ensemble, Google a annoncé une mesure destinée à renforcer la sécurité de Chrome et à mieux protéger les internautes. La date du 15 mars 2027 est à retenir, mais Google n’exclut pas d’avancer cette date si la situation empire. Chrome va bientôt refuser l’accès à certains sites Le 15 mars 2027, Google bloquera les chaînes de certificats incluant des clés d’autorité de certification P-256. Après cette date, les sites qui continueront d’utiliser des chaînes de certificats concernées afficheront une erreur de sécurité dans Chrome.",
+      "auto_summary": "Google va durcir les règles de sécurité de Chrome dès le 15 mars 2027, en bloquant certains certificats utilisés par les sites web. Des milliers de sites pourraient être concernés, et le calendrier pourrait même être avancé si la situation l’exige."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2347816/raw",
@@ -2285,8 +2357,8 @@
       "source": "01net.com",
       "date": "2026-12-07T16:03:54+00:00",
       "description": "Si vous souhaitez profiter des possibilités de la réalité virtuelle et de la réalité augmentée sans pour autant mettre 619 euros dans le Meta Quest 3, le modèle 3S est presque aussi bien, et il coûte moitié moins en ce moment.",
-      "auto_summary": "Si vous souhaitez profiter des possibilités de la réalité virtuelle et de la réalité augmentée sans pour autant mettre 619 euros dans le Meta Quest 3, le modèle 3S est presque aussi bien, et il coûte moitié moins en ce moment.",
-      "full_summary": "Le Meta Quest 3S à prix cassé, c’est par ici : On vous conseille de ne pas trop tarder, car bien que l’opération se poursuive jusqu’à dimanche, les stocks sont limités. Le marchand vous propose de régler le Meta Quest 3S en quatre fois sans frais via PayPal. Le casque fait tourner les jeux sans ralentissement et propose une expérience de navigation fluide dans les menus grâce à sa puce Qualcomm Snapdragon XR Gen 2 et à ses 8 Go de RAM. Bref, c’est le casque de réalité mixte parfait si votre budget ne vous permet pas de vous tourner vers le Quest 3."
+      "full_summary": "Le Meta Quest 3S à prix cassé, c’est par ici : On vous conseille de ne pas trop tarder, car bien que l’opération se poursuive jusqu’à dimanche, les stocks sont limités. Le marchand vous propose de régler le Meta Quest 3S en quatre fois sans frais via PayPal. Le casque fait tourner les jeux sans ralentissement et propose une expérience de navigation fluide dans les menus grâce à sa puce Qualcomm Snapdragon XR Gen 2 et à ses 8 Go de RAM. Bref, c’est le casque de réalité mixte parfait si votre budget ne vous permet pas de vous tourner vers le Quest 3.",
+      "auto_summary": "Si vous souhaitez profiter des possibilités de la réalité virtuelle et de la réalité augmentée sans pour autant mettre 619 euros dans le Meta Quest 3, le modèle 3S est presque aussi bien, et il coûte moitié moins en ce moment."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/easter-egg-michael-jackson-1280x853.jpg",
@@ -2382,8 +2454,8 @@
       "source": "01net.com",
       "date": "2026-12-07T15:33:42+00:00",
       "description": "Un nouveau moteur de recherche vient d’être mis en ligne ce matin. ibou, c’est son nom, est un moteur de recherche 100 % français qui dispose de son propre index de recherche « construit et hébergé en France ».",
-      "auto_summary": "Un nouveau moteur de recherche vient d’être mis en ligne ce matin. ibou, c’est son nom, est un moteur de recherche 100 % français qui dispose de son propre index de recherche « construit et hébergé en France ».",
-      "full_summary": "Dans le monde des moteurs de recherche, il y a généralement trois acteurs majeurs qui dominent le marché : Google qui domine très largement avec près de 89 % de parts de marché, suivi par Microsoft Bing (5 % de parts de marché) et Yahoo (un peu plus de 2 % de parts de marché). Le marché des moteurs de recherche souverains bien qu’il soit encore assez faible face aux géants américains pourrait cependant, dans les années à venir, voir son nombre d’utilisateurs grandir. ibou, premier moteur de recherche français doté de son propre index Depuis ce lundi 7 décembre, le petit monde des moteurs de recherche a accueilli un nouveau venu. ibou veut rivaliser avec Google Pour l’heure, le moteur de recherche n’effectue encore que ses premiers pas, mais semble clairement avoir en ligne de mire Google."
+      "full_summary": "Dans le monde des moteurs de recherche, il y a généralement trois acteurs majeurs qui dominent le marché : Google qui domine très largement avec près de 89 % de parts de marché, suivi par Microsoft Bing (5 % de parts de marché) et Yahoo (un peu plus de 2 % de parts de marché). Le marché des moteurs de recherche souverains bien qu’il soit encore assez faible face aux géants américains pourrait cependant, dans les années à venir, voir son nombre d’utilisateurs grandir. ibou, premier moteur de recherche français doté de son propre index Depuis ce lundi 7 décembre, le petit monde des moteurs de recherche a accueilli un nouveau venu. ibou veut rivaliser avec Google Pour l’heure, le moteur de recherche n’effectue encore que ses premiers pas, mais semble clairement avoir en ligne de mire Google.",
+      "auto_summary": "Un nouveau moteur de recherche vient d’être mis en ligne ce matin. ibou, c’est son nom, est un moteur de recherche 100 % français qui dispose de son propre index de recherche « construit et hébergé en France »."
     },
     {
       "image": "",
@@ -2426,8 +2498,8 @@
       "source": "01net.com",
       "date": "2026-12-07T15:22:49+00:00",
       "description": "À Phoenix, Donald Trump promet la gravure la plus avancée de la planète, devant le patron de TSMC. Taïpei, elle, cite justement le 1,4 nm en exemple des technologies qui ne sortent pas de l'île.",
-      "auto_summary": "À Phoenix, Donald Trump promet la gravure la plus avancée de la planète, devant le patron de TSMC. Taïpei, elle, cite justement le 1,4 nm en exemple des technologies qui ne sortent pas de l'île.",
-      "full_summary": "Le 4 décembre, Donald Trump a donné le premier coup de pelle de la Fab 5, cinquième usine du campus de TSMC au nord de Phoenix. Wei, le patron du fondeur taïwanais, et Tim Cook, venu en premier client du site, le président a promis « les premières puces 1,4 nanomètre au monde ». Cette gravure entamerait pourtant déjà sa phase pilote dans deux usines de TSMC à Hsinchu et à Taichung, de l’autre côté du Pacifique. Wei, Donald Trump annonçait 100 milliards de dollars de plus, qui portaient l’engagement américain de TSMC à 165 milliards."
+      "full_summary": "Le 4 décembre, Donald Trump a donné le premier coup de pelle de la Fab 5, cinquième usine du campus de TSMC au nord de Phoenix. Wei, le patron du fondeur taïwanais, et Tim Cook, venu en premier client du site, le président a promis « les premières puces 1,4 nanomètre au monde ». Cette gravure entamerait pourtant déjà sa phase pilote dans deux usines de TSMC à Hsinchu et à Taichung, de l’autre côté du Pacifique. Wei, Donald Trump annonçait 100 milliards de dollars de plus, qui portaient l’engagement américain de TSMC à 165 milliards.",
+      "auto_summary": "À Phoenix, Donald Trump promet la gravure la plus avancée de la planète, devant le patron de TSMC. Taïpei, elle, cite justement le 1,4 nm en exemple des technologies qui ne sortent pas de l'île."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269326/f805eaa1-windows-11-l-explorateur-de-fichiers-va-enfin-indiquer-ce-qui-empeche-de-supprimer-un-element__800_800__373-0-5052-4679.jpg",
@@ -2653,17 +2725,8 @@
       "source": "01net.com",
       "date": "2026-12-07T14:15:43+00:00",
       "description": "La vidéo YouTube s'affiche enfin sur les écrans Android Auto, une promesse qui date de 2025. Avant de lancer un épisode sur l'aire d'autoroute, mieux vaut vérifier deux ou trois choses, à commencer par son téléphone.",
-      "auto_summary": "La vidéo YouTube s'affiche enfin sur les écrans Android Auto, une promesse qui date de 2025. Avant de lancer un épisode sur l'aire d'autoroute, mieux vaut vérifier deux ou trois choses, à commencer par son téléphone.",
-      "full_summary": "Depuis le 4 décembre, une notification apparaît sur certains véhicules et propose d’ouvrir YouTube directement sur l’écran Android Auto. Google n’a encore rien communiqué : le déploiement avance discrètement, côté serveur, voiture après voiture. YouTube avait déjà posé un pied dans Android Auto le 29 mars 2026, sous la forme d’un simple lecteur audio réservé aux abonnés Premium. Pour transformer l’habitacle en salle de projection à l’arrêt, il faudra donc cocher trois cases : une voiture compatible, un téléphone déjà passé à Android 17 et un déploiement qui atteigne la France."
-    },
-    {
-      "image": "",
-      "title": "Apple envisagerait une boutique d'agents IA pour l'iPhone",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2pRVWN1Sk5hZGRSWWJ6ODVfTzJYWWVMcUFzSWZORm9DMXdpRi1GUm1CX0h5WU00ZlpqdTBJTVJ0dFktSmxrdEVqQll5TkMyWGF2ZHBLZXJubWhxeW1YcGNiX2ZoQ0NxdHpFSmo2S0ROSXdxdnJHakN0RmJpbExrOEUwYzlDWnBGUURPMzRjYmZpdw?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-07T14:11:08+00:00",
-      "description": "Apple envisagerait une boutique d'agents IA pour l'iPhone Brief IA"
+      "full_summary": "Depuis le 4 décembre, une notification apparaît sur certains véhicules et propose d’ouvrir YouTube directement sur l’écran Android Auto. Google n’a encore rien communiqué : le déploiement avance discrètement, côté serveur, voiture après voiture. YouTube avait déjà posé un pied dans Android Auto le 29 mars 2026, sous la forme d’un simple lecteur audio réservé aux abonnés Premium. Pour transformer l’habitacle en salle de projection à l’arrêt, il faudra donc cocher trois cases : une voiture compatible, un téléphone déjà passé à Android 17 et un déploiement qui atteigne la France.",
+      "auto_summary": "La vidéo YouTube s'affiche enfin sur les écrans Android Auto, une promesse qui date de 2025. Avant de lancer un épisode sur l'aire d'autoroute, mieux vaut vérifier deux ou trois choses, à commencer par son téléphone."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2484997/raw",
@@ -2675,15 +2738,6 @@
       "description": "Cela fait de nombreuses années que les studios hollywoodiens consacrent d'importantes ressources à la lutte contre le piratage. Et pourtant… toutes les copies illégales d'un film n'auraient pas nécessairement le même effet sur les recettes. Deux chercheurs ont même identifié des circonstances dans lesquelles leur circu",
       "full_summary": "Et pourtant… toutes les copies illégales d'un film n'auraient pas nécessairement le même effet sur les recettes. Deux paramètres méritent notamment d'être pris en compte : le moment où les copies pirates apparaissent et, aspect moins étudié, leur qualité. Des chercheurs qui conseillent à Hollywood de piéger les pirates Plutôt que de consacrer indistinctement leurs ressources à la suppression de toutes les copies illégales, les studios pourraient adapter leur stratégie au calendrier de sortie de leurs films. Les chercheurs suggèrent même de diffuser de faux fichiers sur les réseaux de partage, présentés comme des films complets, contenant les 20 à 30 premières minutes en excellente qualité, suivies d'un écran noir.",
       "auto_summary": "Cela fait de nombreuses années que les studios hollywoodiens consacrent d'importantes ressources à la lutte contre le piratage. Et pourtant… toutes les copies illégales d'un film n'auraient pas nécessairement le même effet sur les recettes. Deux chercheurs ont même identifié des circonstances dans lesquelles leur circu"
-    },
-    {
-      "image": "",
-      "title": "Meilleurs bots de trading IA pour 2027 : ce que les traders doivent savoir",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90eHBZZ3RVSEhBM2tXRzdLSFRMRHVPcHBTRmhMZVlHQ0lLZl9tRHBZa3Zfa3JMOGZMWXczdDUzMTdxXzlxajlMT1Y4YVp3SXdTNWppMUU1SXk3UF8yTTVSaEYxXzNLZ2NNdkdV?oc=5",
-      "category": "IA",
-      "source": "BeInCrypto",
-      "date": "2026-12-07T14:08:00+00:00",
-      "description": "Meilleurs bots de trading IA pour 2027 : ce que les traders doivent savoir BeInCrypto"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2483494/raw",
@@ -2888,8 +2942,8 @@
       "source": "01net.com",
       "date": "2026-12-07T13:08:22+00:00",
       "description": "Les moteurs de jeu promettent des titres conçus sans toucher à leurs éditeurs, agents à la manœuvre et récompenses à la clé. En face, Valve annule son grand rendez-vous des démos, débordé par le flot des nouveautés.",
-      "auto_summary": "Les moteurs de jeu promettent des titres conçus sans toucher à leurs éditeurs, agents à la manœuvre et récompenses à la clé. En face, Valve annule son grand rendez-vous des démos, débordé par le flot des nouveautés.",
-      "full_summary": "Le 17 novembre, à sa conférence Unite de Tokyo, Unity a laissé l’agent Claude Code construire en direct un prototype de jeu de réflexion (à la première personne), corriger ses erreurs, puis lancer le mode Play. La démonstration accompagnait la sortie de Unity CLI 1.0, l’outil en ligne de commande qui ouvre l’éditeur aux agents de ce type. Décrire son jeu au lieu de le coder, le pari assumé des moteurs Les développeurs pourraient n’avoir « peut-être plus jamais à lancer Unity » : la formule vient d’Adam Smith, vice-président senior chargé du produit, dans un entretien accordé à la presse japonaise après la conférence. La pratique porte déjà un surnom, le vibecoding : décrire son jeu en langage courant, puis laisser des agents écrire le code, le tester et piocher décors et personnages dans l’Asset Library maison."
+      "full_summary": "Le 17 novembre, à sa conférence Unite de Tokyo, Unity a laissé l’agent Claude Code construire en direct un prototype de jeu de réflexion (à la première personne), corriger ses erreurs, puis lancer le mode Play. La démonstration accompagnait la sortie de Unity CLI 1.0, l’outil en ligne de commande qui ouvre l’éditeur aux agents de ce type. Décrire son jeu au lieu de le coder, le pari assumé des moteurs Les développeurs pourraient n’avoir « peut-être plus jamais à lancer Unity » : la formule vient d’Adam Smith, vice-président senior chargé du produit, dans un entretien accordé à la presse japonaise après la conférence. La pratique porte déjà un surnom, le vibecoding : décrire son jeu en langage courant, puis laisser des agents écrire le code, le tester et piocher décors et personnages dans l’Asset Library maison.",
+      "auto_summary": "Les moteurs de jeu promettent des titres conçus sans toucher à leurs éditeurs, agents à la manœuvre et récompenses à la clé. En face, Valve annule son grand rendez-vous des démos, débordé par le flot des nouveautés."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2484901/raw",
@@ -2985,8 +3039,8 @@
       "source": "01net.com",
       "date": "2026-12-07T12:01:44+00:00",
       "description": "La France vient de s'attaquer à Brixhub, le moteur de recherche qui fiche des millions de Français grâce à des données volées. La justice vient de mettre la main sur un quatuor de pirates, suspectés d'avoir lancé le site. Trois d'entre eux ont été mis en examen, dont un placé en détention provisoire. Le parquet de Pari",
-      "auto_summary": "La France vient de s'attaquer à Brixhub, le moteur de recherche qui fiche des millions de Français grâce à des données volées. La justice vient de mettre la main sur un quatuor de pirates, suspectés d'avoir lancé le site. Trois d'entre eux ont été mis en examen, dont un placé en détention provisoire.",
-      "full_summary": "L’étau se resserre autour de Brixhub, le moteur de recherche qui recense des milliards de données sur les Français. Fin novembre, les autorités françaises ont interpellé quatre personnes âgées de 15 à 21 ans, annonce le parquet de Paris. Un moteur pirate à « démanteler » L’enquête consacrée à Brixhub a été ouverte en avril dernier, précise le parquet. Sans surprise, le parquet de Paris indique vouloir « mettre un terme à l’activité de Brixhub » et « démanteler son infrastructure technique »."
+      "full_summary": "L’étau se resserre autour de Brixhub, le moteur de recherche qui recense des milliards de données sur les Français. Fin novembre, les autorités françaises ont interpellé quatre personnes âgées de 15 à 21 ans, annonce le parquet de Paris. Un moteur pirate à « démanteler » L’enquête consacrée à Brixhub a été ouverte en avril dernier, précise le parquet. Sans surprise, le parquet de Paris indique vouloir « mettre un terme à l’activité de Brixhub » et « démanteler son infrastructure technique ».",
+      "auto_summary": "La France vient de s'attaquer à Brixhub, le moteur de recherche qui fiche des millions de Français grâce à des données volées. La justice vient de mettre la main sur un quatuor de pirates, suspectés d'avoir lancé le site. Trois d'entre eux ont été mis en examen, dont un placé en détention provisoire."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/10/rumeurs-batman-james-gunn-1280x853.jpg",
@@ -3049,8 +3103,8 @@
       "source": "01net.com",
       "date": "2026-12-07T11:36:04+00:00",
       "description": "Dès le 1er janvier 2027, Google supprimera la possibilité d'envoyer des e-mails depuis une adresse tierce dans l'interface de Gmail. C’est donc la fin de la fonction « Envoyer en tant que » pour les domaines personnalisés et les comptes de messagerie externes.",
-      "auto_summary": "Dès le 1er janvier 2027, Google supprimera la possibilité d'envoyer des e-mails depuis une adresse tierce dans l'interface de Gmail. C’est donc la fin de la fonction « Envoyer en tant que » pour les domaines personnalisés et les comptes de messagerie externes.",
-      "full_summary": "Les utilisateurs ayant configuré un nom de domaine personnel ou lié une adresse externe (comme Outlook, par exemple) à leur compte Gmail vont devoir revoir leurs habitudes d’envoi. La réception et la redirection des messages vers la boîte de réception seront toujours possibles, mais toute réponse émise directement depuis la version web ou mobile de Gmail affichera désormais l’adresse en @gmail.com. De son côté, l’application mobile Gmail conservera l’accès séparé aux comptes tiers via IMAP, et les logiciels comme Apple Mail, Outlook ou Thunderbird continueront de fonctionner normalement. Les options pour conserver son propre domaine Basculer vers un abonnement payant Google Workspace Business Starter constitue l’unique moyen de conserver l’interface Gmail d’origine avec son adresse personnalisée, moyennant 6,80 euros (hors taxe) par mois…"
+      "full_summary": "Les utilisateurs ayant configuré un nom de domaine personnel ou lié une adresse externe (comme Outlook, par exemple) à leur compte Gmail vont devoir revoir leurs habitudes d’envoi. La réception et la redirection des messages vers la boîte de réception seront toujours possibles, mais toute réponse émise directement depuis la version web ou mobile de Gmail affichera désormais l’adresse en @gmail.com. De son côté, l’application mobile Gmail conservera l’accès séparé aux comptes tiers via IMAP, et les logiciels comme Apple Mail, Outlook ou Thunderbird continueront de fonctionner normalement. Les options pour conserver son propre domaine Basculer vers un abonnement payant Google Workspace Business Starter constitue l’unique moyen de conserver l’interface Gmail d’origine avec son adresse personnalisée, moyennant 6,80 euros (hors taxe) par mois…",
+      "auto_summary": "Dès le 1er janvier 2027, Google supprimera la possibilité d'envoyer des e-mails depuis une adresse tierce dans l'interface de Gmail. C’est donc la fin de la fonction « Envoyer en tant que » pour les domaines personnalisés et les comptes de messagerie externes."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Samsung-Heavy-Industries-centre-donnees-flottants-1344x896.jpg",
@@ -3060,7 +3114,8 @@
       "source": "01net.com",
       "date": "2026-12-07T11:33:00+00:00",
       "description": "Le chantier naval sud-coréen Samsung Heavy Industries espère décrocher la commande du premier grand centre de données flottant au monde. Deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, qui pourraient être livrées en un an environ.",
-      "auto_summary": "Le chantier naval sud-coréen Samsung Heavy Industries espère décrocher la commande du premier grand centre de données flottant au monde. Deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, qui pourraient être livrées en un an environ."
+      "auto_summary": "Le chantier naval sud-coréen Samsung Heavy Industries espère décrocher la commande du premier grand centre de données flottant au monde. Deux unités de 50 mégawatts, refroidies par l'eau d'un fleuve texan, qui pourraient être livrées en un an environ.",
+      "full_summary": "Construire un data center comme on construit un navire, c’est le pari de Samsung Heavy Industries, l’un des plus grands chantiers navals du monde, qui dit être en passe de décrocher la commande du premier grand centre de données flottant. Le projet du géant sud-coréen, mené avec l’américain Mousterian, un développeur de data centers basé à Dallas, prévoit deux unités de 50 mégawatts de capacité informatique chacune, amarrées sur un fleuve du Texas. Selon Kim Kyung-hee, le client pressenti est un grand fournisseur de cloud américain, et Samsung Heavy a déjà rencontré OpenAI, Anthropic, Nvidia et Google pour intégrer leurs besoins à ses plans. Un refroidissement moins gourmand L’intérêt de mettre des serveurs sur l’eau tient surtout au refroidissement, l’un des postes les plus énergivores d’un data center."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2421517/raw",
@@ -3165,7 +3220,8 @@
       "source": "01net.com",
       "date": "2026-12-07T11:00:34+00:00",
       "description": "Afin notamment de préserver le modèle économique de l’App Store, Apple n’envisagerait aucune refonte majeure d’iOS. À la place, l’entreprise à la pomme proposerait un magasin d’applications destiné à l’IA agentique.",
-      "auto_summary": "Afin notamment de préserver le modèle économique de l’App Store, Apple n’envisagerait aucune refonte majeure d’iOS. À la place, l’entreprise à la pomme proposerait un magasin d’applications destiné à l’IA agentique."
+      "auto_summary": "Afin notamment de préserver le modèle économique de l’App Store, Apple n’envisagerait aucune refonte majeure d’iOS. À la place, l’entreprise à la pomme proposerait un magasin d’applications destiné à l’IA agentique.",
+      "full_summary": "Apple serait dès lors face à un dilemme pour ses prochaines générations d’iPhone : effectuer une refonte d’iOS pour permettre l’intégration d’agents IA ou s’orienter vers les applications d’IA. Pas de refonte majeure d’iOS en vue Comme le rapporte Mark Gurman, journaliste chez Bloomberg, Apple aurait passé l’année à discuter de la manière dont l’entreprise doit aborder l’émergence des agents d’IA. Craig Federighi, directeur de l’ingénierie logicielle chez Apple, aurait même rejeté en interne l’idée d’une refonte fondamentale d’iOS. Ainsi, l’entreprise n’effectuerait pas de refonte majeure d’iOS et préserverait le modèle économique de l’App Store, qui représente un pilier important des revenus d’Apple, même si son chiffre d’affaires a eu tendance à baisser ces derniers mois."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2484856/raw",
@@ -3251,8 +3307,8 @@
       "source": "01net.com",
       "date": "2026-12-07T10:28:51+00:00",
       "description": "Victime d'une cyberattaque d'envergure, LG Energy Solution vient d'interrompre la production de batteries dans toutes ses usines à travers le monde. Le fournisseur phare de Tesla et General Motors est à l’arrêt, alors que des mesures d'urgence perturbent également LG Electronics.",
-      "auto_summary": "Victime d'une cyberattaque d'envergure, LG Energy Solution vient d'interrompre la production de batteries dans toutes ses usines à travers le monde. Le fournisseur phare de Tesla et General Motors est à l’arrêt, alors que des mesures d'urgence perturbent également LG Electronics.",
-      "full_summary": "Le 6 décembre dernier, LG CNS, qui gère l’infrastructure informatique du groupe, a décelé une intrusion qui visait les systèmes cloud de plusieurs filiales du groupe sud-coréen. Si aucun vol de données personnelles n’est confirmé à ce stade, les conséquences sont bien réelles dans la mesure où l’ensemble des sites de fabrication de batteries est à l’arrêt complet en Corée du Sud, aux États-Unis, au Canada, en Chine et en Pologne. Des usines de batteries complètement paralysées Partout dans le monde, le choc est important pour LG Energy Solution. La reprise des lignes d’assemblage se fera au compte-gouttes après des inspections de sécurité approfondies, sans qu’aucun calendrier précis ne soit donné à ce stade."
+      "full_summary": "Le 6 décembre dernier, LG CNS, qui gère l’infrastructure informatique du groupe, a décelé une intrusion qui visait les systèmes cloud de plusieurs filiales du groupe sud-coréen. Si aucun vol de données personnelles n’est confirmé à ce stade, les conséquences sont bien réelles dans la mesure où l’ensemble des sites de fabrication de batteries est à l’arrêt complet en Corée du Sud, aux États-Unis, au Canada, en Chine et en Pologne. Des usines de batteries complètement paralysées Partout dans le monde, le choc est important pour LG Energy Solution. La reprise des lignes d’assemblage se fera au compte-gouttes après des inspections de sécurité approfondies, sans qu’aucun calendrier précis ne soit donné à ce stade.",
+      "auto_summary": "Victime d'une cyberattaque d'envergure, LG Energy Solution vient d'interrompre la production de batteries dans toutes ses usines à travers le monde. Le fournisseur phare de Tesla et General Motors est à l’arrêt, alors que des mesures d'urgence perturbent également LG Electronics."
     },
     {
       "image": "https://www.01net.com/app/uploads/2025/09/YouTube-Music-1344x896.jpg",
@@ -3262,7 +3318,8 @@
       "source": "01net.com",
       "date": "2026-12-07T10:28:15+00:00",
       "description": "Pris en étau entre les investissements massifs de Google dans l'intelligence artificielle et la grogne des créateurs, YouTube Music tente de ménager la chèvre et le chou face à l'essor des morceaux générés par IA. La plateforme dévoile ainsi un plan en trois étapes pour rassurer les artistes et réserver les revenus des",
-      "auto_summary": "Pris en étau entre les investissements massifs de Google dans l'intelligence artificielle et la grogne des créateurs, YouTube Music tente de ménager la chèvre et le chou face à l'essor des morceaux générés par IA. La plateforme dévoile ainsi un plan en trois étapes pour rassurer les artistes et réserver les revenus des"
+      "auto_summary": "Pris en étau entre les investissements massifs de Google dans l'intelligence artificielle et la grogne des créateurs, YouTube Music tente de ménager la chèvre et le chou face à l'essor des morceaux générés par IA. La plateforme dévoile ainsi un plan en trois étapes pour rassurer les artistes et réserver les revenus des",
+      "full_summary": "Si certains services de streaming musical ont tout simplement décidé de bannir les musiques réalisées à l’aide Suunto et autres logiciels de musique par IA générative, YouTube Music, le pendant musique et podcast de la célèbre plateforme au logo rouge, a pris une décision un peu moins radicale. Un plan en trois étapes pour séparer le bon grain de l’ivraie Si YouTube tente de ménager la chèvre et le chou dès le titre du communiqué en voulant à la fois « protéger et récompenser les artistes », la plateforme avance du même tenant que « l’IA transforme la musique », façon de dire qu’il faudra faire avec. YouTube justifie cela en ces termes : « Lorsque les fans paient un abonnement musical sur YouTube, cet argent devrait profiter aux créateurs de la musique. » Troisième décision : YouTube met à disposition un « nouvel outil destiné aux…"
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269307/107b30b9-future-peugeot-208-electrique-une-recharge-en-15-minutes-pour-distancer-la-concurrence-des-2027__800_800__1382-0-4382-3000.jpg",
@@ -3274,15 +3331,6 @@
       "description": "Attendue en 2027, la future Peugeot 208 électrique mise sur une architecture 800 V pour viser une recharge rapide en 15 minutes, inédite sur son segment.",
       "full_summary": "Future Peugeot 208 électrique : une recharge en 15 minutes pour distancer la concurrence dès 2027 Lancée en 2019, l’actuelle Peugeot 208 électrique, la e-208, accuse désormais le poids des années face aux modèles récents. Alors que les prototypes de la troisième génération circulent déjà, les premières informations officielles promettent une recharge rapide clairement à la hauteur pour son lancement en 2027. L’architecture 800 V pour une recharge en 15 minutes, le pari de la prochaine Peugeot e-208 Aujourd’hui, la Peugeot e-208 dispose d’une autonomie correcte de 400 km, avec une charge rapide plafonnant à 100 kW. Pour rattraper son retard, la troisième génération inaugurera la toute nouvelle plateforme électrique STLA One, dotée de la technologie “cell-to-body”.",
       "auto_summary": "Attendue en 2027, la future Peugeot 208 électrique mise sur une architecture 800 V pour viser une recharge rapide en 15 minutes, inédite sur son segment."
-    },
-    {
-      "image": "",
-      "title": "Meltwater lance deux agents IA pour sélectionner les influenceurs et analyser les campagnes",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmhVOFdBeFRrREJBcG5waEgxMjVZaEtFU1JTVE83Z3k0YWw2T3dOUUZCMGllNHpfZnFqSGZuVGgwLWIxQjJxVkktOGRKZ2o3WXZwU1NnV3Rtd1ZoWHZCaHo3WlItQ3NtbVRuSVZta0dwNmFFNWdUbHRMRGRKS2xwUlFKRU9OUkVIeDQtRkNxSnA1VzhydERSSWZGY18xZzhGb2JEX21oVnA3M0NkUEZLMHZTcWdLU29TQ1Mwd3otNERrakZMYkNB0gHMAUFVX3lxTE8zNy0tMm04S09Sc3o2dlhmdHVpUU9ndXlTeHBuWk5uczNYUnBLY0kyc3dZLS1UbHg3QjRKQzVLN2dnSzlXRHc3Zko3S2FxNHVCWTB6Z01GS29ERk8za3B5bkMyZGhnakNWSjUyUG9NY0QwOXZkOUZrX0Y0M2RBYV9QWXkwOXJ3Mm81dFNnT2gyMnZNVkJCek9kQVNUckVFdmk1cEFoQ0x2NDNJN2xjNjFDSFFwM2pGTm9PVUJSX2ViTGtrQldHQlJXMFZJdQ?oc=5",
-      "category": "IA",
-      "source": "Les Gens d'Internet",
-      "date": "2026-12-07T10:18:30+00:00",
-      "description": "Meltwater lance deux agents IA pour sélectionner les influenceurs et analyser les campagnes Les Gens d'Internet"
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/iphone-duo-penurie-ecrans-reparation-apple-store-1280x853.jpg",
@@ -3346,8 +3394,8 @@
       "source": "01net.com",
       "date": "2026-12-07T10:00:51+00:00",
       "description": "La France aurait réagi à la cyberattaque contre les frigos de supermarchés. À la suite de l'offensive, l'Hexagone aurait en effet mené une riposte secrète contre les hackers iraniens à l'origine de l'opération.",
-      "auto_summary": "La France aurait réagi à la cyberattaque contre les frigos de supermarchés. À la suite de l'offensive, l'Hexagone aurait en effet mené une riposte secrète contre les hackers iraniens à l'origine de l'opération.",
-      "full_summary": "Bien vite, la France a attribué l’attaque aux Gardiens de la révolution iraniens, une unité secrète de l’armée iranienne. La France aurait organisé une contre-attaque secrète Selon les informations obtenues par RTL, la France n’aurait pas tardé à riposter. Selon lui, la France s’est montrée « incapable de gérer des frigos, et encore moins de répondre aux griefs de son peuple ». Quelques semaines après l’offensive d’octobre contre la France, une nouvelle vague d’attaques a visé des frigos de supermarchés en Belgique et dans d’autres pays de l’Union européenne."
+      "full_summary": "Bien vite, la France a attribué l’attaque aux Gardiens de la révolution iraniens, une unité secrète de l’armée iranienne. La France aurait organisé une contre-attaque secrète Selon les informations obtenues par RTL, la France n’aurait pas tardé à riposter. Selon lui, la France s’est montrée « incapable de gérer des frigos, et encore moins de répondre aux griefs de son peuple ». Quelques semaines après l’offensive d’octobre contre la France, une nouvelle vague d’attaques a visé des frigos de supermarchés en Belgique et dans d’autres pays de l’Union européenne.",
+      "auto_summary": "La France aurait réagi à la cyberattaque contre les frigos de supermarchés. À la suite de l'offensive, l'Hexagone aurait en effet mené une riposte secrète contre les hackers iraniens à l'origine de l'opération."
     },
     {
       "image": "",
@@ -3401,7 +3449,8 @@
       "source": "01net.com",
       "date": "2026-12-07T09:40:59+00:00",
       "description": "Dans une prochaine mise à jour, Windows 11 pourrait enfin vous indiquer les applications qui empêchent la suppression d’un répertoire dans l’Explorateur de fichiers.",
-      "auto_summary": "Dans une prochaine mise à jour, Windows 11 pourrait enfin vous indiquer les applications qui empêchent la suppression d’un répertoire dans l’Explorateur de fichiers."
+      "auto_summary": "Dans une prochaine mise à jour, Windows 11 pourrait enfin vous indiquer les applications qui empêchent la suppression d’un répertoire dans l’Explorateur de fichiers.",
+      "full_summary": "Microsoft serait sur le point de corriger une des plus grandes frustrations liées à l’Explorateur de fichiers. Dans une prochaine mise à jour de Windows 11, la firme de Redmond pourrait enfin régler le problème de blocage qui survient lorsque vous tentez de déplacer, modifier ou supprimer un répertoire alors que celui-ci est « utilisé par un autre programme ». Les applications qui bloquent l’Explorateur de fichiers bientôt identifiées Pour mettre un terme à ce problème récurrent, Microsoft a visiblement prévu d’afficher clairement le nom des applications qui bloquent les répertoires sur lesquels vous essayez d’agir. Microsoft a déjà tenté de corriger ce problème par le passé en introduisant une nouvelle interface dans Windows Vista, puis dans Windows 7, mais toutes les applications ne géraient pas celle-ci et ne parvenaient donc pas à…"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2152252/raw",
@@ -3422,7 +3471,8 @@
       "source": "01net.com",
       "date": "2026-12-07T09:37:12+00:00",
       "description": "Grâce à sa version bêta 18.3, Android Auto dévoile sa future interface. Au programme : un thème clair étendu, des réglages rapides et des widgets personnalisables. Voilà à quoi cela ressemble.",
-      "auto_summary": "Grâce à sa version bêta 18.3, Android Auto dévoile sa future interface. Au programme : un thème clair étendu, des réglages rapides et des widgets personnalisables. Voilà à quoi cela ressemble."
+      "auto_summary": "Grâce à sa version bêta 18.3, Android Auto dévoile sa future interface. Au programme : un thème clair étendu, des réglages rapides et des widgets personnalisables. Voilà à quoi cela ressemble.",
+      "full_summary": "Depuis la dernière conférence Google I/O, nous n’avions pas trop de nouvelles de la nouvelle interface d’Android Auto. Aujourd’hui, nos confrères d’Android Authority ont décortiqué la dernière bêta 18.3 et ont réussi à activer la nouvelle interface. Un nouveau look pour Android Auto Pendant des années, le mode clair d’Android Auto est resté cantonné à l’application Google Maps. Source : Android Authority Positionnés sur la carte principale du tableau de bord, ces petits modules viennent réduire la taille du lecteur audio, sans pour autant bloquer les commandes de lecture."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269300/e01e0472-spider-man-beyond-the-spider-verse-s-offre-une-bande-annonce-dingue-et-une-sortie-en-imax_png__800_800__0-0-1250-1250.jpg",
@@ -3486,7 +3536,8 @@
       "source": "01net.com",
       "date": "2026-12-07T09:09:12+00:00",
       "description": "Avec un prix de départ inférieur à 20 000 euros avant aides, la nouvelle Nissan Pixo entend s'imposer face à la Renault Twingo électrique. Cette petite citadine japonaise partage sa base technique avec la française, mais dispose de quelques équipements supplémentaires pour faire la différence.",
-      "auto_summary": "Avec un prix de départ inférieur à 20 000 euros avant aides, la nouvelle Nissan Pixo entend s'imposer face à la Renault Twingo électrique. Cette petite citadine japonaise partage sa base technique avec la française, mais dispose de quelques équipements supplémentaires pour faire la différence."
+      "auto_summary": "Avec un prix de départ inférieur à 20 000 euros avant aides, la nouvelle Nissan Pixo entend s'imposer face à la Renault Twingo électrique. Cette petite citadine japonaise partage sa base technique avec la française, mais dispose de quelques équipements supplémentaires pour faire la différence.",
+      "full_summary": "Avec un tarif inférieur à 20 000 euros avant aides et des caractéristiques techniques proches de celles de la Renault Twingo E-Tech, la japonaise entend se faire une place sur un marché en reconstruction et de plus en plus concurrentiel. Une citadine électrique à partir de 19 990 euros La nouvelle Nissan Pixo est désormais disponible à la commande. Autre argument commercial : la Pixo peut bénéficier du bonus écologique grâce à son assemblage en Slovénie, dans l’usine de Novo Mesto (identique à la Renault Twingo). Une rivale directe de la Renault Twingo électrique Si cette nouvelle Pixo rappelle autant la Twingo, ce n’est pas un hasard."
     },
     {
       "image": "https://f.hellowork.com/blogdumoderateur/2026/11/timeone-leads-prospects-294x165.jpeg",
@@ -3580,7 +3631,8 @@
       "source": "01net.com",
       "date": "2026-12-07T08:40:23+00:00",
       "description": "La Switch 2 est la console hybride la plus prisée de la gamme Nintendo. Avec ses améliorations techniques et ses modes de jeu, elle attire du monde. Pour l'événement \"Promos de Noël\", elle passe à moins de 410 euros chez AliExpress, une petite folie.",
-      "auto_summary": "La Switch 2 est la console hybride la plus prisée de la gamme Nintendo. Avec ses améliorations techniques et ses modes de jeu, elle attire du monde. Pour l'événement \"Promos de Noël\", elle passe à moins de 410 euros chez AliExpress, une petite folie."
+      "auto_summary": "La Switch 2 est la console hybride la plus prisée de la gamme Nintendo. Avec ses améliorations techniques et ses modes de jeu, elle attire du monde. Pour l'événement \"Promos de Noël\", elle passe à moins de 410 euros chez AliExpress, une petite folie.",
+      "full_summary": "Il est rare de voir la console de Nintendo à un tarif réduit de la sorte et même si cette édition s’étend sur plusieurs jours, on s’attend à une disparition très rapide. Officiellement, l’opération “Promos de Noël” prend fin ce dimanche au soir, mais cela ne veut pas dire que la Switch 2 ou tous les autres rabais en cours tiendront jusqu’à cette date. Et pour cause, AliExpress lance toutes ses réductions dès le premier jour de l’événement, il est donc possible que certaines références ne tiennent même pas la journée, en particulier cette console ultra prisée. La console conserve une rétro-compatibilité avec la grande majorité des jeux physiques et numériques de la première Nintendo Switch, on retrouve aussi les classiques de la licence comme Pokémon, Mario ou encore Zelda."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/Vought-Rising-_-la-serie-derivee-de-The-Boys-soffre-un-trailer-bien-crade-qui-va-plaire-aux-fans-1280x853.jpg",
@@ -3611,7 +3663,8 @@
       "source": "01net.com",
       "date": "2026-12-07T08:24:52+00:00",
       "description": "La firme de Cupertino réfléchirait à la création d’une nouvelle plate-forme dédiée aux assistants virtuels, pour permettre à Siri de se connecter à des services tiers sans cannibaliser son modèle économique habituel.",
-      "auto_summary": "La firme de Cupertino réfléchirait à la création d’une nouvelle plate-forme dédiée aux assistants virtuels, pour permettre à Siri de se connecter à des services tiers sans cannibaliser son modèle économique habituel."
+      "auto_summary": "La firme de Cupertino réfléchirait à la création d’une nouvelle plate-forme dédiée aux assistants virtuels, pour permettre à Siri de se connecter à des services tiers sans cannibaliser son modèle économique habituel.",
+      "full_summary": "Avec l’explosion des interactions pilotées par des agents IA, Apple chercherait à s’adapter sans pour autant sacrifier son modèle économique. La firme de Cupertino envisagerait donc de créer un nouvel App Store entièrement dédié aux agents IA. Une nouvelle boutique pour les agents IA D’après le journaliste de Bloomberg Mark Gurman, Apple plancherait sur sa propre alternative aux agents IA. Si Apple envisage un tel virage, c’est parce que le modèle économique de la firme, qui repose en partie sur les revenus de l’App Store, pourrait péricliter."
     },
     {
       "image": "https://www.01net.com/app/uploads/2025/09/IA-illustration-intelligence-artificielle--1344x896.jpg",
@@ -3621,8 +3674,8 @@
       "source": "01net.com",
       "date": "2026-12-07T08:18:55+00:00",
       "description": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes clés ont poussé la NSA, et plusieurs autres agences fédérales, à émettre un aver",
-      "auto_summary": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes clés ont poussé la NSA, et plusieurs autres agences fédérales, à émettre un aver",
-      "full_summary": "Dans un communiqué commun publié ce week-end, OpenAI et Anthropic confirment avoir fait des découvertes en matière de cryptographie. L’alerte avait soufflé un vent de panique sur l’ensemble de l’industrie, obligeant plusieurs entreprises à accélérer le passage à des algorithmes de chiffrement postquantiques. Joint statement from Anthropic and OpenAI on recent advances in cryptography — Anthropic (@AnthropicAI) December 5, 2026 Avant de communiquer sur les failles dénichées, les deux entreprises ont alerté les autorités américaines. — Chris Krebs (@C_C_Krebs) December 5, 2026 Par ailleurs, les dernières découvertes de leurs IA poussent OpenAI et Anthropic à accélérer leur transition vers des algorithmes de chiffrement postquantique."
+      "full_summary": "Dans un communiqué commun publié ce week-end, OpenAI et Anthropic confirment avoir fait des découvertes en matière de cryptographie. L’alerte avait soufflé un vent de panique sur l’ensemble de l’industrie, obligeant plusieurs entreprises à accélérer le passage à des algorithmes de chiffrement postquantiques. Joint statement from Anthropic and OpenAI on recent advances in cryptography — Anthropic (@AnthropicAI) December 5, 2026 Avant de communiquer sur les failles dénichées, les deux entreprises ont alerté les autorités américaines. — Chris Krebs (@C_C_Krebs) December 5, 2026 Par ailleurs, les dernières découvertes de leurs IA poussent OpenAI et Anthropic à accélérer leur transition vers des algorithmes de chiffrement postquantique.",
+      "auto_summary": "OpenAI et Anthropic révèlent avoir fait des découvertes majeures concernant le chiffrement d'Internet. Les deux géants confirment que leurs IA ont permis de repérer des faiblesses dans le fonctionnement de la cryptographie. Ces découvertes clés ont poussé la NSA, et plusieurs autres agences fédérales, à émettre un aver"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/09/DJI-Osmo-Action-6-1344x896.jpeg",
@@ -3632,7 +3685,8 @@
       "source": "01net.com",
       "date": "2026-12-07T08:06:06+00:00",
       "description": "Avec cette remise exceptionnelle, cette caméra d'action 4K robuste et endurante ne coûte plus grand-chose. C'est parfait si vous souhaitiez vous en équiper ou l'offrir à Noël. La DJI Osmo Action 6 passe à moins de 340 euros grâce à cette vente flash.",
-      "auto_summary": "Avec cette remise exceptionnelle, cette caméra d'action 4K robuste et endurante ne coûte plus grand-chose. C'est parfait si vous souhaitiez vous en équiper ou l'offrir à Noël. La DJI Osmo Action 6 passe à moins de 340 euros grâce à cette vente flash."
+      "auto_summary": "Avec cette remise exceptionnelle, cette caméra d'action 4K robuste et endurante ne coûte plus grand-chose. C'est parfait si vous souhaitiez vous en équiper ou l'offrir à Noël. La DJI Osmo Action 6 passe à moins de 340 euros grâce à cette vente flash.",
+      "full_summary": "Si vous êtes sportif ou aventurier et que vous cherchez à réaliser de belles vidéos dans n’importe quelles conditions, que vous soyez en train de dévaler une piste de ski, de surfer des vagues de plusieurs mètres ou de gravir une montagne ou un col à vélo, c’est la caméra idéale. En ce moment, cette DJI Osmo Action 6 est affichée à 338 euros au lieu de 436 euros avec le le code FRCS39 sur AliExpress. Rendez-vous ici pour accéder à la promo : Cette offre sur la DJI Osmo Action 6 est proposée dans le cadre de l’opération Promo de Noël d’AliExpress, qui se déroule du 7 au 13 décembre. Une caméra qui performe aussi bien de jour que de nuit L’Osmo Action 6 de DJI s’équipe d’un gros capteur CMOS carré de 1/1,1 pouce à ouverture variable (f/2.0 à f/4.0) qui permet de recadrer plus facilement en format horizontal ou vertical, sans sacrifier la…"
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/06/charge-voiture-electrique-batterie-catl-1280x853.jpg",
@@ -3705,7 +3759,8 @@
       "source": "01net.com",
       "date": "2026-12-07T07:30:22+00:00",
       "description": "BYD est décidément sur tous les fronts. Pour élargir sa clientèle, la marque chinoise n’hésite plus à investir les plateformes de commerce en ligne. Il est maintenant possible d’acheter ses modèles sur AliExpress, même si deux conditions subsistent.",
-      "auto_summary": "BYD est décidément sur tous les fronts. Pour élargir sa clientèle, la marque chinoise n’hésite plus à investir les plateformes de commerce en ligne. Il est maintenant possible d’acheter ses modèles sur AliExpress, même si deux conditions subsistent."
+      "auto_summary": "BYD est décidément sur tous les fronts. Pour élargir sa clientèle, la marque chinoise n’hésite plus à investir les plateformes de commerce en ligne. Il est maintenant possible d’acheter ses modèles sur AliExpress, même si deux conditions subsistent.",
+      "full_summary": "Peut-on alors les imaginer un instant faire leur shopping sur AliExpress, un site dont la réputation n’est pas la meilleure qui soit ? Et là, il ne faudra pas compter sur la petite monnaie, ni même sur la livraison en trois jours ouvrés… Car c’est carrément BYD qui investit AliExpress. Pourquoi BYD veut couper l’herbe sous le pied d’Amazon Ils auront aussi 200 £ de bons d’achat à dépenser à loisir sur AliExpress. Car la mécanique préparée par Amazon est assez similaire à celle retenue par AliExpress : on réserve un véhicule sur internet avant de finaliser l’achat chez un concessionnaire."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269298/8b01bc41-enigme-de-poincare-apres-des-decennies-d-echecs-humains-une-ia-jure-l-avoir-vaincue__800_800__508-0-1708-1200_wtmk.jpg",
@@ -3737,7 +3792,8 @@
       "source": "01net.com",
       "date": "2026-12-07T07:01:53+00:00",
       "description": "Rappeler qu'ils ne sont pas humains, demander la permission avant un geste tendre : les humanoïdes chinois vont devoir apprendre les bonnes manières. Pékin redoute que ses machines, produites à plus de 100 000 exemplaires cette année, ne deviennent trop attachantes.",
-      "auto_summary": "Rappeler qu'ils ne sont pas humains, demander la permission avant un geste tendre : les humanoïdes chinois vont devoir apprendre les bonnes manières. Pékin redoute que ses machines, produites à plus de 100 000 exemplaires cette année, ne deviennent trop attachantes."
+      "auto_summary": "Rappeler qu'ils ne sont pas humains, demander la permission avant un geste tendre : les humanoïdes chinois vont devoir apprendre les bonnes manières. Pékin redoute que ses machines, produites à plus de 100 000 exemplaires cette année, ne deviennent trop attachantes.",
+      "full_summary": "Le ministère chinois de l’Industrie et des Technologies de l’information a dévoilé cette semaine un projet de normes éthiques nationales pour les robots humanoïdes. Le texte vise la « compagnie émotionnelle excessive », au moment où ces machines commencent à entrer dans les foyers pour des tâches d’assistance et de soin. Il ne pourrait pas non plus engager le moindre contact physique sans consentement explicite, la contrainte visant au premier chef les gestes intimes. Le texte s’alarme d’une « distorsion des liens émotionnels entre humains et robots » qui « continue de menacer la dignité individuelle, ainsi que le bien-être physique et mental »."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/crashtral-1280x853.jpg",
@@ -3769,7 +3825,8 @@
       "source": "01net.com",
       "date": "2026-12-07T07:00:31+00:00",
       "description": "L'opération \"Promos de Noël\" commence chez AliExpress et il y a de quoi trouver des pépites. Le Galaxy A57 5G est l'une d'entre elles, ce smartphone de milieu de gamme sorti cette année par Samsung est visé par une vente flash de folie. C'est maintenant qu'il faut en profiter.",
-      "auto_summary": "L'opération \"Promos de Noël\" commence chez AliExpress et il y a de quoi trouver des pépites. Le Galaxy A57 5G est l'une d'entre elles, ce smartphone de milieu de gamme sorti cette année par Samsung est visé par une vente flash de folie. C'est maintenant qu'il faut en profiter."
+      "auto_summary": "L'opération \"Promos de Noël\" commence chez AliExpress et il y a de quoi trouver des pépites. Le Galaxy A57 5G est l'une d'entre elles, ce smartphone de milieu de gamme sorti cette année par Samsung est visé par une vente flash de folie. C'est maintenant qu'il faut en profiter.",
+      "full_summary": "Qui plus est, le Galaxy A57 est disponible en stock limité chez AliExpress, c’est le cas de tous les articles de l’opération “Promos de Noël”. Avec AliExpress, le Galaxy A57 a droit à la même garantie constructeur de deux ans que sur le site officiel de Samsung. Le Galaxy A57, le dernier milieu de gamme avec la qualité Samsung Lancé par Samsung au printemps 2026, le Galaxy A57 5G est un smartphone de milieu de gamme. La photo n’est jamais laissée de côté par Samsung, même avec ses smartphones de milieu de gamme."
     },
     {
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/selection-formation-creation-site-329-294x176.jpg",
@@ -3790,7 +3847,8 @@
       "source": "01net.com",
       "date": "2026-12-07T06:30:44+00:00",
       "description": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain.",
-      "auto_summary": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain."
+      "auto_summary": "Pour répondre aux besoins énergétiques grandissants de l'intelligence artificielle, des chercheurs explorent une piste pour le moins surprenante : s'inspirer directement du cerveau humain.",
+      "full_summary": "L’objectif : exploiter les capacités naturelles de ces cellules cérébrales pour traiter des informations et réaliser certaines opérations de calcul. Tout simplement parce que cela ouvre de nouvelles perspectives dans le domaine de la tech, et plus particulièrement de l’intelligence artificielle. Notre cerveau ne consomme qu’une infime fraction — environ un millionième — de l’énergie consommée par les systèmes d’IA actuels pour effectuer des tâches similaires», a déclaré Tian-Ming Fu, professeur adjoint de génie électrique et informatique et de l’Institut de bio-ingénierie Omenn-Darling. Selon l’Agence internationale de l’énergie (AIE), ces derniers, qui hébergent notamment les systèmes d’IA, ont consommé environ 415 térawattheures (TWh) d’électricité en 2024."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269297/104ebe8a-une-estimation-tres-prudente-l-ia-menace-plus-de-40-des-emplois-selon-l-ex-patron-de-google-en-chine__800_800__347-0-1967-1620.jpg",
@@ -3840,7 +3898,8 @@
       "source": "01net.com",
       "date": "2026-12-07T06:00:37+00:00",
       "description": "Les prototypes camouflés de la future Peugeot 208 finalisent leur mise au point. La française compte repartir d’une feuille blanche avec la plateforme STLA One branchée en 800 V. De quoi assurer des temps de recharge records avec un 10 à 80 % en 15 minutes.",
-      "auto_summary": "Les prototypes camouflés de la future Peugeot 208 finalisent leur mise au point. La française compte repartir d’une feuille blanche avec la plateforme STLA One branchée en 800 V. De quoi assurer des temps de recharge records avec un 10 à 80 % en 15 minutes."
+      "auto_summary": "Les prototypes camouflés de la future Peugeot 208 finalisent leur mise au point. La française compte repartir d’une feuille blanche avec la plateforme STLA One branchée en 800 V. De quoi assurer des temps de recharge records avec un 10 à 80 % en 15 minutes.",
+      "full_summary": "Si la dernière Renault Clio n’explose pas encore le tableau des ventes, la Peugeot 208 ne doit pas rester les bras croisés. La révolution du 800 V : 15 minutes pour faire le plein Avec la technologie cell-to-body où la batterie est entièrement intégrée au plancher, coûts de développement, masse globale et complexité de la conception seront notablement réduits. Un volant carré sans liaison mécanique, une première chez Peugeot La principale inconnue de ce changement sera le prix final du véhicule. Proposée uniquement en version électrique, la future Peugeot 208 sera dévoilée l’année prochaine."
     },
     {
       "image": "",
@@ -4047,15 +4106,6 @@
     },
     {
       "image": "",
-      "title": "DoorDash signale une intrusion menée avec des outils d'IA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcC12THlyT3hLTHpIaGt2RGFRc3NxRWoxMlVQTDFib3ZvMXNVT2g3Y0VoalRBNmtBc1JKS1BQVERVa3FGdTRfd2lMLWQ2UExfNFpSSFFIQWRGQXJyaV9VT0VNRTg4VXpjOGUwUXpmRDZ2cmwzNWhCMkNybWZpeTdxZHpRNFlEbG9PdWVha09mZ0tiUQ?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-06T11:04:50+00:00",
-      "description": "DoorDash signale une intrusion menée avec des outils d'IA Brief IA"
-    },
-    {
-      "image": "",
       "title": "GTA 6 sur PC, Home Assistant débordé, Wero chez BoursoBank : les news de la semaine",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHJoeUpudWdzemNTSVpOeVJaX3pWYmJZeUNGelVRekwxQ3ZxQXdfaHpFMHVTbnZ4cmhUWk1QbHFvV2JKUnZ6RzFmdVI4cWt5SEFZc3gxN3c0Ujk4WHZ5WVd4SXptNi1wc09VXzJQa0hranVNU21INEVOekxiSTBiSGtTaG94a2VvcGllYW9kN3dLb1RFV1RyUjBOU20teUhUZDBTY2RKQTc0d3pwZ1NJVHVWaEV0ZG5ndlJ3aGlTUV9yLWZHcW5sLXhhZ0FtU0k?oc=5",
       "category": "Domotique",
@@ -4082,15 +4132,6 @@
       "description": "Des chercheurs de Stanford et de l’université saoudienne KFUPM ont mis au point un petit appareil qui produit de l’ammoniac à partir de l’air, à température ambiante et sans source d’électricité externe. Une alternative propre au très énergivore procédé Haber-Bosch, qui pourrait un jour permettre aux agriculteurs de fa",
       "full_summary": "L’ammoniac (NH3), ce gaz incolore composé d’hydrogène et d’azote, est le deuxième composé chimique le plus produit au monde. Un maillage catalytique qui travaille avec le vent Le procédé imaginé par l’équipe du professeur Richard Zare, publié dans la revue Science Advances, utilise l’azote de l’air et l’hydrogène de la vapeur d’eau. Vers un engrais produit directement au champ Pour optimiser leur appareil, les chercheurs ont étudié tous les facteurs qui influencent la production d’ammoniac : l’humidité, la salinité, l’acidité ou encore la vitesse du vent. Des concentrations de quelques dizaines de micromoles, c’est très loin des millions de tonnes du procédé Haber-Bosch, et Richard Zare le reconnaît lui-même : tout dépendra du passage à l’échelle.",
       "auto_summary": "Des chercheurs de Stanford et de l’université saoudienne KFUPM ont mis au point un petit appareil qui produit de l’ammoniac à partir de l’air, à température ambiante et sans source d’électricité externe. Une alternative propre au très énergivore procédé Haber-Bosch, qui pourrait un jour permettre aux agriculteurs de fa"
-    },
-    {
-      "image": "",
-      "title": "Meta envisage un téléphone conçu autour de son agent Muse",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSjZ6UVE3X3cwcVRQeDFWZ1VRd2ZXNVl3b3B6YlRsMzEzSFVYbTYwVmpYSWk4SHk1NE1KcnZzSTV1ZzZ6MXpoSnNZRnRDc05wODAzVTVkZFJ4dHdrVHJqcXVtVWc0SlZ4TEY2eHJXYWNUbDhReXlIaTNBTWFDVGxkdDZjaXktMDhqd2N0d1ZnWGdiUQ?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-06T09:06:50+00:00",
-      "description": "Meta envisage un téléphone conçu autour de son agent Muse Brief IA"
     },
     {
       "image": "",
@@ -4374,15 +4415,6 @@
     },
     {
       "image": "",
-      "title": "Scale AI confirme de nouveaux licenciements",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hOHJlTWpfVG1SbEw0ZFY5UC1UNk5DR19MWHRMUE9yM3NrT0tZRVJYaG96Q0FuT2tiaEc0bHdUbEhodmVqU1QwY2ljSTdSc2pMRGMzclYzUHJGZy14TXFvSEY5bUFZX25mSDRLQTNYc1p2TzA3aVZPX0Z0YVR1VFk?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-04T22:11:13+00:00",
-      "description": "Scale AI confirme de nouveaux licenciements Brief IA"
-    },
-    {
-      "image": "",
       "title": "Présidentielle 2027 : ce qu’il faut retenir du débat sur l’IA avec Le Pen, Retailleau, Attal, Philippe et Glucksmann",
       "url": "https://www.maddyness.com/2026/12/04/presidentielle-2027-ce-quil-faut-retenir-du-debat-sur-lia-avec-le-pen-retailleau-attal-philippe-et-glucksmann/",
       "category": "Actualités générales",
@@ -4413,15 +4445,6 @@
       "description": "VKD3D-Proton 3.2, le logiciel qui fait tourner les jeux DirectX 12 sur Linux et Steam Deck, est sorti ce vendredi 4 décembre 2026. Son développeur a entièrement réécrit la partie qui provoquait le plus de bugs sur les jeux qui viennent de sortir.",
       "full_summary": "Sur Steam Deck comme sur un PC sous Linux, les jeux Windows tournent grâce à Proton, l’outil de compatibilité de Valve. Pour les jeux en DirectX 12, l’interface graphique de Microsoft utilisée par de nombreux titres récents, Proton s’appuie sur VKD3D-Proton. Ce logiciel libre traduit en temps réel les instructions DirectX 12 en Vulkan, le standard ouvert que comprennent les pilotes graphiques sous Linux. Sa version 3.2, sortie ce vendredi 4 décembre, s’attaque surtout aux jeux qui ne fonctionnent pas le jour de leur sortie.",
       "auto_summary": "VKD3D-Proton 3.2, le logiciel qui fait tourner les jeux DirectX 12 sur Linux et Steam Deck, est sorti ce vendredi 4 décembre 2026. Son développeur a entièrement réécrit la partie qui provoquait le plus de bugs sur les jeux qui viennent de sortir."
-    },
-    {
-      "image": "",
-      "title": "Doctolib développe un nouvel outil IA… et agace les médecins",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQclVYbk9wY0Y0MEFlREFRemo0MEdxUVZ3UFlsQnR0WEE2cnpxRHdHYU83eUtWNGpfbF9NWldIT3A1U0I4bFotZkh1cjNwZmR2M3Z0Z0V6Zk9nT19hNk9TdFZhU0R2NjVTc1JFckwxMTZWeDh1UFJtOFJ1Zko1dW95dWdqVXg2UjFLbkdyTmxERk1GRzMwN3c0?oc=5",
-      "category": "IA",
-      "source": "JIM.fr",
-      "date": "2026-12-04T16:02:16+00:00",
-      "description": "Doctolib développe un nouvel outil IA… et agace les médecins JIM.fr"
     },
     {
       "image": "",
@@ -4571,6 +4594,85 @@
       "description": "L’article Avec Genesis AI, la French Tech lève près de 700 millions d’euros en novembre est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
       "full_summary": "Avec sa série A de 455 millions d’euros, la startup qui développe des modèles d’IA pour la robotique fait grimper le total alors même que le nombre de levées passe de 44 à 33. Et derrière Genesis AI, les trois plus gros tickets du classement (Resilience, Orakl Oncology et Remanence) réunissent à eux seuls 106 millions d’euros, soit plus des deux tiers des montants IA restants. Les dix plus grosses levées des startups ayant recours à l’IA en novembre Hors Genesis AI, la medtech prend la tête La deeptech domine le classement avec 512,6 millions d’euros sur dix opérations. Hors Genesis AI, plus de huit euros sur dix restent en Île-de-France L’Île-de-France réunit 653,35 millions d’euros sur 18 opérations.",
       "auto_summary": "L’article Avec Genesis AI, la French Tech lève près de 700 millions d’euros en novembre est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
+    },
+    {
+      "image": "",
+      "title": "Faut-il vraiment acheter une machine sous vide pour conserver ses aliments plus longtemps ?",
+      "url": "https://www.neozone.org/innovation/faut-il-vraiment-acheter-une-machine-sous-vide-pour-conserver-ses-aliments-plus-longtemps/",
+      "category": "Actualités générales",
+      "source": "neozone.org",
+      "date": "2026-12-04T10:00:46+00:00",
+      "description": "Entre économies, lutte contre le gaspillage et plaisir de bien manger, la machine sous vide s’invite dans nos cuisines avec des arguments bien ficelés. L’article Faut-il vraiment acheter une machine sous vide pour conserver ses aliments plus longtemps ? , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozO",
+      "auto_summary": "Entre économies, lutte contre le gaspillage et plaisir de bien manger, la machine sous vide s’invite dans nos cuisines avec des arguments bien ficelés. L’article Faut-il vraiment acheter une machine sous vide pour conserver ses aliments plus longtemps ? , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozO"
+    },
+    {
+      "image": "",
+      "title": "Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité",
+      "url": "https://www.maddyness.com/2026/12/04/le-potentiel-de-lia-se-mesure-a-la-valeur-creee-pas-aux-seuls-gains-de-productivite/",
+      "category": "Actualités générales",
+      "source": "maddyness.com",
+      "date": "2026-12-04T10:00:25+00:00",
+      "description": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "auto_summary": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2484208/raw",
+      "title": "L'IA menace-t-elle nos systèmes de chiffrement ? À l'origine de l'alerte de la NSA, OpenAI et Anthropic auraient été priées de suspendre leurs recherches",
+      "url": "https://www.clubic.com/actualite-642727-l-ia-menace-t-elle-nos-systemes-de-chiffrement-a-l-origine-de-l-alerte-de-la-nsa-openai-et-anthropic-auraient-ete-priees-de-suspendre-leurs-recherches.html",
+      "category": "IA",
+      "source": "clubic.com",
+      "date": "2026-12-04T09:56:00+00:00",
+      "description": "On commence à en savoir plus sur les découvertes qui ont conduit les autorités américaines à appeler à accélérer la transition vers la cryptographie post-quantique. D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient êtr",
+      "auto_summary": "On commence à en savoir plus sur les découvertes qui ont conduit les autorités américaines à appeler à accélérer la transition vers la cryptographie post-quantique. D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient êtr",
+      "full_summary": "D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient être menacés par l'intelligence artificielle plus tôt que prévu. Mercredi 2 décembre, la NSA pressait les responsables des systèmes informatiques de sécurité nationale d'accélérer leur migration vers la cryptographie post-quantique, un appel soutenu dans la foulée par huit géants américains de la tech. Les autorités US avaient alors expliqué avoir été informées par des entreprises spécialisées dans l'intelligence artificielle de découvertes susceptibles d'affecter la sécurité d'algorithmes cryptographiques aujourd'hui utilisés. OpenAI et Anthropic auraient alerté les autorités américaines D'après plusieurs sources interrogées par le Financial Times, ce sont donc OpenAI et Anthropic qui…"
+    },
+    {
+      "image": "https://www.actuia.com/storage/uploads/generated/11667-ifwcd5wn-1200.jpg",
+      "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+      "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+      "category": "Actualités générales",
+      "source": "actuia.com",
+      "date": "2026-12-04T09:43:42+00:00",
+      "description": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur."
+    },
+    {
+      "image": "https://www.01net.com/app/uploads/2026/12/Motorola-Razr-Flex-27-couleurs-1344x896.jpg",
+      "title": "Le premier smartphone pliant format passeport de Motorola se montre sous toutes les coutures (et il est beau)",
+      "url": "https://www.01net.com/actualites/motorola-razr-flex-27-montre-sous-toutes-les-coutures.html",
+      "category": "Smartphones",
+      "source": "01net.com",
+      "date": "2026-12-04T09:21:56+00:00",
+      "description": "Grosse fuite pour Motorola qui voit son premier smartphone pliant au format passeport, le Razr Flex 27, dévoilé à travers plusieurs images basées sur des rendus.",
+      "auto_summary": "Grosse fuite pour Motorola qui voit son premier smartphone pliant au format passeport, le Razr Flex 27, dévoilé à travers plusieurs images basées sur des rendus."
+    },
+    {
+      "image": "",
+      "title": "Dans le Var, l’intelligence artificielle va désormais s’occuper de vos poubelles jaunes",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZkt4QUJKeXpjeld4cEtNZ1lDWVdlQzMtZWc5M1BiYnpLT2plZ3ExQmpyYjZxNXN4WUpFRlUwV2hoUks3enduaURPNlNoWThYRUJNbzNuOFBxOWxtaU1sY193VEh2YXNvVXUyV2dnMmhsTnF1TUF0clZZZmFfYVhodkxXNHZTOW1iWFo4M0pkLXBhM2wxaERkYnQxTElIZGtubktGOUp3X0p2dVRF?oc=5",
+      "category": "IA",
+      "source": "Var Actu",
+      "date": "2026-12-04T09:10:00+00:00",
+      "description": "Dans le Var, l’intelligence artificielle va désormais s’occuper de vos poubelles jaunes Var Actu"
+    },
+    {
+      "image": "",
+      "title": "Comment développer une culture de l’investissement dans les startups en France ?",
+      "url": "https://www.maddyness.com/2026/12/04/culture-investissement-startups-france-blast-club/",
+      "category": "Actualités générales",
+      "source": "maddyness.com",
+      "date": "2026-12-04T09:00:11+00:00",
+      "description": "L’article Comment développer une culture de l’investissement dans les startups en France ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "auto_summary": "L’article Comment développer une culture de l’investissement dans les startups en France ? est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
+    },
+    {
+      "image": "",
+      "title": "Comment transformer facilement le foyer ouvert d’une cheminée en foyer fermé ?",
+      "url": "https://www.neozone.org/astuces/comment-transformer-facilement-le-foyer-ouvert-dune-cheminee-en-foyer-ferme/",
+      "category": "Actualités générales",
+      "source": "neozone.org",
+      "date": "2026-12-04T09:00:02+00:00",
+      "description": "Insert ou poêle à bois, plusieurs solutions permettent de transformer une cheminée ouverte en un véritable chauffage, sans forcément se ruiner. L’article Comment transformer facilement le foyer ouvert d’une cheminée en foyer fermé ? , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
+      "auto_summary": "Insert ou poêle à bois, plusieurs solutions permettent de transformer une cheminée ouverte en un véritable chauffage, sans forcément se ruiner. L’article Comment transformer facilement le foyer ouvert d’une cheminée en foyer fermé ? , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne ."
     }
   ]
 }
