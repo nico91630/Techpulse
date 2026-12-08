@@ -1,9 +1,14 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 93,
-    "failed": 23,
+    "successful": 106,
+    "failed": 10,
     "sources": [
+      {
+        "source": "frandroid.com",
+        "ok": true,
+        "articles": 15
+      },
       {
         "source": "numerama.com",
         "ok": true,
@@ -15,9 +20,14 @@
         "articles": 10
       },
       {
-        "source": "frandroid.com",
+        "source": "clubic.com",
         "ok": true,
-        "articles": 15
+        "articles": 50
+      },
+      {
+        "source": "usinenouvelle.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "01net.com",
@@ -30,9 +40,24 @@
         "articles": 15
       },
       {
-        "source": "usinenouvelle.com",
+        "source": "actuia.com",
+        "ok": true,
+        "articles": 15
+      },
+      {
+        "source": "controleng.com",
         "ok": false,
         "articles": 0
+      },
+      {
+        "source": "home-assistant.io",
+        "ok": true,
+        "articles": 20
+      },
+      {
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
       },
       {
         "source": "lesnumeriques.com",
@@ -45,44 +70,9 @@
         "articles": 30
       },
       {
-        "source": "actuia.com",
-        "ok": true,
-        "articles": 15
-      },
-      {
-        "source": "home-assistant.io",
-        "ok": true,
-        "articles": 20
-      },
-      {
-        "source": "controleng.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "clubic.com",
-        "ok": true,
-        "articles": 50
-      },
-      {
         "source": "lesnumeriques.com",
         "ok": true,
         "articles": 40
-      },
-      {
-        "source": "clubic.com",
-        "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "automationworld.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "neozone.org",
-        "ok": true,
-        "articles": 20
       },
       {
         "source": "blogdumoderateur.com",
@@ -90,12 +80,27 @@
         "articles": 30
       },
       {
+        "source": "neozone.org",
+        "ok": true,
+        "articles": 20
+      },
+      {
         "source": "01net.com",
         "ok": true,
         "articles": 30
       },
       {
+        "source": "automationworld.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
         "source": "controlglobal.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "lembarque.com",
         "ok": false,
         "articles": 0
       },
@@ -105,6 +110,11 @@
         "articles": 0
       },
       {
+        "source": "cert.ssi.gouv.fr",
+        "ok": true,
+        "articles": 40
+      },
+      {
         "source": "news.google.com",
         "ok": true,
         "articles": 0
@@ -113,41 +123,36 @@
         "source": "cert.ssi.gouv.fr",
         "ok": true,
         "articles": 40
-      },
-      {
-        "source": "cert.ssi.gouv.fr",
-        "ok": true,
-        "articles": 40
-      },
-      {
-        "source": "lembarque.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
       },
       {
         "source": "pv-magazine.fr",
         "ok": true,
         "articles": 10
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -167,11 +172,21 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 2
+        "articles": 1
       },
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -183,21 +198,6 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 4
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -216,7 +216,22 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -227,11 +242,11 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 4
+        "articles": 0
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
         "articles": 0
       },
       {
@@ -247,7 +262,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 4
       },
       {
         "source": "plcopen.org",
@@ -256,23 +271,28 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 7
       },
       {
         "source": "news.google.com",
         "ok": true,
         "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 3
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -301,18 +321,8 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
         "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -322,27 +332,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
+        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -386,7 +376,12 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -401,7 +396,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
         "articles": 0
       },
       {
@@ -411,7 +406,52 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -432,52 +472,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 7
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 3
       },
       {
         "source": "news.google.com",
@@ -487,22 +482,17 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 23
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 8
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 3
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 24
       },
       {
         "source": "news.google.com",
@@ -522,6 +512,16 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 26
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 27
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -531,28 +531,33 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 67
+        "articles": 2
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
+        "ok": true,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
         "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 74
       },
       {
         "source": "news.google.com",
@@ -562,17 +567,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 66
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 75
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 3
+        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -586,8 +586,8 @@
       }
     ]
   },
-  "updated_at": "2026-12-08T04:31:25.725833+00:00",
-  "successful_feeds": 93,
+  "updated_at": "2026-12-08T05:01:26.024731+00:00",
+  "successful_feeds": 106,
   "articles": [
     {
       "image": "",
@@ -699,6 +699,15 @@
       "source": "Brief IA",
       "date": "2026-12-05T20:33:59+00:00",
       "description": "Agnost AI pour l’industrie (2026) — Cas d'usage et prompts Brief IA"
+    },
+    {
+      "image": "",
+      "title": "Beckhoff Suisse (Français)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmR1TW5EZWhzSy00WjIwVzlKcktEbUZMekxvWjY1TlBLeEZtZWJ4eXR6bjExUFBZamtrM0JVWS1ibUphdUdBMm5WM2pIdjhKaVh4VVhpOEtzUWhEMTU1cV80VUtQVHBVQUJwYUg1ejMzNnIzQzBlTHVUbTBZR0FhZktKOE9uNWhvazdjN19KTWZyclJnZWpiZTRjc0hnWEI5N18wbkJCVQ?oc=5",
+      "category": "Automatisme",
+      "source": "Beckhoff",
+      "date": "2026-12-05T19:41:58+00:00",
+      "description": "Beckhoff Suisse (Français) Beckhoff"
     },
     {
       "image": "",
@@ -850,6 +859,15 @@
     },
     {
       "image": "",
+      "title": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHZaZWpiTlhtQnVuM0RYV0FmQV9HSnE0X3BPTGx5RmFxVnE1ZGlqTWVLU01JUHZjQUZDdlJvV2RleHpSekdUUUMwdjR4Zld6MDRYeWo0LUNydWc0MU5TWmxSTVlwbjA1cXZiTWdFZkdoc3h3dzJjZVBZdjU2S2k1UEJaZ2thTDdvNVdWcnJvUTBBbEFuNS00?oc=5",
+      "category": "Automatisme",
+      "source": "Cyberattaque.org",
+      "date": "2026-12-04T05:52:04+00:00",
+      "description": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde Cyberattaque.org"
+    },
+    {
+      "image": "",
       "title": "3RT2037-1AU00",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUmh6ZVpzWllRbUhzNTJTYzdlbHQ5UHR6UjQ1SlhrZU5RcnRWd2otZS0yQ2EyaWo5UE9wTlhvNWJkcGYtSTdMNUIxemg1SXVfWVZ2N0MxRXNpMlR3Yy05YVRLRE4wOG5XZkMtUWV0ZkhFdjFKYWYtOXNZVkhzb1k?oc=5",
       "category": "Automatisme",
@@ -930,6 +948,15 @@
       "source": "Mesures",
       "date": "2026-12-02T15:10:38+00:00",
       "description": "Leuze intègre CIP Safety à son système radar de sécurité LBK Mesures"
+    },
+    {
+      "image": "",
+      "title": "MEORGA MSR-Spezialmessen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlJOb19lalE3WFhTc1lQTTBBNVFXQmlRMWtMV3RDSHQxMGRzam9jS1lteEdYVGE2aGZTbzhHRUk0WHItQ2p6QzdUYnhBM2wtSWFvY3c5LVA0cGFuQ0h1dDFwdDNxektmQW1aZW5ENW85TDdycGxpZnFnSko5SjZXVnBxRVdfd1NpbFpYYXNmNmFpZElrdlJYUUlobjcwRnNUOFp3?oc=5",
+      "category": "Automatisme",
+      "source": "Beckhoff",
+      "date": "2026-12-02T14:57:29+00:00",
+      "description": "MEORGA MSR-Spezialmessen Beckhoff"
     },
     {
       "image": "",
@@ -1068,6 +1095,15 @@
     },
     {
       "image": "",
+      "title": "Metrolog V26 ajoute un contrôle qualité aux échanges QIF",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORW5Gd2ZieXFFZW9UYTk0cjEzeUpTYmVPUEl6a0F6Tm9HRHZPMFU0NlZ0OEdjQ2JiRE9HdWY4RWxBUU9MZG1ES01SSlZZTHRobmFpMHRaNU54aFQtRm9iQVlwc2JJSjdUd3BGSnBmXzlNOVBpX3c2SmRpTE4zV1VNd0QwZnl6MnJBNTlYOEE1REdDdzdOcGEzcF9WNGthblc4cXpEZ1RwYjhEeUp4US1MN2ZxRDFFRlpIRmR3UzNtNjQ?oc=5",
+      "category": "Automatisme",
+      "source": "Contrôles Essais Mesures",
+      "date": "2026-11-27T05:03:52+00:00",
+      "description": "Metrolog V26 ajoute un contrôle qualité aux échanges QIF Contrôles Essais Mesures"
+    },
+    {
+      "image": "",
       "title": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0JqTGdwOFk1U2pHMHFQMEpZcURJTEgzSTl5ek1EbmRJMGVTUVItTk9qd2lMc1hfN3FOcVJCSFlCTXZjLUllOThPZkYyb210bWNxb2gyOTRLOEwxcFhvaFFVbXV2UDRTY2hXZWRtdkxIZUdXZzlrRDVORDlmR2JXOFdUdjkwSzlGZmgyOExaZTUyNFRfdWM0UkRpLVpNZHBkeFVIbktMX29WemREV3VmajFuVnZSU3RXSmI3aGh0X0ZqcVA1MEdEX3F3OU9naGNVNVE?oc=5",
       "category": "Automatisme",
@@ -1092,6 +1128,15 @@
       "source": "Mesures",
       "date": "2026-11-26T08:00:00+00:00",
       "description": "Mouser étend son activité de distribution Mesures"
+    },
+    {
+      "image": "",
+      "title": "SPS – Smart production solutions",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUHBZR3hhdjhkUEJYMGhweHdNN0hRS0JhQ3NPRVBYaU83VHBfMzdvdENqajN4RDhCR0kwOEF6MFZ4aHliOUlBdXptVVV4T0pKMEhyOURfU2VUd01YU1RfSU41TjFHRGVlSWNQWHhDMXFBb1B3WGZHQ25YdHhRSlZLaUR5d25GMHVhVnBWOFU0dWtZYzBiWTVnaGpla3ZSTnQ4VUR1UXdNYVlEUQ?oc=5",
+      "category": "Automatisme",
+      "source": "Beckhoff",
+      "date": "2026-11-26T08:00:00+00:00",
+      "description": "SPS – Smart production solutions Beckhoff"
     },
     {
       "image": "",
@@ -1158,6 +1203,15 @@
     },
     {
       "image": "",
+      "title": "TIA Portal - Aperçu des documents et des liens les plus importants - Automate - ID: 65601780",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdW9BYXo3eTIwbFU2bDY4clN4Q1QyUFFfRElHa2xNXzFwRUR6dlpaYjBpZDdQTVBJalRYckJnZU05a3J2TWNPbl9XeDNCMVBBUENvTGdQQ0w0dVZhS04zWTQ5WkxYTGZLVEMzUzJGNi1rVHE5ejRYa3ZSa1lHVFY3WGo2NVlvUmVaNVdyNHllanF2LVlOR09zZktXTHRiQmhfRV9rZ3FCOGxJcGVkNkc1amFobDFRNFF4RENKTnlKRHdENC1MZVluek9mMmxiUGhhdFFaOXJCLWxoLV9JdFE?oc=5",
+      "category": "Automatisme",
+      "source": "Siemens",
+      "date": "2026-11-23T20:54:20+00:00",
+      "description": "TIA Portal - Aperçu des documents et des liens les plus importants - Automate - ID: 65601780 Siemens"
+    },
+    {
+      "image": "",
       "title": "Le robot industriel commence à se programmer comme un agent logiciel, par modèle et par API",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHZieVN0SHN6cDFVMXFSaGh0OWRYNmM3RzY5YWQ5eFdZVE9SZ2V3SXZ4YXlxbF93bEJpaExvRGU2dzJMYWdTcXk2ZmxsZnVfaVBLMDZwWHZFaVNwVWJPRUtPZWEzQWFIQjZhNXNWZV91T0toZ1RES3BPendpZjJIZA?oc=5",
       "category": "Automatisme",
@@ -1167,21 +1221,21 @@
     },
     {
       "image": "",
-      "title": "Froid industriel : Six défis qui transforment les installations et les métiers",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUFsald3TURlVGZTMU56ZmNmQ202YmpJanZmRzdvTVpBanI1U1lPR0J2X2ZEQlJ6OU45R29SYUJ3QVNRMS1raEhzM21iQ0VwNFNCcUVtU3pyajRDOUhRUFp1R3E0U3dmZ0syYXQ4Y2dwUEdmc0JxMHVjb29aWFUyQkxST0VqZHc4ZXYwOHQ1UV85dThwUng5MmhWdTJMM3dDT1E2YWtHVENERXR5dVNVZmM1U1plZDdLaERnNFRR?oc=5",
-      "category": "Automatisme",
-      "source": "Agro Media",
-      "date": "2026-11-23T08:00:00+00:00",
-      "description": "Froid industriel : Six défis qui transforment les installations et les métiers Agro Media"
-    },
-    {
-      "image": "",
       "title": "Robots humanoïdes et domestiques : toute l’actualité",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wbElNUVhUX3k4WktTYWUxQ0UtUXF1T1JFVmxFOGtLckVIcU9wdDM1SmlVUkFXdHpUVm94QnhjOEZjVVJZSW5vTERJVUliOW9IRDNQOVlSdmNjQQ?oc=5",
       "category": "Automatisme",
       "source": "LaboMaison",
       "date": "2026-11-23T08:00:00+00:00",
       "description": "Robots humanoïdes et domestiques : toute l’actualité LaboMaison"
+    },
+    {
+      "image": "",
+      "title": "Froid industriel : Six défis qui transforment les installations et les métiers",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUFsald3TURlVGZTMU56ZmNmQ202YmpJanZmRzdvTVpBanI1U1lPR0J2X2ZEQlJ6OU45R29SYUJ3QVNRMS1raEhzM21iQ0VwNFNCcUVtU3pyajRDOUhRUFp1R3E0U3dmZ0syYXQ4Y2dwUEdmc0JxMHVjb29aWFUyQkxST0VqZHc4ZXYwOHQ1UV85dThwUng5MmhWdTJMM3dDT1E2YWtHVENERXR5dVNVZmM1U1plZDdLaERnNFRR?oc=5",
+      "category": "Automatisme",
+      "source": "Agro Media",
+      "date": "2026-11-23T08:00:00+00:00",
+      "description": "Froid industriel : Six défis qui transforment les installations et les métiers Agro Media"
     },
     {
       "image": "",
@@ -1303,15 +1357,6 @@
     },
     {
       "image": "",
-      "title": "Décarbonation et numérique : des leviers pour séduire les talents industriels",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGtxS1lSdm02NTB4UXotZWVWMHpHZnA4Mnc3V3R2WDM0YUl5UWNOd3pScWRUSnBlYWM2azRKYUxfSjhwS0xKQTlFbkpQR3QxSjZpUDBRUnQwUXpNZmQzMHhaS3VSaFVOVktwbTRyUVlUVlo2MWJIS042YmQ0OXMyNEttVjJMZFYtRzJremNMRUNIamJQQld5ZUZ1cFRhaFVBbnhobUN0V0k3SlJuUV9ONEhOU0ZZcnVFQ0JkNkRaNA?oc=5",
-      "category": "Automatisme",
-      "source": "Les Echos",
-      "date": "2026-11-17T08:00:00+00:00",
-      "description": "Décarbonation et numérique : des leviers pour séduire les talents industriels Les Echos"
-    },
-    {
-      "image": "",
       "title": "La start-up tricolore Genesis AI lève 500 millions de dollars pour accélérer dans la robotique humanoïde",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNHFQSWhOUGl5WThFSWV3X0JfdW9mbEJxdGptcXIwMkJmV3pBVFZqZ01sN3dQMWtCMzlFNHlVZU9tTHRwTWhEVmtibU9xUWFBUjlGQ1J1aEJDRnZIeTlfMmhrcDdib3EtazJTSkROTEROamJEYnhERUtZMjdTVEZvdnF4QS1yT1dXcUs4aklVaTVJOXVEQW5YX2VBZzNCNTJiSVFiTENNVUt3c0x0b1FwVXU2V0NZVk9vZzlFakRSNVFRSjVSVVk3dzAwbzlycm5OdWNmWkl0SnNwclVkdmZQRXJpcmVzbFpWTmhSN1FvbTZOX2l1Qmp3d0JocnNodkExMHdqUy1OWFJyanNlVXBFZmdRQXVSY1lYUzZsS2g4Y29FOW1XUXRmd0xldmt3WXc?oc=5",
       "category": "Automatisme",
@@ -1321,21 +1366,12 @@
     },
     {
       "image": "",
-      "title": "Rockwell Automation annonce une informatique industrielle compatible avec les processeurs graphiques, fondée sur l’informatique accélérée de NVIDIA",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPT1JZdTJoamJqcGVNaU9QbDhEQmIwdVlyYU1SaklhNUpHQXVBOVZXNnVnNzRVd1F6ckYxY3Rqd3ZWMHZ3aV85dDFQdEp5RDFaQWVUNVpvRnpNVmViSkI4YnJHdHdHTEVoRHBMUmM3UVNENzh5TzlSak1WWkNYZGF5c19VT0NiSkRvWWl1QmlWZFdQc3ljT2MtcTNNSHpaSjd2czBtc1NwMlpSNmJFX3NDbG1oUlFuQmFOeU16dk1HMDhxb2JsV3VWTjB5ejZHOTJ2ekd4TmZKdTY3RWxTZGQ2SWlVbkxwQmpGeUlVNGpRWVZUU1U?oc=5",
+      "title": "Décarbonation et numérique : des leviers pour séduire les talents industriels",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGtxS1lSdm02NTB4UXotZWVWMHpHZnA4Mnc3V3R2WDM0YUl5UWNOd3pScWRUSnBlYWM2azRKYUxfSjhwS0xKQTlFbkpQR3QxSjZpUDBRUnQwUXpNZmQzMHhaS3VSaFVOVktwbTRyUVlUVlo2MWJIS042YmQ0OXMyNEttVjJMZFYtRzJremNMRUNIamJQQld5ZUZ1cFRhaFVBbnhobUN0V0k3SlJuUV9ONEhOU0ZZcnVFQ0JkNkRaNA?oc=5",
       "category": "Automatisme",
-      "source": "Zonebourse",
+      "source": "Les Echos",
       "date": "2026-11-17T08:00:00+00:00",
-      "description": "Rockwell Automation annonce une informatique industrielle compatible avec les processeurs graphiques, fondée sur l’informatique accélérée de NVIDIA Zonebourse"
-    },
-    {
-      "image": "",
-      "title": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSXF0NGFPOHVLTGlBTUhJZ3Q5cnBpTU42ZGJSLWxoa1JIV2tSY3p0N0poLU1ZVlFLY2c0MlFYaktYdXU4Nmk3OUkxTk5XOGlReTdpOWZPWUJ3T19fVFRUZVV0bnJpUXl0NzZTMmRudXhrWEtWZzY4aVVaWUJOcW80ZzF6b0xZU0VrWE8xSGhGaGhvek5yN0hvMlJQV2xNdWs3X1J2czJSVkc3dHFvZTVFR0p2TnlVR0R5aFFaQ0FmMGRWRUVYNVRaVEZvTG9aenhTZlZ2c0o5RlV4T3RlbHNBYVVqR2lZaHBFajViR1VGaHVCNVdUZU1wd3VOVVJPdUVMTnc?oc=5",
-      "category": "Automatisme",
-      "source": "وكالة الأنباء الجزائرية",
-      "date": "2026-11-17T08:00:00+00:00",
-      "description": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays وكالة الأنباء الجزائرية"
+      "description": "Décarbonation et numérique : des leviers pour séduire les talents industriels Les Echos"
     },
     {
       "image": "",
@@ -1348,21 +1384,21 @@
     },
     {
       "image": "",
+      "title": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSXF0NGFPOHVLTGlBTUhJZ3Q5cnBpTU42ZGJSLWxoa1JIV2tSY3p0N0poLU1ZVlFLY2c0MlFYaktYdXU4Nmk3OUkxTk5XOGlReTdpOWZPWUJ3T19fVFRUZVV0bnJpUXl0NzZTMmRudXhrWEtWZzY4aVVaWUJOcW80ZzF6b0xZU0VrWE8xSGhGaGhvek5yN0hvMlJQV2xNdWs3X1J2czJSVkc3dHFvZTVFR0p2TnlVR0R5aFFaQ0FmMGRWRUVYNVRaVEZvTG9aenhTZlZ2c0o5RlV4T3RlbHNBYVVqR2lZaHBFajViR1VGaHVCNVdUZU1wd3VOVVJPdUVMTnc?oc=5",
+      "category": "Automatisme",
+      "source": "وكالة الأنباء الجزائرية",
+      "date": "2026-11-17T08:00:00+00:00",
+      "description": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays وكالة الأنباء الجزائرية"
+    },
+    {
+      "image": "",
       "title": "WEBINAR : Comment archiver, traiter et mettre à disposition vos données ?",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUXN2Ui15ZE1YMTB3RHA5Snd1Z29xeUI4UWZFMWpSbmI0ajZWVVU1ZDRKMEFZa2dZSV9XODlwTGxMdE9TUzJ0QkJONEZpS3RBeUdRbGJFdWVYT0FSbXAyTVVqZk9YTEEzd1VtZnkwNFMyUlhmM0NKTTMxNkh4SE5Lcmx3V05SZ3lRanV0aHFYN28wTFBnRHYxTHZ6Z3lhTkZLekplQndjVzV4bHNqRm95bl9jUEg4RTJwa016TTFR?oc=5",
       "category": "Automatisme",
       "source": "areal-topkapi.com",
       "date": "2026-11-16T08:00:00+00:00",
       "description": "WEBINAR : Comment archiver, traiter et mettre à disposition vos données ? areal-topkapi.com"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-16T08:00:00+00:00",
-      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1408,6 +1444,15 @@
       "source": "Fortune Business Insights",
       "date": "2026-11-16T08:00:00+00:00",
       "description": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034] Fortune Business Insights"
+    },
+    {
+      "image": "",
+      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-11-16T08:00:00+00:00",
+      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1492,24 +1537,6 @@
     },
     {
       "image": "",
-      "title": "Comment connaitre la version de l'OS chargé dans l'automate Micro ou Premium PL7 ?",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00NGZmcDZmZGFKMU1nQnNsMm5zbHRxeUV6T3k1Sno3clc1OVYtQy04bUxzSm15Y192Z096QkpYak44anVnNDFOMXJZclBwNnM?oc=5",
-      "category": "Automatisme",
-      "source": "Schneider Electric",
-      "date": "2026-11-10T08:00:00+00:00",
-      "description": "Comment connaitre la version de l'OS chargé dans l'automate Micro ou Premium PL7 ? Schneider Electric"
-    },
-    {
-      "image": "",
-      "title": "Multi Fieldbus Configuration Tool (MFCT) - ID: 109773881",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlRxZzkySVNGRnE4cndLZGZ4SFJPX2ZESFdGMTYwclllQkNrODVjRVZBU3B0S05TbWZBd3o5RVQwVktsQ2RYUVlaUWFraXVVTFVkWVN0aDhjLUU0T1lrRTRWZUdiUmJHOUtLY21ZLXl3UlNnLVFEd1NCS0lkSHM5dEQyUEVqMlAtZUVFZlp4S3hlVUt0a2hvWEtrMHpxeXp3ZjdRVDVJeEg2SWhTRkZXTGc2NnBuQTYtSEJ0TDF3?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-11-10T08:00:00+00:00",
-      "description": "Multi Fieldbus Configuration Tool (MFCT) - ID: 109773881 Siemens"
-    },
-    {
-      "image": "",
       "title": "IA dans l’industrie : du projet pilote au déploiement à grande échelle, les industriels partagent leur retour d’expérience",
       "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPU21lZTBodUVEWnVGUTJYU2xWbURhcmdhaHVNR000X1diRktkektyWTdWYlZ0SG5mR3REck81WnUwX1d4VDdoTlFjTVBOMTQ5S2FIemdtSlp5ZDFnZHFuclo0NEQwNHJpN3VBVllvdTNNOFhnZGdPSHRteXZYNWRoSW1wVVRGUkVGYWZQbEhoM1FnODVaTVFTdVQyLU5ZYmx1dmQ5aEVabVJfWlh5azNIWVJ0ZmlTZFFTWDBNWVRBYkI4NXhvOFQxczJURkw2bHl4VFhlNU9XM3ZtYjBUSVhiVG5OWktXQnNHY0x3RU95bjhpN2RISnNoZGZJTERFbHdMOTNzdEVFbGJSZzk4QnhRUlNrOU5EaXpJMFRZUmJoZw?oc=5",
       "category": "Automatisme",
@@ -1552,15 +1579,6 @@
       "source": "Schneider Electric",
       "date": "2026-11-10T08:00:00+00:00",
       "description": "What are the syslog messages on M580 CPU? Schneider Electric"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjhWV3VoYmUtNjMyNmZicTlxNTZPZnJ6dXFYd3FGWGdUVktXTW1YQ3RheWJQTlFOeWRJbzFaR0x6OVd4VnZKbjlJWU1xbG9wVnpKaGpRNURRc2JJSlJ5RldSd25qWkZ6TzF3WEF3NkVYd1BOSXlVSUtBYlZ2MGw5Z29Rc05LQkdxWGhDblJ6bTZHb3c?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-09T08:00:00+00:00",
-      "description": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034 Fortune Business Insights"
     },
     {
       "image": "",
@@ -1618,6 +1636,15 @@
     },
     {
       "image": "",
+      "title": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjhWV3VoYmUtNjMyNmZicTlxNTZPZnJ6dXFYd3FGWGdUVktXTW1YQ3RheWJQTlFOeWRJbzFaR0x6OVd4VnZKbjlJWU1xbG9wVnpKaGpRNURRc2JJSlJ5RldSd25qWkZ6TzF3WEF3NkVYd1BOSXlVSUtBYlZ2MGw5Z29Rc05LQkdxWGhDblJ6bTZHb3c?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-11-09T08:00:00+00:00",
+      "description": "Taille du marché de la fabrication assistée par ordinateur, part, croissance, prévisions, 2034 Fortune Business Insights"
+    },
+    {
+      "image": "",
       "title": "SDV : comment le logiciel transforme l’automobile",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOUhPWVI5b1YwYnltdVpVenFIbXdjOHRaRnJTV2pEU2JUZk5xc3VoT0lvZmN2dk93czVRRzVCbHhjQmVmc2JvbFBzZTJEaWNOX2dXeEUzOHBHaDhRcWdNRXhSNWQ5VG9XWGFqRGlDSVZJOVNRTE5uVWJCXzl0MEl4WlphTnNoWkU3MzEySklBRkxRSmZMNldiNjBkSEFsdw?oc=5",
       "category": "Automatisme",
@@ -1633,6 +1660,15 @@
       "source": "Siemens SiePortal",
       "date": "2026-09-04T13:24:30+00:00",
       "description": "6GK5008-0BA10-1AB2 Siemens SiePortal"
+    },
+    {
+      "image": "",
+      "title": "Søg",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ0NWMHUtQi1tYXdhUUJELV8welZQZFM3S3hGUmowVGpGX2gtZjR1V1M5SGxwZm92OEVyR0dya0hJQzRQUzdYdU1LZ09tYk96SVVVN3QyZm9wUF9XemV2UVFobTNMWjNiWEdTTlRIVHNNLUEwdGpFaHNwOEk0M2M?oc=5",
+      "category": "Automatisme",
+      "source": "Siemens SiePortal",
+      "date": "2026-08-06T04:51:56+00:00",
+      "description": "Søg Siemens SiePortal"
     },
     {
       "image": "",
@@ -1762,6 +1798,15 @@
     },
     {
       "image": "",
+      "title": "Siemens SiePortal",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tRUVCSW56Z3Y2eG5PODF5SlF4cDYwT0xEcFZRZmZKcGsyS2p2LUdHaXlYQXhkOU15XzdldTlyWVR6aXNxOVU2Mmoyd1I1N3g0TW5QckluS1p4OFFsaHVfR2hSajJCalNFa05DSDB6eVY1ZXNMR3k4dGJR?oc=5",
+      "category": "Automatisme",
+      "source": "Siemens SiePortal",
+      "date": "2025-09-28T04:40:13+00:00",
+      "description": "Siemens SiePortal Siemens SiePortal"
+    },
+    {
+      "image": "",
       "title": "3TK2810-1BA41",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GR3czSzBxT0hiYTc3X3NEdjhOYUtNdWlDZENCQjZQRzJNeDhnc0lUNmo4UDVia2RMRUYyLURtdHRvSXBqVEFNTE5qeGZfbEF3S2VJcjdtQmM0X2s1ZWxKYnFmd2t5SXF3QmlvYkFzaDlSVnNhM3NnWkViRzVpSGM?oc=5",
       "category": "Automatisme",
@@ -1798,12 +1843,12 @@
     },
     {
       "image": "",
-      "title": "Foire aux questions Schneider Electric",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tYm8tU0syUFF5SWVabWl2NG9pc3VvQktoR1pabmktSHdEVmE0MnlDTlUybTNWZFJxYWZfMUc2UUR5Y2xSNjJqUVBuSQ?oc=5",
-      "category": "Automatisme",
-      "source": "Schneider Electric",
-      "date": "2019-03-28T09:08:02+00:00",
-      "description": "Foire aux questions Schneider Electric Schneider Electric"
+      "title": "Le pont IKEA Dirigera relie Zigbee à Matter et Home Assistant",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSTd4SGcxNmFxYnQ3SmdSSGpENlZESkpaaFhNeGxDeTNzVFRnM3FtQUF0N2Y5UUxObHZUQW40Q1o4c1E0alZiTUFHY3g0UlRjS0hYNHczaVhKUUN0SWc0V0dLeGhDQU9VTzFTb0JfMzc5eHRRXzJYUC1xUUZSTnFOOF9taW1YZw?oc=5",
+      "category": "Domotique",
+      "source": "Linformatique.org",
+      "date": "2026-12-07T23:41:03+00:00",
+      "description": "Le pont IKEA Dirigera relie Zigbee à Matter et Home Assistant Linformatique.org"
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269351/39030188-super-hotte-de-noel-08-tentez-de-gagner-un-roborock-saros-20-flow-complete__800_800__0-0-2048-2048.jpg",
@@ -2133,17 +2178,6 @@
       "auto_summary": "La Galaxy Watch Ultra 2 est le top du top en matière de montre connectée pour les smartphones Android, et à ce prix-là, vous ne regretterez pas de ne pas avoir un iPhone."
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/news/26/269340/131368c6-le-rasoir-tondeuse-philips-oneblade-360-visage-corps-est-a-34-99-23__800_800__404-0-2604-2200.jpg",
-      "title": "Le rasoir-tondeuse Philips OneBlade 360 Visage + Corps est à 34,99 € (-23 %)",
-      "url": "https://www.lesnumeriques.com/rasoir-electrique/le-rasoir-tondeuse-philips-oneblade-360-visage-corps-est-a-34-99-23-n269340.html",
-      "category": "Actualités générales",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-07T17:16:00+00:00",
-      "description": "Lame 360 pivotante, quatre sabots barbe et un kit pour le corps : le rasoir-tondeuse Philips OneBlade 360 Visage + Corps QP2834/31 passe à 34,99 € chez Amazon.",
-      "full_summary": "Le rasoir-tondeuse Philips OneBlade 360 Visage + Corps est à 34,99 € (-23 %) Vendu et expédié par Amazon, le Philips OneBlade 360 Visage + Corps (QP2834/31) affiche 34,99 € contre 45,56 € précédemment, soit une remise de 23 %. Une lame qui taille, rase et dessine La lame OneBlade effectue 12 000 mouvements par minute et reste efficace sur les poils longs. Les quatre sabots barbe de 1, 2, 3 et 5 mm permettent d'entretenir une barbe de trois jours à hauteur régulière, et la lame double sens trace des contours nets. Un kit corps et des lames de rechange Cette version Visage + Corps ajoute un sabot corps de 3 mm et une protection clipsable pour les zones sensibles.",
-      "auto_summary": "Lame 360 pivotante, quatre sabots barbe et un kit pour le corps : le rasoir-tondeuse Philips OneBlade 360 Visage + Corps QP2834/31 passe à 34,99 € chez Amazon."
-    },
-    {
       "image": "https://pic.clubic.com/v1/images/2461369/raw",
       "title": "Le mini PC GMKtec G10 en barebone CHUTE à 162,39€ sur AliExpress",
       "url": "https://www.clubic.com/bons-plans-643165-le-mini-pc-gmktec-g10-en-barebone-chute-a-162-39-sur-aliexpress.html",
@@ -2153,6 +2187,17 @@
       "description": "Un mini PC vendu sans mémoire ni stockage ne séduit que ceux qui ont déjà ces pièces dans un tiroir ou qui veulent les choisir eux-mêmes. Le GMKtec G10 en barebone, à 162,39 € sur AliExpress avec le code FRCS15, s’adresse à eux, et nous pesons ce qu’il faut encore lui ajouter.",
       "full_summary": "Un mini PC vendu sans mémoire ni stockage ne séduit que ceux qui ont déjà ces pièces dans un tiroir ou qui veulent les choisir eux-mêmes. Le GMKtec G10 en barebone, à 162,39 € sur AliExpress avec le code FRCS15, s’adresse à eux, et nous pesons ce qu’il faut encore lui ajouter. Cette version barebone du GMKtec G10 est à 162,39 € sur AliExpress avec le code FRCS15, contre 177,39 € avant application du code et 205,67 € pour le prix barré, soit 21 % de moins que ce dernier. Un serveur discret ou un PC de salon, pas une machine de jeu Avec quatre cœurs, huit threads et un TDP configurable jusqu’à 25 W, le G10 vise le poste de travail, le lecteur multimédia de salon et le petit serveur domestique, des usages sur lesquels nous l’avions déjà situé.",
       "auto_summary": "Un mini PC vendu sans mémoire ni stockage ne séduit que ceux qui ont déjà ces pièces dans un tiroir ou qui veulent les choisir eux-mêmes. Le GMKtec G10 en barebone, à 162,39 € sur AliExpress avec le code FRCS15, s’adresse à eux, et nous pesons ce qu’il faut encore lui ajouter."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/26/269340/131368c6-le-rasoir-tondeuse-philips-oneblade-360-visage-corps-est-a-34-99-23__800_800__404-0-2604-2200.jpg",
+      "title": "Le rasoir-tondeuse Philips OneBlade 360 Visage + Corps est à 34,99 € (-23 %)",
+      "url": "https://www.lesnumeriques.com/rasoir-electrique/le-rasoir-tondeuse-philips-oneblade-360-visage-corps-est-a-34-99-23-n269340.html",
+      "category": "Actualités générales",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-07T17:16:00+00:00",
+      "description": "Lame 360 pivotante, quatre sabots barbe et un kit pour le corps : le rasoir-tondeuse Philips OneBlade 360 Visage + Corps QP2834/31 passe à 34,99 € chez Amazon.",
+      "full_summary": "Le rasoir-tondeuse Philips OneBlade 360 Visage + Corps est à 34,99 € (-23 %) Vendu et expédié par Amazon, le Philips OneBlade 360 Visage + Corps (QP2834/31) affiche 34,99 € contre 45,56 € précédemment, soit une remise de 23 %. Une lame qui taille, rase et dessine La lame OneBlade effectue 12 000 mouvements par minute et reste efficace sur les poils longs. Les quatre sabots barbe de 1, 2, 3 et 5 mm permettent d'entretenir une barbe de trois jours à hauteur régulière, et la lame double sens trace des contours nets. Un kit corps et des lames de rechange Cette version Visage + Corps ajoute un sabot corps de 3 mm et une protection clipsable pour les zones sensibles.",
+      "auto_summary": "Lame 360 pivotante, quatre sabots barbe et un kit pour le corps : le rasoir-tondeuse Philips OneBlade 360 Visage + Corps QP2834/31 passe à 34,99 € chez Amazon."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/11/cricut-maker-5-15-1280x853.jpg",
@@ -3031,15 +3076,6 @@
       "auto_summary": "La crise de la RAM, qui se traduit par une explosion des coûts, et Google le prend en compte dans son cahier des charges. C'est avec cet élément en ligne de mire que le géant américain dévoile Android 18, dans une première version bêta disponible moins d'un an après la Bêta 1 d'Android 17."
     },
     {
-      "image": "",
-      "title": "PEM Motion : camions électriques et piles à hydrogène",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTHdhVFRBckFsSW1wY2llOWF1SU15X0Q3OWw0NWRaVTF5TzFkLS11MnVKcVhYNkIxZnNDWV9ZQkk2NHJKVzhFQkVtNFFqMEpjMzY3YVFrcnBOcGJPV2Vfb2RzZ3ljRjFCeWdJdDhtRzluXzJlOW05ZGoySFUwUzlzZHpheEhCbjZMbXRZaW9TMmVRbXROdV94czV4ZV9iMHNnNm9ac0VmUUVNRHJyYUt1a0NHaFV0SmRIY0FVSGVQYw?oc=5",
-      "category": "Électricité",
-      "source": "KarloBag.eu",
-      "date": "2026-12-07T12:41:08+00:00",
-      "description": "PEM Motion : camions électriques et piles à hydrogène KarloBag.eu"
-    },
-    {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/guide-voitures-gta-6-1280x853.jpg",
       "title": "GTA 6 : notre guide pour trouver les voitures rares, exclusives ou spéciales du jeu",
       "url": "https://www.journaldugeek.com/2026/12/07/gta-6-notre-guide-pour-trouver-les-voitures-rares-exclusives-ou-speciales-du-jeu/",
@@ -3394,15 +3430,6 @@
       "description": "Attendue en 2027, la future Peugeot 208 électrique mise sur une architecture 800 V pour viser une recharge rapide en 15 minutes, inédite sur son segment.",
       "full_summary": "Future Peugeot 208 électrique : une recharge en 15 minutes pour distancer la concurrence dès 2027 Lancée en 2019, l’actuelle Peugeot 208 électrique, la e-208, accuse désormais le poids des années face aux modèles récents. Alors que les prototypes de la troisième génération circulent déjà, les premières informations officielles promettent une recharge rapide clairement à la hauteur pour son lancement en 2027. L’architecture 800 V pour une recharge en 15 minutes, le pari de la prochaine Peugeot e-208 Aujourd’hui, la Peugeot e-208 dispose d’une autonomie correcte de 400 km, avec une charge rapide plafonnant à 100 kW. Pour rattraper son retard, la troisième génération inaugurera la toute nouvelle plateforme électrique STLA One, dotée de la technologie “cell-to-body”.",
       "auto_summary": "Attendue en 2027, la future Peugeot 208 électrique mise sur une architecture 800 V pour viser une recharge rapide en 15 minutes, inédite sur son segment."
-    },
-    {
-      "image": "",
-      "title": "Meltwater lance deux agents IA pour sélectionner les influenceurs et analyser les campagnes",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmhVOFdBeFRrREJBcG5waEgxMjVZaEtFU1JTVE83Z3k0YWw2T3dOUUZCMGllNHpfZnFqSGZuVGgwLWIxQjJxVkktOGRKZ2o3WXZwU1NnV3Rtd1ZoWHZCaHo3WlItQ3NtbVRuSVZta0dwNmFFNWdUbHRMRGRKS2xwUlFKRU9OUkVIeDQtRkNxSnA1VzhydERSSWZGY18xZzhGb2JEX21oVnA3M0NkUEZLMHZTcWdLU29TQ1Mwd3otNERrakZMYkNB0gHMAUFVX3lxTE8zNy0tMm04S09Sc3o2dlhmdHVpUU9ndXlTeHBuWk5uczNYUnBLY0kyc3dZLS1UbHg3QjRKQzVLN2dnSzlXRHc3Zko3S2FxNHVCWTB6Z01GS29ERk8za3B5bkMyZGhnakNWSjUyUG9NY0QwOXZkOUZrX0Y0M2RBYV9QWXkwOXJ3Mm81dFNnT2gyMnZNVkJCek9kQVNUckVFdmk1cEFoQ0x2NDNJN2xjNjFDSFFwM2pGTm9PVUJSX2ViTGtrQldHQlJXMFZJdQ?oc=5",
-      "category": "IA",
-      "source": "Les Gens d'Internet",
-      "date": "2026-12-07T10:18:30+00:00",
-      "description": "Meltwater lance deux agents IA pour sélectionner les influenceurs et analyser les campagnes Les Gens d'Internet"
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/iphone-duo-penurie-ecrans-reparation-apple-store-1280x853.jpg",
@@ -4034,9 +4061,9 @@
       "source": "cert.ssi.gouv.fr",
       "date": "2026-12-07T00:00:00+00:00",
       "description": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
+      "full_summary": "Objet : Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risques - Contournement de la politique de sécurité - Injection de code indirecte à distance (XSS) Systèmes affectés - Microsoft Exchange Server Subscription Edition RTM Les versions d'Exchange Server 2016 et 2019, ne bénéficient plus d'aucun support et sont considérées comme vulnérables par l'éditeur. Résumé Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité lorsqu'un utilisateur ouvre un courriel piégé dans Outlook Web…",
       "related_sources": [],
-      "auto_summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique...",
-      "full_summary": "Objet : Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risques - Contournement de la politique de sécurité - Injection de code indirecte à distance (XSS) Systèmes affectés - Microsoft Exchange Server Subscription Edition RTM Les versions d'Exchange Server 2016 et 2019, ne bénéficient plus d'aucun support et sont considérées comme vulnérables par l'éditeur. Résumé Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité lorsqu'un utilisateur ouvre un courriel piégé dans Outlook Web…"
+      "auto_summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique..."
     },
     {
       "image": "",
@@ -4158,6 +4185,15 @@
       "auto_summary": "Vider un bouchon de lessive ou d’adoucissant en plus ne lave pas mieux. Au contraire, ce réflexe encrasse votre machine, rend le linge rêche et favorise les mauvaises odeurs. Explications."
     },
     {
+      "image": "",
+      "title": "Test Bluetti FridgePower : la batterie de secours murale pensée pour sauver votre frigo lors d’une coupure",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrOVhkMlBabTF6Rm1PdkRWTjVsdWZjZkdONW9DOFBOejV3TENwR2VhS053bGRoa2ZCNnpuWElxUXlqZmNyT1lVb2Fic0R6T3BFUXpOQVhJMzE3TDN0YnF5WExTZW5hQnRRcFE?oc=5",
+      "category": "Domotique",
+      "source": "Meilleure-Innovation",
+      "date": "2026-12-06T15:30:00+00:00",
+      "description": "Test Bluetti FridgePower : la batterie de secours murale pensée pour sauver votre frigo lors d’une coupure Meilleure-Innovation"
+    },
+    {
       "image": "https://pic.clubic.com/v1/images/2484511/raw",
       "title": "La justice veut fermer BrixHub, le site qui revend vos données volées",
       "url": "https://www.clubic.com/actualite-642949-la-justice-veut-fermer-brixhub-un-site-qui-revend-des-donnees-volees.html",
@@ -4176,6 +4212,15 @@
       "source": "Brief IA",
       "date": "2026-12-06T11:04:50+00:00",
       "description": "DoorDash signale une intrusion menée avec des outils d'IA Brief IA"
+    },
+    {
+      "image": "",
+      "title": "GTA 6 sur PC, Home Assistant débordé, Wero chez BoursoBank : les news de la semaine",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHJoeUpudWdzemNTSVpOeVJaX3pWYmJZeUNGelVRekwxQ3ZxQXdfaHpFMHVTbnZ4cmhUWk1QbHFvV2JKUnZ6RzFmdVI4cWt5SEFZc3gxN3c0Ujk4WHZ5WVd4SXptNi1wc09VXzJQa0hranVNU21INEVOekxiSTBiSGtTaG94a2VvcGllYW9kN3dLb1RFV1RyUjBOU20teUhUZDBTY2RKQTc0d3pwZ1NJVHVWaEV0ZG5ndlJ3aGlTUV9yLWZHcW5sLXhhZ0FtU0k?oc=5",
+      "category": "Domotique",
+      "source": "Frandroid",
+      "date": "2026-12-06T11:00:00+00:00",
+      "description": "GTA 6 sur PC, Home Assistant débordé, Wero chez BoursoBank : les news de la semaine Frandroid"
     },
     {
       "image": "",
@@ -4335,6 +4380,15 @@
       "auto_summary": "Un étudiant japonais a eu l'idée de générer 600 millions de fausses données personnelles avec l'intelligence artificielle avec un objectif : piéger les pirates qui adorent les dérober pour ensuite se les revendre sur les forums illégaux."
     },
     {
+      "image": "",
+      "title": "OpenDisplay rejoint l’Open Home Foundation : des écrans E-Ink sans fil pour Home Assistant",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamVXTDl2NlNzN3BqRlVJNTdfRTRNNFBEemlELTRRbGNjZXJGV2hpSk1QaEs1dk94dzZVdnZpR3M4WmoweEZ1ZThEM1BqLUcwSTVBTWlSODJoN2VSUHhzdXJnYzZhWXJDd3JYbDZfb25za2d4cnNTb0xVcTVxaVk4VTl4cjhoQkZhTkRWSVV3SWtycUE?oc=5",
+      "category": "Domotique",
+      "source": "Planet Sans Fil",
+      "date": "2026-12-05T17:44:12+00:00",
+      "description": "OpenDisplay rejoint l’Open Home Foundation : des écrans E-Ink sans fil pour Home Assistant Planet Sans Fil"
+    },
+    {
       "image": "https://pic.clubic.com/v1/images/2484478/raw",
       "title": "Des pirates auraient utilisé l’IA contre la CIA et le FBI",
       "url": "https://www.clubic.com/actualite-642919-des-pirates-auraient-utilise-l-ia-contre-la-cia-et-le-fbi.html",
@@ -4372,6 +4426,15 @@
       "description": "Un concessionnaire BMW de Toronto a annulé une offre de rachat de 27 162,79 dollars canadiens proposée à un client par son IA. Mais c'était avant de finalement se rétracter et d'honorer le contrat. Une grosse bourde qui a coûté 7 000 dollars canadiens en plus à ce concessionnaire BMW.",
       "full_summary": "L'IA de BMW se plante et fait une grosse offre de reprise à un client, le concessionnaire est contraint d'accepter Le robot conversationnel, appelé Quinn, s'est fait passer pour un employé humain pendant tout l'échange de textos avec le client. Le concessionnaire estime la vraie valeur de rachat autour de 20 000 dollars canadiens, soit un écart de plus de 7 000 dollars que l'IA a accordé en trop. Quinn a aussi accepté une contre-offre du client à 28 000 dollars et a jugé la somme \"raisonnable\", puis a fixé un rendez-vous au concessionnaire à 15h30 pour signer le contrat. Après que Radio-Canada ait contacté le BMW de Toronto pour cette affaire, le concessionnaire est revenu sur sa décision et a maintenu l'offre de 27 162,79 dollars canadiens.",
       "auto_summary": "Un concessionnaire BMW de Toronto a annulé une offre de rachat de 27 162,79 dollars canadiens proposée à un client par son IA. Mais c'était avant de finalement se rétracter et d'honorer le contrat. Une grosse bourde qui a coûté 7 000 dollars canadiens en plus à ce concessionnaire BMW."
+    },
+    {
+      "image": "",
+      "title": "Engie lance ses premières batteries au Brésil : 370 MW dans l’État de Bahia",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pclRtVnBQRWhNZ2VQOElzOVgyMDVPYWV3SGV4UVJVLWtpUVZXUFN3d0g1M2FBQ0JnUFd4YkhFelhnVGVVaFBzWGJ0UTFGMm0yNkhwOEZvX3BUSXFmdExxX05WNElIS1V6SlByV2czQQ?oc=5",
+      "category": "Électricité",
+      "source": "business-times.fr",
+      "date": "2026-12-05T11:41:00+00:00",
+      "description": "Engie lance ses premières batteries au Brésil : 370 MW dans l’État de Bahia business-times.fr"
     },
     {
       "image": "",
@@ -4690,38 +4753,6 @@
       "description": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
       "full_summary": "Jusqu’à 30 % de productivité supplémentaire grâce à l’intelligence artificielle : la promesse a de quoi séduire les dirigeants. Pour Gualtiero Bazzana, Directeur exécutif et CAIO chez ALTEN Group, le changement de perspective est essentiel : « Le sujet n'est pas la productivité de l'IA, c'est la capture de valeur. Gagner du temps ne suffit pas : la valeur n'apparaît que lorsque la capacité libérée est activement réaffectée, pour produire plus, livrer plus vite ou améliorer la marge ». Un gain de productivité de 90 % ne signifie pas 90 % de performance en plus Sur plus de 900 cas d'usage identifiés par ALTEN dans 500 projets initialement lancés sans IA, le gain moyen de productivité constaté s'établit ainsi à 11 %, avec des variations de 6 à 25 % selon les activités.",
       "auto_summary": "L’article Le potentiel de l’IA se mesure à la valeur créée, pas aux seuls gains de productivité est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
-    },
-    {
-      "image": "https://pic.clubic.com/v1/images/2484208/raw",
-      "title": "L'IA menace-t-elle nos systèmes de chiffrement ? À l'origine de l'alerte de la NSA, OpenAI et Anthropic auraient été priées de suspendre leurs recherches",
-      "url": "https://www.clubic.com/actualite-642727-l-ia-menace-t-elle-nos-systemes-de-chiffrement-a-l-origine-de-l-alerte-de-la-nsa-openai-et-anthropic-auraient-ete-priees-de-suspendre-leurs-recherches.html",
-      "category": "IA",
-      "source": "clubic.com",
-      "date": "2026-12-04T09:56:00+00:00",
-      "description": "On commence à en savoir plus sur les découvertes qui ont conduit les autorités américaines à appeler à accélérer la transition vers la cryptographie post-quantique. D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient êtr",
-      "full_summary": "D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient être menacés par l'intelligence artificielle plus tôt que prévu. Mercredi 2 décembre, la NSA pressait les responsables des systèmes informatiques de sécurité nationale d'accélérer leur migration vers la cryptographie post-quantique, un appel soutenu dans la foulée par huit géants américains de la tech. Les autorités US avaient alors expliqué avoir été informées par des entreprises spécialisées dans l'intelligence artificielle de découvertes susceptibles d'affecter la sécurité d'algorithmes cryptographiques aujourd'hui utilisés. OpenAI et Anthropic auraient alerté les autorités américaines D'après plusieurs sources interrogées par le Financial Times, ce sont donc OpenAI et Anthropic qui…",
-      "auto_summary": "On commence à en savoir plus sur les découvertes qui ont conduit les autorités américaines à appeler à accélérer la transition vers la cryptographie post-quantique. D'après le Financial Times, OpenAI et Anthropic auraient réalisé des avancées en cryptanalyse suggérant que nos algorithmes cryptographiques pourraient êtr"
-    },
-    {
-      "image": "https://www.actuia.com/storage/uploads/generated/11667-ifwcd5wn-1200.jpg",
-      "title": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-      "url": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
-      "category": "Actualités générales",
-      "source": "actuia.com",
-      "date": "2026-12-04T09:43:42+00:00",
-      "description": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
-      "full_summary": "INC Ransom affirme détenir des logiciels et de la documentation liés aux puces, des pilotes, des configurations, des paquets logiciels sous accord de confidentialité, des feuilles de route et des prototypes de la plateforme Vera Rubin, d'après The Register. Le 3 décembre, Nvidia a répondu à BFM Tech qu'elle n'avait rien à communiquer, d'après Presse-Citron, et n'a pas répondu à The Register. La chercheuse Rasa Jurgutytė, citée par Presse-Citron, y relève des listes de composants, des configurations de centres de données et des détails de fabrication, avec des références à Ingrasys, fournisseur connu de Nvidia. Elle s'accorde avec la déclaration du 19 novembre sans la prouver, et rien de ce qu'un groupe ou l'autre a montré n'établit une intrusion dans le réseau de Nvidia."
-    },
-    {
-      "image": "https://www.01net.com/app/uploads/2026/12/Motorola-Razr-Flex-27-couleurs-1344x896.jpg",
-      "title": "Le premier smartphone pliant format passeport de Motorola se montre sous toutes les coutures (et il est beau)",
-      "url": "https://www.01net.com/actualites/motorola-razr-flex-27-montre-sous-toutes-les-coutures.html",
-      "category": "Smartphones",
-      "source": "01net.com",
-      "date": "2026-12-04T09:21:56+00:00",
-      "description": "Grosse fuite pour Motorola qui voit son premier smartphone pliant au format passeport, le Razr Flex 27, dévoilé à travers plusieurs images basées sur des rendus.",
-      "auto_summary": "Grosse fuite pour Motorola qui voit son premier smartphone pliant au format passeport, le Razr Flex 27, dévoilé à travers plusieurs images basées sur des rendus.",
-      "full_summary": "Attendu pour début 2027, le Motorola Razr Flex 27 viendrait directement concurrencer le Galaxy Z Fold 8 et l’iPhone Duo. Un pliant haut de gamme pour concurrencer Samsung et Apple Motorola n’en est pas à son premier smartphone pliant. Après le format clapet du Razr 60 Ultra et le format livre du Razr Fold, la marque se penche logiquement sur le fameux format passeport popularisé chez nous par le Galaxy Z Fold 8 et l’iPhone Duo. Attendu pour 2027, le smartphone pliant au format passeport de Motorola pourrait être dévoilé à l’occasion du CES 2027 de Las Vegas qui se tient début janvier."
     }
   ]
 }
