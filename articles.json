@@ -1,28 +1,18 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 96,
-    "failed": 20,
+    "successful": 80,
+    "failed": 36,
     "sources": [
-      {
-        "source": "frandroid.com",
-        "ok": true,
-        "articles": 15
-      },
       {
         "source": "numerama.com",
         "ok": true,
         "articles": 15
       },
       {
-        "source": "usinenouvelle.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "journaldugeek.com",
+        "source": "frandroid.com",
         "ok": true,
-        "articles": 30
+        "articles": 15
       },
       {
         "source": "maddyness.com",
@@ -30,9 +20,9 @@
         "articles": 10
       },
       {
-        "source": "frandroid.com",
-        "ok": true,
-        "articles": 15
+        "source": "usinenouvelle.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "01net.com",
@@ -40,14 +30,9 @@
         "articles": 30
       },
       {
-        "source": "home-assistant.io",
+        "source": "frandroid.com",
         "ok": true,
-        "articles": 20
-      },
-      {
-        "source": "lesnumeriques.com",
-        "ok": true,
-        "articles": 10
+        "articles": 15
       },
       {
         "source": "actuia.com",
@@ -55,7 +40,12 @@
         "articles": 15
       },
       {
-        "source": "01net.com",
+        "source": "lesnumeriques.com",
+        "ok": true,
+        "articles": 11
+      },
+      {
+        "source": "journaldugeek.com",
         "ok": true,
         "articles": 30
       },
@@ -70,9 +60,24 @@
         "articles": 30
       },
       {
+        "source": "01net.com",
+        "ok": true,
+        "articles": 30
+      },
+      {
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
+      },
+      {
         "source": "neozone.org",
         "ok": true,
         "articles": 20
+      },
+      {
+        "source": "cert.ssi.gouv.fr",
+        "ok": true,
+        "articles": 40
       },
       {
         "source": "automationworld.com",
@@ -80,29 +85,9 @@
         "articles": 0
       },
       {
-        "source": "controleng.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "clubic.com",
+        "source": "home-assistant.io",
         "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "clubic.com",
-        "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "pv-magazine.fr",
-        "ok": true,
-        "articles": 10
-      },
-      {
-        "source": "cert.ssi.gouv.fr",
-        "ok": true,
-        "articles": 40
+        "articles": 20
       },
       {
         "source": "lembarque.com",
@@ -115,7 +100,17 @@
         "articles": 40
       },
       {
-        "source": "controlglobal.com",
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
+      },
+      {
+        "source": "pv-magazine.fr",
+        "ok": true,
+        "articles": 10
+      },
+      {
+        "source": "controleng.com",
         "ok": false,
         "articles": 0
       },
@@ -146,48 +141,18 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
+        "source": "controlglobal.com",
+        "ok": false,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": false,
         "articles": 0
-      },
-      {
-        "source": "automation.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 34
       },
       {
         "source": "news.google.com",
@@ -197,7 +162,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
       },
       {
         "source": "news.google.com",
@@ -216,8 +186,33 @@
       },
       {
         "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 2
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -241,6 +236,11 @@
       },
       {
         "source": "news.google.com",
+        "ok": true,
+        "articles": 10
+      },
+      {
+        "source": "plcopen.org",
         "ok": false,
         "articles": 0
       },
@@ -257,12 +257,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 38
+        "articles": 5
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 5
+        "articles": 38
       },
       {
         "source": "news.google.com",
@@ -275,8 +275,13 @@
         "articles": 8
       },
       {
-        "source": "plcopen.org",
-        "ok": false,
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -287,17 +292,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 3
       },
       {
         "source": "news.google.com",
@@ -308,186 +303,6 @@
         "source": "news.google.com",
         "ok": false,
         "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 8
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 25
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 8
       },
       {
         "source": "industrialcyber.co",
@@ -497,7 +312,52 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 20
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "automation.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -512,11 +372,91 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 26
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -532,6 +472,96 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 8
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 8
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 20
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 10
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 4
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 66
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -547,37 +577,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 66
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 7
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 58
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 73
       },
       {
         "source": "industrie-techno.com",
@@ -586,9 +586,29 @@
       }
     ]
   },
-  "updated_at": "2026-12-10T15:01:31.814623+00:00",
-  "successful_feeds": 96,
+  "updated_at": "2026-12-10T15:31:26.454291+00:00",
+  "successful_feeds": 80,
   "articles": [
+    {
+      "image": "",
+      "title": "UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats",
+      "url": "https://industrialcyber.co/regulation-standards-and-compliance/uk-unveils-national-cyber-action-plan-to-counter-state-backed-cyberattacks-ransomware-and-emerging-ai-enabled-threats/",
+      "category": "Automatisme",
+      "source": "industrialcyber.co",
+      "date": "2026-12-10T15:25:47+00:00",
+      "description": "The U.K. government launched its National Cyber Action Plan, outlining more than 40 measures to strengthen national cyber... The post UK unveils National Cyber Action Plan to counter state-backed cyberattacks, ransomware and emerging AI-enabled threats appeared first on Industrial Cyber .",
+      "full_summary": "Le gouvernement a lancé son Plan d'action national pour la cybersécurité, qui énonce plus de 40 mesures visant à renforcer les défenses nationales contre les cyberattaques soutenues par des États, les rançongiciels et les menaces émergentes liées à l'IA. Pour contrer ces menaces en constante évolution, la cybersécurité doit être considérée comme un risque majeur pour les entreprises et non comme un simple problème technique, ce qui nécessite une action urgente et coordonnée de la part des pouvoirs publics, des entreprises et des services publics. Le plan vise à renforcer la cyber-résilience dans l’ensemble du pays et dans ses chaînes d’approvisionnement, en affirmant clairement que la cybersécurité n’est pas facultative grâce à des normes claires, à une réglementation ciblée et à des services garantis destinés à renforcer la résilience des services publics fournis localement, parallèlement à des innovations pionnières à l’échelle nationale. Cela fait suite aux travaux antérieurs menés sous ce gouvernement, notamment le Plan d'action gouvernemental pour la cybersécurité en 2026 visant à…"
+    },
+    {
+      "image": "",
+      "title": "US urges voluntary cyber vulnerability disclosures as aging IT, OT systems expose critical infrastructure to mounting risks",
+      "url": "https://industrialcyber.co/vulnerabilities/us-urges-voluntary-cyber-vulnerability-disclosures-as-aging-it-ot-systems-expose-critical-infrastructure-to-mounting-risks/",
+      "category": "Automatisme",
+      "source": "industrialcyber.co",
+      "date": "2026-12-10T15:23:28+00:00",
+      "description": "The White House recommended that federal departments and agencies review existing cybersecurity policies and regulatory authorities to encourage... The post US urges voluntary cyber vulnerability disclosures as aging IT, OT systems expose critical infrastructure to mounting risks appeared first on Industrial Cyber .",
+      "full_summary": "Les infrastructures critiques ont accumulé des vulnérabilités en raison du report de leur modernisation, tandis que les préoccupations liées à la responsabilité réglementaire découragent les signalements volontaires et entravent l'identification et la correction coordonnées des risques. Dans un mémorandum publié cette semaine, la Super Intelligence Force (SIF) de l'administration, le Bureau de la politique scientifique et technologique et le Bureau du directeur national de la cybersécurité ont appelé à l'adoption de mesures visant à réduire la responsabilité réglementaire des organisations qui signalent de bonne foi des faiblesses et des incidents en matière de cybersécurité, afin de favoriser les mesures de réparation et de prévention. Il a également mis en évidence le vieillissement et l'interconnexion croissante des systèmes informatiques et des systèmes de technologie opérationnelle dans les secteurs des infrastructures critiques, en faisant valoir qu'un partage plus important des informations aiderait les pouvoirs publics et les entreprises à identifier les vulnérabilités communes, à coordonner les mesures correctives et à renforcer les…"
+    },
     {
       "image": "",
       "title": "Un salarié de l'industrie sur cinq a plus de 55 ans : « Les entreprises doivent reprendre la main sur la formation des ingénieurs",
@@ -713,15 +733,6 @@
     },
     {
       "image": "",
-      "title": "Fluke porte ses caméras acoustiques ii1050 et ii1030 à 202 microphones",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTjB6RDRoRWpJZEtQeHVzcTcwbS1obVFpWE5nM1VIS2E2NlE1Y25Dem9jbWdCT2RpeTJxNWVERkRNamNrcnVmWFdsTk9DYmhHeFZUOXhDRU5mQnpMcF9QVnlVWC1fSWx2QXlVNjRkVDRHMUtWYmxPaEY4RnlPX212RkN6NHNNWWZhS1BzS2otcU5ZRE5hV014SkEtbE40UXExRTVRWjlGeEdRbWVTb1B5WjJxT1VySUJSRW9J?oc=5",
-      "category": "Automatisme",
-      "source": "Contrôles Essais Mesures",
-      "date": "2026-12-09T06:41:54+00:00",
-      "description": "Fluke porte ses caméras acoustiques ii1050 et ii1030 à 202 microphones Contrôles Essais Mesures"
-    },
-    {
-      "image": "",
       "title": "Vos contacts Panorama & COOX",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12eHFRbzBtNTJWV21mWXhIT3hYMXJYSjZON25yamR1SmVNcDlWeUdydFl2UjZwNnE5ak5ZNFFRZ3I5SG5WNGtCdENSRQ?oc=5",
       "category": "Automatisme",
@@ -805,26 +816,6 @@
       "full_summary": "Les fichiers récupérés dans l’espace de travail plus vaste ont également permis d’établir un lien entre les opérateurs et des campagnes d’hameçonnage diffusant la porte dérobée BADNEWS, fournissant ainsi des preuves reliant leur activité d’intrusion concrète à des opérations de cyberespionnage observées précédemment. Group-IB a identifié que les campagnes utilisaient des boîtes aux lettres d'entreprise compromises et des documents légitimes volés comme leurres d'hameçonnage, avec des liens malveillants renvoyant à des archives RAR protégées par mot de passe contenant des fichiers LNK qui déclenchaient des commandes PowerShell masquées. Group-IB a attribué l'activité à Patchwork avec un degré de certitude élevé, sur la base des preuves recueillies dans l'espace de travail exposé, notamment des enregistrements d'e-mails concordants reliant les opérateurs à des campagnes de phishing observées indépendamment. Group-IB a précisé que cette activité impliquait des tentatives d’intrusion concrètes et de multiples campagnes de phishing ciblant le gouvernement…"
     },
     {
-      "image": "https://industrialcyber.co/wp-content/uploads/2026/03/Palo-Alto-Vendor-AI.webp",
-      "title": "Palo Alto exec urges NATO, governments to deepen operational cyber collaboration against hybrid threats",
-      "url": "https://industrialcyber.co/threat-landscape/palo-alto-exec-urges-nato-governments-to-deepen-operational-cyber-collaboration-against-hybrid-threats/",
-      "category": "Automatisme",
-      "source": "industrialcyber.co",
-      "date": "2026-12-08T06:06:18+00:00",
-      "description": "Palo Alto Networks pushed for stronger operational collaboration between governments, NATO allies and critical infrastructure operators to counter... The post Palo Alto exec urges NATO, governments to deepen operational cyber collaboration against hybrid threats appeared first on Industrial Cyber .",
-      "full_summary": "Helmut Reisinger, PDG de Palo Alto Networks pour la région EMEA et l'Amérique latine, a déclaré que les cyber-adversaires ciblent de plus en plus les infrastructures nationales critiques, les services publics essentiels et les institutions démocratiques, ce qui fait de la cybersécurité un élément central de la défense collective, de la dissuasion et de la stabilité sociétale. S'appuyant sur les discussions qui ont eu lieu lors de la récente conférence de l'OTAN sur la cyberdéfense à Bruxelles, l'entreprise a souligné la nécessité d'une collaboration public-privé plus approfondie, active et multidirectionnelle afin d'améliorer la connaissance de la situation et d'accélérer la réponse aux incidents. Nous devons développer au préalable une mémoire musculaire opérationnelle par le biais d’exercices de simulation institutionnalisés entre les secteurs public et privé, de jeux de guerre conjoints et de tests de résistance des procédures. Palo Alto Networks a déclaré qu'il s'agissait d'aligner les priorités stratégiques sur les capacités opérationnelles et de renforcer la coopération entre l'OTAN, les gouvernements alliés et…"
-    },
-    {
-      "image": "https://industrialcyber.co/wp-content/uploads/2026/09/ENISA2.webp",
-      "title": "ENISA joins CISA and MITRE as CVE Top-Level Root, expanding Europe’s role in global vulnerability management",
-      "url": "https://industrialcyber.co/threats-attacks/enisa-joins-cisa-and-mitre-as-cve-top-level-root-expanding-europes-role-in-global-vulnerability-management/",
-      "category": "Automatisme",
-      "source": "industrialcyber.co",
-      "date": "2026-12-08T06:04:03+00:00",
-      "description": "The European Union Agency for Cybersecurity (ENISA) has joined the Common Vulnerabilities and Exposures (CVE) Program as a... The post ENISA joins CISA and MITRE as CVE Top-Level Root, expanding Europe’s role in global vulnerability management appeared first on Industrial Cyber .",
-      "full_summary": "L’ENISA rejoint la CISA et MITRE en tant que racine de premier niveau du CVE, renforçant ainsi le rôle de l’Europe dans la gestion mondiale des vulnérabilités L’Agence de l’Union européenne pour la cybersécurité (ENISA) a rejoint le programme Common Vulnerabilities and Exposures (CVE) en tant que racine de premier niveau (TL-Root), aux côtés de la Cette décision fait de l’ENISA la première autorité TL-Root en dehors des États-Unis, ce qui confère à l’Europe un rôle accru dans la gestion des vulnérabilités à l’échelle mondiale. Le rôle élargi comprend le recrutement, l'intégration, la formation et le soutien des autorités de numérotation CVE et des racines européennes dans son champ d'application ; la garantie d'une application cohérente des règles et des processus du programme CVE ; le soutien à la qualité et à la rapidité des informations sur les vulnérabilités ; et la coordination de la résolution des litiges et des problèmes opérationnels. « En travaillant en étroite collaboration avec la CISA, le MITRE et nos partenaires du monde entier, l’ENISA renforce le programme CVE en tant que… »"
-    },
-    {
       "image": "",
       "title": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
       "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
@@ -845,12 +836,12 @@
     },
     {
       "image": "",
-      "title": "ABB présente Intelleqt, le moteur industriel qui se surveille lui-même",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPempTQ2NMemlqRHhVUGdWaHlLZW9nYkhpNTdsLVlRWTAtTTNhSW9FMjNlN3dzV3pINDFyenE5QV9jeFplTTlxZnBvUk9ZeXJFN0otWU1sWThUNGwzLUJoSjhGTDRTQ09ackpOWjZXeFh4STVBeFR2aWhiVndjd1oxQVQ1WmpnODFnZUpNSUR1cU1jOXNRUS1sa250WXlLRlMwSlVEanNRSW0yV25PLUE?oc=5",
+      "title": "DV Group ouvre un nouveau site dans le Sud-Ouest",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZDBvMmJaMDhVVVJUT1ZJUV8wcF9WZmg1MDdRWnVxNU5aLTlVNDh4QVZJMl9uaEtoZDZOQ29sMXVPU3NxaVkxN2U2eUxOMlhDRXN6Z3lENnN0eGMxeFctaHNTZ2xJQ3F6RzFyOFRrWTgzX0lIU21hRi1fQnpCQnFnNEV4WUdyVWJERFptUlppdnlfOFE?oc=5",
       "category": "Automatisme",
-      "source": "Foro3D",
-      "date": "2026-12-07T14:45:00+00:00",
-      "description": "ABB présente Intelleqt, le moteur industriel qui se surveille lui-même Foro3D"
+      "source": "Mesures",
+      "date": "2026-12-07T15:28:49+00:00",
+      "description": "DV Group ouvre un nouveau site dans le Sud-Ouest Mesures"
     },
     {
       "image": "",
@@ -890,15 +881,6 @@
     },
     {
       "image": "",
-      "title": "Marché des systèmes de refroidissement hybrides à l'horizon 2035 : la demande des semiconducteurs et des centres de données soutient une croissance annuelle de 8 à 12 % - Actualités et statistiques",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcm1OS3BCSE9YZk9YRk1uUXVRR2xHeWxGanFVLS0td1hzbkpIX2lseXFic083bzdET2tacTJESzFidHVpRmQyd08xb2QxLU51VzZvN0ExdjBVNTUxUDRUUzlFWVZrRGE5SXVJT09MTjNlRDlxdDg2SWdZanA3akhvbHdKTk5Nci1USmlUWlQ4MEozd1JnTmtqZDBCTGUwZjNmdkVfSVdCZ0NSbnoyM3UtMUluUHdJSENiQmtVZVRTdE1xbWVlek1La2ZHUU1MOEU0SjI2ellOMjNzcnJkUUlXR1NnT1JKdnV2ejdBLWFvVVVraU0?oc=5",
-      "category": "Automatisme",
-      "source": "IndexBox",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Marché des systèmes de refroidissement hybrides à l'horizon 2035 : la demande des semiconducteurs et des centres de données soutient une croissance annuelle de 8 à 12 % - Actualités et statistiques IndexBox"
-    },
-    {
-      "image": "",
       "title": "La décarbonation de la chaleur industrielle passe aussi par la simulation",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQcjhDdzJLbUprbDFwTkxQbGxveXpSTGhYVm90ZnczWmJSc0RsRnVGb3JWd2F0b294XzVRTU81cXhkTnVISTRkU2dhRkhrekhVQWlMeE1CVkZJS1k5MEZQbGVKeHNSR2djb1M0WkpiMlNOUUZNb1h2TFpmXzdZd21IN19oeXZDS2VRMDZRdDVrLWxhR3ZNS1lEN29nWW1PckctaEdpY24yTzNST2RKQ2NUYlo4aGVOSThHbDh5bVlRd18yLVVLdmtzblVsOHhEdHJQeUozZ3pyOXhnNEdoMm5LRXU3ODR0eVVtTlhwOFl0MkN1ZEdsbjc4djNIQ08yY2ZyOHlOcVdRNVpGcm1vTHhOQVM2OF8wZkk1QmJUWEg3a1QzWm5jWDZ5SWp3?oc=5",
       "category": "Automatisme",
@@ -917,21 +899,12 @@
     },
     {
       "image": "",
-      "title": "IA dans l'ingénierie des véhicules : efficacité sous supervision humaine",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWgtX1VCeTlhclk0MkpDSkY4c1dIT01NcVpRY19FbUh2M0E1dVNzWWsyMkxPY0JNdW5qTWplSkVVZFA1T1A5S3RrbldxR2JETWIwc3JyMUdmTHhXakZCc0oteDhSS1FDNENrSF9mNVJ2U21Od1NRWXB0eGV1TzFxSy1yUXJ4a29LcElxb28wV015eVJvelpTMUdlb2FhS2pzbk13UFR3UWc0cGhN?oc=5",
+      "title": "Beckhoff Suisse (Français)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmR1TW5EZWhzSy00WjIwVzlKcktEbUZMekxvWjY1TlBLeEZtZWJ4eXR6bjExUFBZamtrM0JVWS1ibUphdUdBMm5WM2pIdjhKaVh4VVhpOEtzUWhEMTU1cV80VUtQVHBVQUJwYUg1ejMzNnIzQzBlTHVUbTBZR0FhZktKOE9uNWhvazdjN19KTWZyclJnZWpiZTRjc0hnWEI5N18wbkJCVQ?oc=5",
       "category": "Automatisme",
-      "source": "Foro3D",
-      "date": "2026-12-06T04:07:50+00:00",
-      "description": "IA dans l'ingénierie des véhicules : efficacité sous supervision humaine Foro3D"
-    },
-    {
-      "image": "",
-      "title": "E1.2C 1600 Ekip Dip LSI 3p F F",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMUJDb1JCdFZvZWlEX3dLS2VpX0JXVS1RY3FhWUVQM1gzZ0xlb2VPdC1kVFFTZUFxbDBXUVZ6aTR0eHJyZDlRNzB0MzdwX3EwRkZHRkhaZ2F0dlFCOUZCYTM0N2VTWUtqUW8zMEVNcEwtcnZmU2Q1YkxFMkh0djI3RnpPVkM?oc=5",
-      "category": "Automatisme",
-      "source": "ABB",
-      "date": "2026-12-05T16:14:12+00:00",
-      "description": "E1.2C 1600 Ekip Dip LSI 3p F F ABB"
+      "source": "Beckhoff",
+      "date": "2026-12-05T19:41:58+00:00",
+      "description": "Beckhoff Suisse (Français) Beckhoff"
     },
     {
       "image": "",
@@ -953,6 +926,15 @@
     },
     {
       "image": "",
+      "title": "Comment l’industrie de défense peut transformer le modèle productif du Maroc (Entretien)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX3JVSkVWWlNJdnlnZFJGb0Z0Q0dfeDhQU3RCb1dxWGdEakM4SlNDZXQxNXluMC1GNnREMUUtVTFqQ0ppd3BLX2pYZ0lpM05Tek9sY0NsOEk4aHJCZ3lfX0h0MUpwR2h6SVJYUEhvUy1xN0ducmVrOGN4SDZVZE12cFhQWHVxOGVlS1JrZG5vVTl4REN5OC1HSWl5NWU5VXg40gGmAUFVX3lxTE9SSjN3MWpnYW1ZalIxcnNhOTVjeVdaOFRPTDVIQ3FtV2ZfWHE4dmJKbzNRWHl4V0tod2hwaW01UFFXU0U3aXpFN1hHN0gtLVdMOV82bnVRUVV5aUdPTERWbDJFZGhQNEVQRjJsZkhjYl90Rl9jMmd5dzJyVkhsSWhoY0lFdjIxSEdlb1l3VzNnVmFVUFJITlJ6dko0WTY1WGJmOGU3Rmc?oc=5",
+      "category": "Automatisme",
+      "source": "Le Matin.ma",
+      "date": "2026-12-04T17:06:00+00:00",
+      "description": "Comment l’industrie de défense peut transformer le modèle productif du Maroc (Entretien) Le Matin.ma"
+    },
+    {
+      "image": "",
       "title": "Accueil - Espace Client Codra",
       "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9oWUVlTlJFV2JXcVZEMjZfTHZzMHljNW5SbVJMV0pqZW5Ea2Fha3AzT1Q1TXI0T0p5dHpBdnE2ckU?oc=5",
       "category": "Automatisme",
@@ -971,21 +953,21 @@
     },
     {
       "image": "",
-      "title": "6ES7134-6JF00-2CA1",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbEU0Z3NJeXBWQ2V2b2RGNThwQm93MUxVSjYtdlJEMTl6ajhmc1JrVkRWaGFKa09BX3VxNnRSa21qUkswWENZR3A5UG1xdWUyRDBmVDdPQ0lDWG5PS194TTQteWNzQkc4TU1UbEY5OEE5TzZhQmpXYjFjdUFkbGhvdktQcGY2bC1ESkVtREVXS3ZHdGVzU0x5bUliRjc?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-12-04T09:55:39+00:00",
-      "description": "6ES7134-6JF00-2CA1 Siemens SiePortal"
-    },
-    {
-      "image": "",
       "title": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVhKalB5RUFiUUQ1Tl85VHc3dU8tQnFQMzRsSGw1MHljOE5SemlJM1hwal80Y0xjWlRIZkd4SmZMUkFHNGN5RzZvN0J4b0ZZMWRqYzYyWUY5ZXp3T3d2TVUtRklWV0RONHE0dndQZW92d19zSFl6Y2wwemVTRjgzdmV5VkxNWEEyV2J2eXV4czQwbXJVQ2owNEI0ekxUbTJMTm1fUjU4elAySVB5MU1jMDZ2RGp1OVBJT25VZnVPLTkwTXV5Y1ZpeE9kdw?oc=5",
       "category": "Automatisme",
       "source": "Le Monde Informatique",
       "date": "2026-12-04T08:04:53+00:00",
       "description": "Adopt AI 2026 : l'industrialisation de l'IA à l'épreuve des coûts et de la souveraineté Le Monde Informatique"
+    },
+    {
+      "image": "",
+      "title": "Baumer élue « Global Company of the Year 2026 »",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVFdIM1lmSkVMNDJaZFRnY2RJY1BKcWswc2FwbU54Z3gyRWpLVTFRc29tTlZpY3ZnVmxmOGFEOWVGcUIzeUdrZFhhcjBsN2dPNlpJUmJnNGp4MThvcUl4dXVhYVdobVlnWmE2MHlmTUxpdWZuY1BDYll3YkhFT2t6ZHVXSkppQQ?oc=5",
+      "category": "Automatisme",
+      "source": "Mesures",
+      "date": "2026-12-04T07:07:53+00:00",
+      "description": "Baumer élue « Global Company of the Year 2026 » Mesures"
     },
     {
       "image": "",
@@ -1007,48 +989,30 @@
     },
     {
       "image": "",
-      "title": "3SU1150-2BF60-3MA0-Z X90",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2szdm1ndy1tV3p2TlBXcXlfUWNxYTZoc0VWcmV5eDJrUzRWX1RRMlhROWdyM1pmUTBhWVd4SDVGSWw1R2ZIQnZSWmo3cDhJSi1IRWxITXBDSnpLanFtd1gwODljX2RJM2hvSFNLaTJiUENFclE4VTk4NmFxaXhXZDBrWjAyMnFsUVJ6OFRJaHZvN0k?oc=5",
+      "title": "Le SEPEM revient à Rouen fin janvier",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMdGJ4d19KdU4ya2gtNlJISjZFeko0VlNDRHh2WnViRHVfTmw2dldLWG5aWTN1cHc4U05rcHFGbHIwbDdRWFlTSG9vajBMeGdmUUhCakZ5cVdJX2dlX0g2RG5hU3BWZHp6WHluV1ZnWEhvYzFmeG5qNkc1aEU?oc=5",
       "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-12-03T17:22:29+00:00",
-      "description": "3SU1150-2BF60-3MA0-Z X90 Siemens SiePortal"
+      "source": "Mesures",
+      "date": "2026-12-02T16:12:16+00:00",
+      "description": "Le SEPEM revient à Rouen fin janvier Mesures"
     },
     {
       "image": "",
-      "title": "SCE Industrial Edge",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOVVxQWJkelk5a1dVdC1ITU9lVHdPajJzN1BvZDlmYkpUQURzNDg0cmZfSWhXakgybllLcVlFdElIOHhIM1VwMmM5ajlPV3N1UkhDbjA5bTFYM2JNSU0tTFJqenFBeDV1bW1FcFp0RHBHWUtTYnpNNjhiek5mS0l2UDRGTFA2YkV2OXZSZHhGUE5hWXV4TFF4QnpGTjFqc0JWb2tiaklrRUhZVnFOclByMVpHaHpDLWd1?oc=5",
+      "title": "Leuze intègre CIP Safety à son système radar de sécurité LBK",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPampHNGtoZjN4VTFQSlZ3OER0Qm5FNnBqdk1TZXRHaEd2NkV2OUxvRkk0NVJ5bXQtem5VZ0tPOTBudHZ3TjI2bWlFZkxBOUlaVDM3VU9JX01jb185Q2ZHSV9McmVlYVNiSlBBaWN5ZUY3X2hrNWRvdEhkSUVEbGVpaldPa0s4Wkd0aWJab2ViSlpLQkxjVjB3eUctX2ZrM1pGOEdEaFRWa0Q?oc=5",
       "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-12-02T14:38:21+00:00",
-      "description": "SCE Industrial Edge Siemens"
+      "source": "Mesures",
+      "date": "2026-12-02T15:10:38+00:00",
+      "description": "Leuze intègre CIP Safety à son système radar de sécurité LBK Mesures"
     },
     {
       "image": "",
-      "title": "SIMATIC S7-1500/S7-1200 Library for IO-Link (LIOLink) - ID: 82981502 - Industry Support Siemens",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1EWFJ1R2FnUko3UmZjMDFidTVnSDY2WTJ1NjlZX2VaVUxCREZZSVBTVnJXSmVNYU9KQjRmU3JQa1ZOWFkwdXFpSl9DbmpBbE1Cclk2VUcxa2lGZkczTmg4VkJ5M0JQQnBYWFdJ?oc=5",
+      "title": "MEORGA MSR-Spezialmessen",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTlJOb19lalE3WFhTc1lQTTBBNVFXQmlRMWtMV3RDSHQxMGRzam9jS1lteEdYVGE2aGZTbzhHRUk0WHItQ2p6QzdUYnhBM2wtSWFvY3c5LVA0cGFuQ0h1dDFwdDNxektmQW1aZW5ENW85TDdycGxpZnFnSko5SjZXVnBxRVdfd1NpbFpYYXNmNmFpZElrdlJYUUlobjcwRnNUOFp3?oc=5",
       "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-12-02T08:00:00+00:00",
-      "description": "SIMATIC S7-1500/S7-1200 Library for IO-Link (LIOLink) - ID: 82981502 - Industry Support Siemens Siemens"
-    },
-    {
-      "image": "",
-      "title": "SIMATIC IPC BX-21A",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTHpkVXZRVGZMXzlHUHFweTE5Wl9RVnFZUE1UUlF3c0lNbHU1ZU0yTXBYYUFMcnpJVGw2aXBvRUpqQVY5ODVEX1JTMURQODZTN1FFV0FMZlIwTUU1UFdFNXhSNnhQc2hpaXByQk15S2ZnLVl2ekdMZG40bFBOWUdobHBlMXRhZw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-12-01T08:00:00+00:00",
-      "description": "SIMATIC IPC BX-21A Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "Le SignalShark EMF ajoute le décodage 4G/5G aux mesures d’exposition",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcHE0VERHSnZXbGVFUXFvUWJETWdGaFViWGpOSzRxWGRxQ05lMEhCLTdEcFlnZHIxNXhGWG9sVnRfYWp5MGZiQWNvZHJFSXpwdklRYlBBRkZOdmRyUGFnZHIydGRubm12V3lISE05amVXNU1FVTZ3My1wSnJscnFmQU5BbVVPTFNkb2RJdjJIM2J2Y1BIaURyaVJvVnlWRWl5QnE1N08zc2JIU0l5LTJyeXRIVS03Zi1SX0xJXy1B?oc=5",
-      "category": "Automatisme",
-      "source": "Contrôles Essais Mesures",
-      "date": "2026-12-01T08:00:00+00:00",
-      "description": "Le SignalShark EMF ajoute le décodage 4G/5G aux mesures d’exposition Contrôles Essais Mesures"
+      "source": "Beckhoff",
+      "date": "2026-12-02T14:57:29+00:00",
+      "description": "MEORGA MSR-Spezialmessen Beckhoff"
     },
     {
       "image": "",
@@ -1070,12 +1034,21 @@
     },
     {
       "image": "",
-      "title": "Packs support pour le catalogue de matériel sur le TIA Portal (HSP) - ID: 72341852",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeFBIQ3BwRVRBYWhCMHdKNnM4cmZ3RDhUVmxSY2VwX2dRdnV0T1NCQlM1b3RyVDVuaksyYlVmV0ktUDBFeWNsNmRkMnBhOUd2bEZmZzN5cmRhTHJBaVZNLXhVQUQwZW1mblNlMmhlWmxYSGJJSG8tSmhHQ2wwS3ZEeWZTWUpiZk9md3dOQl9qUDVMcnkxOENkUUZncGdNRW9TdUxWS3pLUDNfNk9RRVNhMVNtYnFMenVaSzRyUGpiVDJBa0M2TldqTlFxRFM0akFpRmY0QTA4cjJtcUtra2c?oc=5",
+      "title": "Danisense lance un nouveau capteur de courant de fuite CA/CC de haute précision",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVdnS1A3OE9HQTVmYUJsOUJHMjU5VjgwYU9JaEVtczVTS2d6eERNQU9DVThnbkVwWFpOYXRyeDA2X1FlRU9peFRfQ0hydWZ1TUlJVVM3S2dNNFZIMzZkbF9EV0dIT3pRUFQ4aWRCRVAtUjMtdjhyZE9zWl81MFFtQ0kzZFhhUTZOSDc1cTgtRXlzQ2VybEg4MmRQSTlHWmhVNWxJQmd3bXV6SWM3U3FobEVGQ1BPbkFWbWdZVA?oc=5",
       "category": "Automatisme",
-      "source": "Siemens",
+      "source": "Mesures",
+      "date": "2026-11-30T08:42:42+00:00",
+      "description": "Danisense lance un nouveau capteur de courant de fuite CA/CC de haute précision Mesures"
+    },
+    {
+      "image": "",
+      "title": "ifm electronic présente son nouveau débitmètre à ultrasons à clamper",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUWw3ZnJyd3BsVXo5Q3pReDFBdkZOdV9uUmVkUFFHLVVUa19SQ0RwTTIzNG10bFVReGthd1BSNGlNV2Z0LWJxc0pRMzFKSC1fRUdJYUxJSzV3bGI0eVRDN2FPd09EZzRYWVJGN181a1Y0YzI5cjNpX1Z2cTlvemI3TGpnLTdsRlFrcGxVZ1M0d29OM1ZZcWVVcEI5Z2pRZlJzV0lwX3V1Ry1pT1lZVWc?oc=5",
+      "category": "Automatisme",
+      "source": "Mesures",
       "date": "2026-11-30T08:00:00+00:00",
-      "description": "Packs support pour le catalogue de matériel sur le TIA Portal (HSP) - ID: 72341852 Siemens"
+      "description": "ifm electronic présente son nouveau débitmètre à ultrasons à clamper Mesures"
     },
     {
       "image": "",
@@ -1115,24 +1088,6 @@
     },
     {
       "image": "",
-      "title": "BIOS/firmware downloads for SIMATIC IPCs, SIMATIC Tablet PCs, SIMATIC Field PGs, ... - ID: 109763408",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORDJjbjRIV05YdW9JQ3FydTlaOHhVcHNGUHNtOXlGYnp2RDBwMTFyQ1FGUFVkcG02T1ZIMkZCMVU2a3FNU2UzZEdGLWNOY1hOUFlYWmhnM01RUVRMVTBFUDN0blFTZ01CbEFpMXZiUjRTbkRSb0dvNUZYanFBLXA1Z1hVWEtyZw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-11-27T08:00:00+00:00",
-      "description": "BIOS/firmware downloads for SIMATIC IPCs, SIMATIC Tablet PCs, SIMATIC Field PGs, ... - ID: 109763408 Siemens"
-    },
-    {
-      "image": "",
-      "title": "Software for the authorization and licensing of SIMATIC products. (ALM) - ID: 114358",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYTBUcmQ4bGcybE91RFNqRzJkeU5rcU51V0lUNVJtamUxX1FnSjRTbENLbHN3NTVEd3FGMmVqS1FubXBEb0VWS2VNZFQtLUxBdF9ldkVMZV9hWHNfMjZuWGZfNkRGc2NRbFk0N0xOcERCLUFkcEE5YkU2dENQOGxaSTRiRkYyQnlFSFB5VkdfelpnQXBQMVJ3SkljNGw0c0RhbzRaRE5pdWdkZGRuVElOc3dYU1dIUHRSTm1BMl9aWmhMZjZDLTN1VTZ4MWFwRW1IZ2NRckRtQ2tFYzRHcG5uSmNYazB1LWtnRktNVXdDcXRuT0dG?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-11-27T08:00:00+00:00",
-      "description": "Software for the authorization and licensing of SIMATIC products. (ALM) - ID: 114358 Siemens"
-    },
-    {
-      "image": "",
       "title": "\"Une histoire assez dingue et peu documentée\" : quand un industriel de Lourdes inventait le concept de \"robot\" de cuisine avec un moulin à café",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPRXNjRk53NW94b3pLUmpuVEFiT0xaMmQzNWlLbFNRWFBUem9kYzNJOTJXSmloMnY1UVd1NWlHTjh1N0NTWUhLRVptUjNOWGppX2tvUkFHOUo3aGllbXFZQkRMZFBfYXVyeEtpbW1ZT1BUa3pDYjRuTk00b2NtcnBaZ3JZU2JkaXpHOWJZYl94SEE3UmdxSzNHcEU4UjRrYmpMWnJMb3djTmlCWTdXdEdGdW9PN2RsV2NLSGZJaEdLSV83aEtESHpqQ0hCYkRNd0diVkd6Zm9Od2dUTVU3dHlkUTNaRGxhWWloOHVlWFJWTDdSM2lwLW9DalNkY0R0Y3BoS2hsOG96SnNoSzRpQ1g0a1dXOUw?oc=5",
       "category": "Automatisme",
@@ -1160,12 +1115,21 @@
     },
     {
       "image": "",
-      "title": "Metrolog V26 ajoute un contrôle qualité aux échanges QIF",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORW5Gd2ZieXFFZW9UYTk0cjEzeUpTYmVPUEl6a0F6Tm9HRHZPMFU0NlZ0OEdjQ2JiRE9HdWY4RWxBUU9MZG1ES01SSlZZTHRobmFpMHRaNU54aFQtRm9iQVlwc2JJSjdUd3BGSnBmXzlNOVBpX3c2SmRpTE4zV1VNd0QwZnl6MnJBNTlYOEE1REdDdzdOcGEzcF9WNGthblc4cXpEZ1RwYjhEeUp4US1MN2ZxRDFFRlpIRmR3UzNtNjQ?oc=5",
+      "title": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0JqTGdwOFk1U2pHMHFQMEpZcURJTEgzSTl5ek1EbmRJMGVTUVItTk9qd2lMc1hfN3FOcVJCSFlCTXZjLUllOThPZkYyb210bWNxb2gyOTRLOEwxcFhvaFFVbXV2UDRTY2hXZWRtdkxIZUdXZzlrRDVORDlmR2JXOFdUdjkwSzlGZmgyOExaZTUyNFRfdWM0UkRpLVpNZHBkeFVIbktMX29WemREV3VmajFuVnZSU3RXSmI3aGh0X0ZqcVA1MEdEX3F3OU9naGNVNVE?oc=5",
       "category": "Automatisme",
-      "source": "Contrôles Essais Mesures",
-      "date": "2026-11-27T08:00:00+00:00",
-      "description": "Metrolog V26 ajoute un contrôle qualité aux échanges QIF Contrôles Essais Mesures"
+      "source": "Presse-citron",
+      "date": "2026-11-26T15:10:58+00:00",
+      "description": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique Presse-citron"
+    },
+    {
+      "image": "",
+      "title": "Mouser étend son activité de distribution",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSklvM0pjZmtlWVc3UmRyTE05UUlSMFQ2U0tHaE1oZjNqbTVFUjhyYnRoOWdaQzhzaHc4SVh1N2hhaEtlNElvei1DSzlHWDRMNDFmMk1qWEtjNURNd0txeHFFUWVnUHFxX3BFVEtFRGpDbmVYbkRFakxCbzB4MG01eXRXeVhiTzlXVnc?oc=5",
+      "category": "Automatisme",
+      "source": "Mesures",
+      "date": "2026-11-26T08:00:00+00:00",
+      "description": "Mouser étend son activité de distribution Mesures"
     },
     {
       "image": "",
@@ -1187,21 +1151,12 @@
     },
     {
       "image": "",
-      "title": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0JqTGdwOFk1U2pHMHFQMEpZcURJTEgzSTl5ek1EbmRJMGVTUVItTk9qd2lMc1hfN3FOcVJCSFlCTXZjLUllOThPZkYyb210bWNxb2gyOTRLOEwxcFhvaFFVbXV2UDRTY2hXZWRtdkxIZUdXZzlrRDVORDlmR2JXOFdUdjkwSzlGZmgyOExaZTUyNFRfdWM0UkRpLVpNZHBkeFVIbktMX29WemREV3VmajFuVnZSU3RXSmI3aGh0X0ZqcVA1MEdEX3F3OU9naGNVNVE?oc=5",
+      "title": "Intelligence artificielle dans l’industrie : cinq mois après avoir acquis la start-up Araïko, le groupe Vicat justifie son virage numérique",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZFNPNnlSLTNDNmpCTEYwU3B5US1sdEZGbE1fcU14dGRreDlzMjc5Tk5SWF9YTDZnWFpycUtEMy0xS00waVN5djdqZFBaOExIbFB1WkI4bXRRaVlzZm4yT2Ftc244UVZVeDlwU2huLTNKa1gwUXpLQmZzTW5renZydzFJVEN5a1NCQlYzSm1JelNtQmdZZjZDMjRwRnY1aDM2VE5lV1dYei1QLTlmX0NybmRIUjEzVlZmWUk1RjRramlNTjh3M0JsWFJHV1Ffc210SFdNMERZbk1rWXh6SHk1bGY3eDJENGJfaVZRemd0bm9RaEtRZWhkMVd1Q3V1dDc0ZW5OaHRDYUl4RTYyQWd0ZktLTi1aR0RQQ194Q2t2aVJSeUVFeWZIckhNMEprcXlqeUpJQnQzTkc4QTRhR2EyZURPTXhpSVRRR3pjU1BR?oc=5",
       "category": "Automatisme",
-      "source": "Presse-citron",
-      "date": "2026-11-26T08:00:00+00:00",
-      "description": "Il s’appelle AEON, mesure 1,65 m et pèse 60 kg : Volvo invite des robots humanoïdes dans son usine en Belgique Presse-citron"
-    },
-    {
-      "image": "",
-      "title": "Harison Rakotondrabe (AstraZeneca) : « L’IA, c’est une stratégie qui va du CEO jusqu’aux opérateurs »",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONXNpY3UzaFl4UDE3bWE0bU5WcEJWUThNRmI1RWxRR2ZNb3RLcmtLWEhsVHE0OGZUV2pESUx2R1J1eHkzazFOQ0FSUFpaUUNtMXNydUduMTVVY3piUVd0eW5rUkhDMVJ0dk14WGF5b3RXSXhIVS1oN1NNVGIzbEJGY01VTHNjTkNNVFZwc21BMHVDRWRJc0h3Wm5GMHI?oc=5",
-      "category": "Automatisme",
-      "source": "ITforBusiness.fr",
-      "date": "2026-11-26T08:00:00+00:00",
-      "description": "Harison Rakotondrabe (AstraZeneca) : « L’IA, c’est une stratégie qui va du CEO jusqu’aux opérateurs » ITforBusiness.fr"
+      "source": "Le Moniteur",
+      "date": "2026-11-25T15:30:43+00:00",
+      "description": "Intelligence artificielle dans l’industrie : cinq mois après avoir acquis la start-up Araïko, le groupe Vicat justifie son virage numérique Le Moniteur"
     },
     {
       "image": "",
@@ -1211,15 +1166,6 @@
       "source": "Fortune Business Insights",
       "date": "2026-11-25T08:00:00+00:00",
       "description": "Taille, part et prévisions de croissance du marché des robots humanoïdes 2034 Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Intelligence artificielle dans l’industrie : cinq mois après avoir acquis la start-up Araïko, le groupe Vicat justifie son virage numérique",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOZFNPNnlSLTNDNmpCTEYwU3B5US1sdEZGbE1fcU14dGRreDlzMjc5Tk5SWF9YTDZnWFpycUtEMy0xS00waVN5djdqZFBaOExIbFB1WkI4bXRRaVlzZm4yT2Ftc244UVZVeDlwU2huLTNKa1gwUXpLQmZzTW5renZydzFJVEN5a1NCQlYzSm1JelNtQmdZZjZDMjRwRnY1aDM2VE5lV1dYei1QLTlmX0NybmRIUjEzVlZmWUk1RjRramlNTjh3M0JsWFJHV1Ffc210SFdNMERZbk1rWXh6SHk1bGY3eDJENGJfaVZRemd0bm9RaEtRZWhkMVd1Q3V1dDc0ZW5OaHRDYUl4RTYyQWd0ZktLTi1aR0RQQ194Q2t2aVJSeUVFeWZIckhNMEprcXlqeUpJQnQzTkc4QTRhR2EyZURPTXhpSVRRR3pjU1BR?oc=5",
-      "category": "Automatisme",
-      "source": "Le Moniteur",
-      "date": "2026-11-25T08:00:00+00:00",
-      "description": "Intelligence artificielle dans l’industrie : cinq mois après avoir acquis la start-up Araïko, le groupe Vicat justifie son virage numérique Le Moniteur"
     },
     {
       "image": "",
@@ -1255,12 +1201,12 @@
     },
     {
       "image": "",
-      "title": "WinCC Unified – Overview of the Most Important Documents and Links - ID: 109777887",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVZWM05McDhBdVJHUWg1enRKc0owRkRVaUdTQU5sNTFFUUFVWW15NmJVUEhWdWFfTnVSMUN0YUROR0JVWVRHLU1lMmduRnZlb3NHVktXMWEwYmxTSEJIa2xaMjdtcHpOeUNjTHBZMGtSbTU2d0w2SXlUU0Ria3VOWmVRRUpjRnJWTWdhOURzX1ZYeWx5cUEwMG9xU05ZaDEtMjJkUjFNRGhycUVoRk53eDNfSlNiSzlSMDlLaUxkeUN4LWQxTm95NHRKVUY1Y01E?oc=5",
+      "title": "Wheere accélère son développement aux États-Unis avec l’ouverture d’un nouveau bureau",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa1hPUzlOOXF0MllHbF9FbXRIVGtJYTU3R0dnMmE2TlM0OURqbDU5UlR5V1hxUG42dW5zNUliTmIwX2Q4UzZWclAzSGdSSGFSbXpTMW5zWXRnS216Y3h3QzdwajV4X3JTbXFxUThxSVpZRmExeXFjWmRoS0E2ZTFacjVMZFU0cUJCcmRKZHJScTNLTFNnZDRpNWdXYThya0JoSVlvOFBucTU3bDRmbUxKZFQ1N0FRMUtLWG5XZktEaU4zdw?oc=5",
       "category": "Automatisme",
-      "source": "Siemens",
+      "source": "Mesures",
       "date": "2026-11-24T08:00:00+00:00",
-      "description": "WinCC Unified – Overview of the Most Important Documents and Links - ID: 109777887 Siemens"
+      "description": "Wheere accélère son développement aux États-Unis avec l’ouverture d’un nouveau bureau Mesures"
     },
     {
       "image": "",
@@ -1282,12 +1228,21 @@
     },
     {
       "image": "",
-      "title": "Décarbonation industrielle en Occitanie, 230 millions d’euros d’aides et un cap à tenir d’ici 2030",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVFdXRUVFVUVZdTVHdDNrQmIwMkYzSEp0d3hTS2N1N2lLelRfR2FSemN5djk1RFIyNUJadUE5VTdoMUpzemxBRUNXUk1KY1h4a0FHXzgyQXB6Q2dwY2VwUDNxV1NaOU5NRzVoUEdEdlI5ZlZiNnVNZ1NIMGljMGdzU00zYUhXR2dCRkU0Y21RaHZnWDNEem1WbHAzeVkwUGxaNllLMU9nYzFmVGRSYmdFZFo3Q0laOFFqb2hSQ2RSeWFHVTFGNGZkRXFieUYyM1N5c0E?oc=5",
+      "title": "WinCC Unified – Overview of the Most Important Documents and Links - ID: 109777887",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSVZWM05McDhBdVJHUWg1enRKc0owRkRVaUdTQU5sNTFFUUFVWW15NmJVUEhWdWFfTnVSMUN0YUROR0JVWVRHLU1lMmduRnZlb3NHVktXMWEwYmxTSEJIa2xaMjdtcHpOeUNjTHBZMGtSbTU2d0w2SXlUU0Ria3VOWmVRRUpjRnJWTWdhOURzX1ZYeWx5cUEwMG9xU05ZaDEtMjJkUjFNRGhycUVoRk53eDNfSlNiSzlSMDlLaUxkeUN4LWQxTm95NHRKVUY1Y01E?oc=5",
       "category": "Automatisme",
-      "source": "Entreprises Occitanie",
+      "source": "Siemens",
       "date": "2026-11-24T08:00:00+00:00",
-      "description": "Décarbonation industrielle en Occitanie, 230 millions d’euros d’aides et un cap à tenir d’ici 2030 Entreprises Occitanie"
+      "description": "WinCC Unified – Overview of the Most Important Documents and Links - ID: 109777887 Siemens"
+    },
+    {
+      "image": "",
+      "title": "L’adoption de l’IA avance plus vite que son encadrement selon IFS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnA3MVNJdXg3ekpmaDVTUlRTRXJidF90aU14M2pLd0FFakxtQnpxSHVRTHFnZERNTEVmLXpOOXRUNGxkVEh4eFFkU2hKQVdjNlQ0enByOW1mX2ZPaTJHRkJPN3dLQkRWcmFLa3hHTXhlbUNMNmRXVmlSNXZpbFMzUktiUk9pVWZwN3lRVHpKMmVUTkQ2dmd5VzB3dGpjc2J6OTVla2JPYWQwU0Z1Z2tyV2ZCTlE?oc=5",
+      "category": "Automatisme",
+      "source": "Mesures",
+      "date": "2026-11-23T15:15:36+00:00",
+      "description": "L’adoption de l’IA avance plus vite que son encadrement selon IFS Mesures"
     },
     {
       "image": "",
@@ -1337,7 +1292,7 @@
     {
       "image": "",
       "title": "TIA Portal - Aperçu des documents et des liens les plus importants - Automate - ID: 65601780",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQ0lEd2FGZ2IycHBWOU5PTzFxMXJHTkhDZ09uSDRQYXdXOENuX1Y2bXdScjk1bUVDSU5ncFoyZXJEMUJYMm1xNm1GNTRCdGVoLXhBZFh2ZUFXWUlDdm1SdUNVbTdHNFNKMk10M3M4WW5FVXlHYWZnWmJTaXBsSS1FMGJpMXpmR0ZHbWxzNjd3aFlFRXVBZV8ySzdXb2NiOWVQVGxVY1otNVN1aGF2VXRaNnl0ejFkdFVoUFVvLWVjQV9ralpCOW5rVTBqRjl1LXBOVm5Bakd3T0VCeERmbHFuckc0dGJjUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTDI4VE5lWjdiSldHZzhYOWNWLWJOUVA5Uk5TcWdSTExJUHRUSEFuTnJ0eVRrTUtqODVDamtmUXZ1dFM3bVhBQXlQUmJhbDdNT1VWNkg0T25LOG5VTnpxV1YyczM2elFyd3hLVmVnaWl0RVFpWG1PZEVkd0txdGo0OGpwWUEwanNfYUJLVk9xMUtFNWhrdmVrcEM3S3ZPVEMtSTU4ZThKQTVfdGVQNjNGdEk3RnZJR05vRDZ3TGk0M2I1RXBFdzJBRVVXYmhxX1lmbWE3b0tVM0xQUUVJOXBUQVlEUERyUQ?oc=5",
       "category": "Automatisme",
       "source": "Siemens",
       "date": "2026-11-23T08:00:00+00:00",
@@ -1363,39 +1318,21 @@
     },
     {
       "image": "",
-      "title": "8 idées de business dans l’industrie pour un jeune entrepreneur",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOXk1T0NyMi1JN2xmV0RRX25jM2FKS3FuLWhGMzA1SnVWU2pGWjJ1R2pBSHl1N1VoTVVCMHhaM3kxQ0ZaX3RXVlRuUXNEX0hSQVY1c19lSUxPOW9JSzlhckNyV3JvLUhSUklqVlBDUjA2MTJZUU04M2xDMXA5ODAybkpCS2F3YlZkdFFrWHM3d3pGSGl6UWxSbmh5SlJ1b1NkbEdQNzIzZTk?oc=5",
+      "title": "Schneider Electric lance une nouvelle version d’EcoStruxure Automation Expert et présente le Modicon M380 ePAC et Foxboro SDA à SPS 2026",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOHlyU1k4cTFYR2ZRSURTd3RzUTBERjNHeE9lZ01VYUVXbFdFVmd1bGxNc1QwM2RGeHZXM0xaZGplNGdnQ21qNGxZNGJEbWtHT1dQZzZ6Rm01akVCeDFQSFBPTFJucjJ0anZvRnRIUGpoNm9HTHZDamhvM1NPOTl1RnVid3BYVXZjVU1VSmdwak5odS02VVFqcmlXUDF1by1tZkRKUGVUN0MyZURMVVQyTXFVeE55aHVoRXNIUXlJQXRHRDBNM216MUNzYklDbzdlcGhWNzNMdGpyNHk5UldtOUVybmM5UzY4WE11dU9QU0hvUQ?oc=5",
       "category": "Automatisme",
-      "source": "Bpifrance",
-      "date": "2026-11-23T08:00:00+00:00",
-      "description": "8 idées de business dans l’industrie pour un jeune entrepreneur Bpifrance"
+      "source": "Zonebourse",
+      "date": "2026-11-22T12:00:00+00:00",
+      "description": "Schneider Electric lance une nouvelle version d’EcoStruxure Automation Expert et présente le Modicon M380 ePAC et Foxboro SDA à SPS 2026 Zonebourse"
     },
     {
       "image": "",
-      "title": "Taille du marché des moteurs électriques, part, tendances, rapport sur la croissance, 2034",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd0JWU1dLY3NfekpnZXkxaE5pTlVzcFppRWJnYWp6NUVKeVFqTUFzOFQ5bTZWUERKY2ctQTFCdFNnUWMxX25keXNvRFdGUmJJSFZBYUFWdDVSZE5JSGk4TlFTbFEtSGFoRExXdklhZHlQVzNJYjhjUDlzdmN0YndiZjR2SHdpLTZYYTlVZmswWDFrQQ?oc=5",
+      "title": "Mesure de niveau : un radar compact pour les applications industrielles contraignantes",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN3pOV1dhSG5XSzA1a2pUZFhsM1lUTzRLbERGaXFUUjBsNmtlMDZvTE16NW9CNGFkblZnODhNTkVMYWdFLUlLSzhqUXZOTVhqdUtIOWRkRURLaTY0Rm9LeGswMjgtODVwYjBaLUkwRDV5bTRHSDlJRjJlSERnZzJXV0xudjl2RzZnLXFFeFBDMDBWYTdMY2R1OEtwSG5aMC1DLTVUcjlPRFJjNkozajBIOGVlYTN6VzJVbUZBWjQwR1ljeXlTOWZOSnJVTDdwNjRodV9zOURIYnhBRFFuLTNnUmp6emphWTA?oc=5",
       "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-23T08:00:00+00:00",
-      "description": "Taille du marché des moteurs électriques, part, tendances, rapport sur la croissance, 2034 Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "SIMATIC S7-1200 G2 : les automates Siemens chez Mouser ...",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNlZwczZkaktESFFPQ19mRmVVV2ZsYjRwakdfZlVnb3RNMmhtaV9TQTdDMTg1U19NTnc2MzY0QVhQaUlWM01pekQ2TUlCWDMzZHd3aEM2VUxXRmRjQnA2X1U2WE5UYkVRbGVGOGVqS2dDb3pja3NhSkZRYXgxeFktNnVMek1jZw?oc=5",
-      "category": "Automatisme",
-      "source": "Electronique Composants & Instrumentation",
+      "source": "Mesures",
       "date": "2026-11-20T08:00:00+00:00",
-      "description": "SIMATIC S7-1200 G2 : les automates Siemens chez Mouser ... Electronique Composants & Instrumentation"
-    },
-    {
-      "image": "",
-      "title": "L’ONEE boucle à Settat un programme d’eau potable de 200 MDH",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWk5Tc2JfQUpTSE1pUF9ZLUUwSFZjQ2RGT1AtS2tVLVA4UVpqRHczeVVWMU5OU05aaE1XZVItcEpadGhkWWtwdW9LbjRjMkpsdWdsVk1uYk9jU1JyQmtXMUhlMnJRQjVKWlFrTWV5WHRUb2lMN0pKZHY1M2RDalJnSkljN1JZS0tJWEZaak1UbTU?oc=5",
-      "category": "Automatisme",
-      "source": "Le Desk",
-      "date": "2026-11-20T08:00:00+00:00",
-      "description": "L’ONEE boucle à Settat un programme d’eau potable de 200 MDH Le Desk"
+      "description": "Mesure de niveau : un radar compact pour les applications industrielles contraignantes Mesures"
     },
     {
       "image": "",
@@ -1405,15 +1342,6 @@
       "source": "Lacroix Environment",
       "date": "2026-11-19T08:00:00+00:00",
       "description": "ENVIRONMENT Lacroix Environment"
-    },
-    {
-      "image": "",
-      "title": "TIA Administrator Updates - ID: 109825038",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2g5NmtrVE53cDBHOHQxRzQwbGlqM0M1OERuMnZGOWJ1M1NiZjhCd2xlbVZfZkdVcjNoNkVkY0I1cF9xTjk2ZVFoWmNHNFE4aG5SV2REWEpodHFSZEJuelotbk16eGlYZ1FhUl81R3NMVnY0Q05iTDY4VVFPemNEeEdoc3dvcGlyOHpTSV9vU1UyQ2FBdjVSX0R4WEVGREVBam0zNGFESjI?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-11-19T08:00:00+00:00",
-      "description": "TIA Administrator Updates - ID: 109825038 Siemens"
     },
     {
       "image": "",
@@ -1435,15 +1363,6 @@
     },
     {
       "image": "",
-      "title": "Updates for S7-1500T Motion Control KinPlus - ID: 109999782",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWlCMnJBbldDQ3FCc1NMa3gtVEl1ZVRZWWlBWEstLWZtMEdua3lZY3hkVUhtWFBDclZOVWxfQXpUQV9obDZlVkg4V2hEM0hsamxRemZlZUczYnRPOVg5YzFrZ3poQ3J2MTNfVUhoOUJVaGZtYkdrdlBoZ2FpRkU4UmJuZFhzYXo1VXVQRXhfbXlhblZxNDBuazVTc0lTb2lwbmJyb2pLRW9JVS1sV1dIWlBZYUJZSUNRbVRSRkJ2VXg?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-11-18T08:00:00+00:00",
-      "description": "Updates for S7-1500T Motion Control KinPlus - ID: 109999782 Siemens"
-    },
-    {
-      "image": "",
       "title": "Après l'automobile, le robot humanoïde Atlas de Boston Dynamics dans les usines de puces de GlobalFoundries",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU0ZLMnB4UE9oMnpoRFpNaWd3VHFhczFEVWlPNG9lbUwtems0cjdwQUxmSlBHWFVXdWN1Tm50X2xZaU5xRUtVczJKcmduS1M3dkcxcm5HXzN6YjlrU01zUEhkakJZeU9zME5JRF9GRDUyaVM3RzRES09PRkVZWEhTcTRId3NhMGxyZm9nMHVqTFdNUUdhdlFKcVRiYlZCOE1oZmJFR2tUaTRjaC1t0gGyAUFVX3lxTE1JZzdNOUZNaHkzOHVTT2g1Rlh2bzZFN09sMGNMWWNET0lYZlRqeHF3dDlremFEVjBjU0tWRXljZFItUW5INDg5UUQ2VDBjc3hCRWJJU3RWV01kTTZWRkdScmVqRGdlME1OTVZMU3VHODlkaGR0eDlJWlJqbWtFRUVub1pwX1NsRk9XaTdjOVI3M2dSaDZmTUlFSkx2N2FaYkZaZFduRGZJQkppdXpicUlOdXc?oc=5",
       "category": "Automatisme",
@@ -1462,12 +1381,12 @@
     },
     {
       "image": "",
-      "title": "Simulation numérique dans l’industrie : quels sont les freins persistants ?",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbXhYYWcxc1puaVJQMFh3dVZHd0V3c3kxZTItOXlEeDd2U2hMQlpqc3JwZWVTVDhTTHdVNFRoblJyY01nbVZReVBPMTNlRDQtdTNCWXktWU1UMUlqeWZlQV9MU2ViLXo2bFlVTHZoWmcyWVJmaWIzd3RYX25DeFc0a25WSnd5cUtNRE83OHYwUjA0YWM2NHc3TGJ1TEgtRGQtSU9WV2hUWE02WHZ1ZzFQaHBNVE9CWGprMFFfRlRfc3l4SGRHcnRzVjl4YVljQQ?oc=5",
+      "title": "Updates for S7-1500T Motion Control KinPlus - ID: 109999782",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONWlCMnJBbldDQ3FCc1NMa3gtVEl1ZVRZWWlBWEstLWZtMEdua3lZY3hkVUhtWFBDclZOVWxfQXpUQV9obDZlVkg4V2hEM0hsamxRemZlZUczYnRPOVg5YzFrZ3poQ3J2MTNfVUhoOUJVaGZtYkdrdlBoZ2FpRkU4UmJuZFhzYXo1VXVQRXhfbXlhblZxNDBuazVTc0lTb2lwbmJyb2pLRW9JVS1sV1dIWlBZYUJZSUNRbVRSRkJ2VXg?oc=5",
       "category": "Automatisme",
-      "source": "Techniques de l'Ingénieur",
+      "source": "Siemens",
       "date": "2026-11-18T08:00:00+00:00",
-      "description": "Simulation numérique dans l’industrie : quels sont les freins persistants ? Techniques de l'Ingénieur"
+      "description": "Updates for S7-1500T Motion Control KinPlus - ID: 109999782 Siemens"
     },
     {
       "image": "",
@@ -1480,15 +1399,6 @@
     },
     {
       "image": "",
-      "title": "Microsoft Ignite 2026 : Libérer le potentiel humain, exploiter l’intelligence et renforcer la confiance",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONHpwWm56UXlPb3BzaGZtTDhsUE5hLXBVbC1Ra2JRdGF5MGotT3lwT1M4NDljdDkxZ2Z4YUNFX08zak0ydXFyYzhTbmVVMlZad0djMjhfeUpXZC1NYWNaZHh1cU1aSTlzcUhpUkR0S01xRDFoa3BtTUltcmh1RGhJSXJscFliNnRfVkZYc3BtczNEUTF6Q0ZralpkRHl4RkxyeTdpUXdIMUV4YWRyUDZxYkZ6bEZ3WU1KTUJ1OXlkeFp3Z0JQSkhJMTlTRDNEQ2d6cXV2Uk1OQ1FGME5GVS02RHNYcmR2U0NONUk4?oc=5",
-      "category": "Automatisme",
-      "source": "Microsoft Source",
-      "date": "2026-11-17T08:00:00+00:00",
-      "description": "Microsoft Ignite 2026 : Libérer le potentiel humain, exploiter l’intelligence et renforcer la confiance Microsoft Source"
-    },
-    {
-      "image": "",
       "title": "Décarbonation et numérique : des leviers pour séduire les talents industriels",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGtxS1lSdm02NTB4UXotZWVWMHpHZnA4Mnc3V3R2WDM0YUl5UWNOd3pScWRUSnBlYWM2azRKYUxfSjhwS0xKQTlFbkpQR3QxSjZpUDBRUnQwUXpNZmQzMHhaS3VSaFVOVktwbTRyUVlUVlo2MWJIS042YmQ0OXMyNEttVjJMZFYtRzJremNMRUNIamJQQld5ZUZ1cFRhaFVBbnhobUN0V0k3SlJuUV9ONEhOU0ZZcnVFQ0JkNkRaNA?oc=5",
       "category": "Automatisme",
@@ -1498,12 +1408,12 @@
     },
     {
       "image": "",
-      "title": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQSXF0NGFPOHVLTGlBTUhJZ3Q5cnBpTU42ZGJSLWxoa1JIV2tSY3p0N0poLU1ZVlFLY2c0MlFYaktYdXU4Nmk3OUkxTk5XOGlReTdpOWZPWUJ3T19fVFRUZVV0bnJpUXl0NzZTMmRudXhrWEtWZzY4aVVaWUJOcW80ZzF6b0xZU0VrWE8xSGhGaGhvek5yN0hvMlJQV2xNdWs3X1J2czJSVkc3dHFvZTVFR0p2TnlVR0R5aFFaQ0FmMGRWRUVYNVRaVEZvTG9aenhTZlZ2c0o5RlV4T3RlbHNBYVVqR2lZaHBFajViR1VGaHVCNVdUZU1wd3VOVVJPdUVMTnc?oc=5",
+      "title": "Microsoft Ignite 2026 : Libérer le potentiel humain, exploiter l’intelligence et renforcer la confiance",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONHpwWm56UXlPb3BzaGZtTDhsUE5hLXBVbC1Ra2JRdGF5MGotT3lwT1M4NDljdDkxZ2Z4YUNFX08zak0ydXFyYzhTbmVVMlZad0djMjhfeUpXZC1NYWNaZHh1cU1aSTlzcUhpUkR0S01xRDFoa3BtTUltcmh1RGhJSXJscFliNnRfVkZYc3BtczNEUTF6Q0ZralpkRHl4RkxyeTdpUXdIMUV4YWRyUDZxYkZ6bEZ3WU1KTUJ1OXlkeFp3Z0JQSkhJMTlTRDNEQ2d6cXV2Uk1OQ1FGME5GVS02RHNYcmR2U0NONUk4?oc=5",
       "category": "Automatisme",
-      "source": "وكالة الأنباء الجزائرية",
+      "source": "Microsoft Source",
       "date": "2026-11-17T08:00:00+00:00",
-      "description": "Transfert d'eau vers Tin-Zaouatine, un projet stratégique pour renforcer la sécurité hydrique dans l'extrême sud du pays وكالة الأنباء الجزائرية"
+      "description": "Microsoft Ignite 2026 : Libérer le potentiel humain, exploiter l’intelligence et renforcer la confiance Microsoft Source"
     },
     {
       "image": "",
@@ -1513,6 +1423,15 @@
       "source": "ActuIA",
       "date": "2026-11-17T08:00:00+00:00",
       "description": "Chez Novares, un robot humanoïde apprend sa tâche en onze minutes sur la ligne ActuIA"
+    },
+    {
+      "image": "",
+      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-11-16T08:00:00+00:00",
+      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1552,24 +1471,6 @@
     },
     {
       "image": "",
-      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-11-16T08:00:00+00:00",
-      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Quel est le nombre maximal de modules BMXNOM0200 pouvant être configurés dans chaque drop X80 et rack local M580",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FNVJnZTRnSXlhY3lZem5ITjV0bFlWNVpsQTRScnFDMlg3QS1Ebi11QVRpaTBOU2M4YmtQQ3lQd3ptZjZBNGhSRGhCdE1CU01MMWZ4bXdR?oc=5",
-      "category": "Automatisme",
-      "source": "Schneider Electric",
-      "date": "2026-11-16T08:00:00+00:00",
-      "description": "Quel est le nombre maximal de modules BMXNOM0200 pouvant être configurés dans chaque drop X80 et rack local M580 Schneider Electric"
-    },
-    {
-      "image": "",
       "title": "Des robots humanoïdes qui trient des pièces Mercedes-Benz avec un taux de réussite affiché de 96% : Google DeepMind dévoile son modèle Gemini Robotics 2.5",
       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQdTRjMlBlaFVVZTZYcGtFUWtPcnJMT2xsREZ6NEs1VVE0X3RnZ1FoUERsZWdwSDBiUFo4X0lIeUtjZGRZNjhIZ0dNSmxRX2xncFhkak9EUU1lbjlTM1ZjRzRWei1vM05UUXI1NWZILS1rYkJ3bUVBSGlvMjJyR3ZKckc0c3FVZU1aYnN6MjRaWWd3TnJ2TFBLYXRDb0pvVVpteDVFYnB3RkVpWnNEanpuZWU1Y1lTbXZnbGhlelcxVjI1YzdsQjdJT2tXTWRsYzA0ekZ6aE9pMy1kQnh3LWRMSVE2MzZFNkdEMTRWc0JGX2NORGVRX3lXaWpWRFlwR1pyaWdkdjZPNG1kcWhyU3ZuLXVjOUpSR2pLQmsyVUxuS2ZRNTZKMDlTR1Q1cWtxTzRuaW1WeVRFWTFOekNaeFNDaThJX1B4RHBNQ2dzbVZGT0dwZnM3aHZEbkJ6d3E0TzlZOHNVYnAxYw?oc=5",
       "category": "Automatisme",
@@ -1579,30 +1480,12 @@
     },
     {
       "image": "",
-      "title": "PHCX5420",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IbXloY1FuZzVyc1lyaDBHeXE2UWpGcUdYMjFBbmJnU0ppSGxzUDJZRWR2S0dIVFhOeWlxWXFqb3RWd040QTN5T3NTM0lTaGRZcnRfa0JhX0VNYWIwb2Uw?oc=5",
-      "category": "Automatisme",
-      "source": "ABB",
-      "date": "2026-11-15T09:03:02+00:00",
-      "description": "PHCX5420 ABB"
-    },
-    {
-      "image": "",
       "title": "Google dévoile Gemini Robotics 2.5, l'humanoïde au travail chez Mercedes",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1FrejIyTVFsWlV1TzlDekVic3pTRWR5a1FOekxlcFVTcUtzUDh6a2lGSURSWDcyVjNWZWl4bUdoMVdoZlNyek0yc1JpMVUwcmcxcjEzS0M0ZEM0QkMwV2pDRmRTZXJiY0xGdnMwQTJrYS1Nd0dQdDA3RmI2M3NPTmM4b3VOYjA1dURSNmtYU25MWkczdXBVdW5ScHVpQQ?oc=5",
       "category": "Automatisme",
       "source": "Pasquale Pillitteri",
       "date": "2026-11-15T08:00:00+00:00",
       "description": "Google dévoile Gemini Robotics 2.5, l'humanoïde au travail chez Mercedes Pasquale Pillitteri"
-    },
-    {
-      "image": "",
-      "title": "Les signaux de sécurité restent largement invisibles dans les sites industriels et les data centers",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRG4wMDZhc0FPU1ZMVEJqNWc0bTJNTmdLdnA1clF3MWZXWlBXUnYyYkhoTWpHQXEzMTN2SUZyUklGX2ZFalRhMTNEeUNoSm1fUUpwVTFQd1ZKdTVhWklyZGxEU1lZNFNOby1FdlplZjJjTDlNOGFjTXVtNEVKWlJNS1NubjBsdkVzR1AzdzlFZ2x6NExIc09WdlBFYzY5QkY1clhOQVlfWXlqMkE3dm5ZTmd6Uk1HSHdr?oc=5",
-      "category": "Automatisme",
-      "source": "DCmag",
-      "date": "2026-11-13T08:00:00+00:00",
-      "description": "Les signaux de sécurité restent largement invisibles dans les sites industriels et les data centers DCmag"
     },
     {
       "image": "",
@@ -1621,6 +1504,15 @@
       "source": "Electronique Composants & Instrumentation",
       "date": "2026-11-12T08:00:00+00:00",
       "description": "SPS 2026 : Mouser met en avant son offre d’automatisation ... Electronique Composants & Instrumentation"
+    },
+    {
+      "image": "",
+      "title": "Teledyne Flir élargit son offre Extech pour l’inspection et la surveillance des machines",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSEdDQzkzVFZQSW5HSFkyNXlNZS1yaWNkOG0yeXo3Uzhla01YS1J6TjFKYmRlWHdVd21Tekt6SWxLOEhPNzdfSkN3Y1BpYTRDZnlpOWNLeEw4aXJlUWMxX3BOcTUtSEFIQXdySlVHa0tCSHFJU0JGUVZXRWtjakVCcS1FcmRHSEplMVZVZU1RUzJLOG1DUUNiWC1DTlBrbnd3OFRrS2ZVREdaSG5GN0hhNVIyNEptcGlYa3VZTTlKMldzc1pWVE1z?oc=5",
+      "category": "Automatisme",
+      "source": "Mesures",
+      "date": "2026-11-12T08:00:00+00:00",
+      "description": "Teledyne Flir élargit son offre Extech pour l’inspection et la surveillance des machines Mesures"
     },
     {
       "image": "",
@@ -1651,201 +1543,12 @@
     },
     {
       "image": "",
-      "title": "Sécurité intégrée",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByQzN0NTVZN2g5QnpsUWRnclRLNW1VUFBMb09WQXI3dzYtbV8taU5mMjJiZHoyaWVma1p5RHVBNmZnMTdQb2J5S21HRUxvd2d2Mi14Z2hWLUoyMUFkUEQxcGpLS05Xc2M?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-09-26T13:08:37+00:00",
-      "description": "Sécurité intégrée Siemens"
-    },
-    {
-      "image": "",
-      "title": "6GK5008-0BA10-1AB2",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdkpqbmxtanQyWndleTRVRG5rcVRTa1ZnTjdjUjlxNHRlYjNxVnpNRW9OY29WLVk5TE1HSVhlVXYyeXFxa0NRTE1aQTZHSWZ0TUpHbi13cVZrRy1HcEIwd1pub0ktamRsUGJhZ0ZZeFBJLXQzUnhta29aeWdZODJHNXBOOEphUEhFcXFUb3FCdmUwaXlIM2NLdlRn?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-09-04T13:24:30+00:00",
-      "description": "6GK5008-0BA10-1AB2 Siemens SiePortal"
-    },
-    {
-      "image": "",
       "title": "Søg",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kZ0NWMHUtQi1tYXdhUUJELV8welZQZFM3S3hGUmowVGpGX2gtZjR1V1M5SGxwZm92OEVyR0dya0hJQzRQUzdYdU1LZ09tYk96SVVVN3QyZm9wUF9XemV2UVFobTNMWjNiWEdTTlRIVHNNLUEwdGpFaHNwOEk0M2M?oc=5",
       "category": "Automatisme",
       "source": "Siemens SiePortal",
       "date": "2026-08-06T04:51:56+00:00",
       "description": "Søg Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "S7-GRAPH",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlluSVJ6eXZtSWlxTXk1Y3RCekJFMTVsRFRBaDg5MVVrMnNwazBEeC01bXVvMXNRM2ZJb2NPUGN4SkxsV0M0M1Itc2F5aU1zRXhYd2hyOWZnNVY0TlRTQ1pBLVMtdWFjVXR1dEVXM3pBNk1iY1V6ZWRqcGZBb1VzTmI3b3g?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-07-11T22:07:49+00:00",
-      "description": "S7-GRAPH Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6SL3055-0AA00-5BA3",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaS1Xel9yc2tvMGFONmxlbVpmQlg3R3pQUTJYbDMwWDhaeGE4aDZLRTdsLWNDajRucXNiaUNBOHh1bHFsa21oRmxlSkZIMndQM3VTdzliM2FBTkF1OVI4SEZ1US1uelpiM3ZMVnpIc3dOSUZlbEJIX0pwSlJmaExlSWNLQXc2S2VzU2Z0QkJCbkxNM2FCMEN4ejFOT18?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-28T22:34:30+00:00",
-      "description": "6SL3055-0AA00-5BA3 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6GK1704-1LW25-0AK0",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlFrYU03WGptWGlNY2VYSDJVN0pjYi1hb3g5QXJjLXJaVU9vVDQ5WHQ5ejZEdnVkd05SeE9pU0VZSVowTjFSYnZnaEdaZnMtamJ5Vk1KU0o0Mmw4VEZKclNsNFp6QnE1ZEZlcklrTktackR0YUE4X3JYcnhMYk1fbE9lNm96dw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-21T03:37:43+00:00",
-      "description": "6GK1704-1LW25-0AK0 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6FX5012-5CS56-1DA0",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTWFNN1RrT3dKUkdrcjU5Q3FucVNNRjdLaW8wR1pCUDdFYVBRS0d4SDRVb1FQLVVqbXI5T211VXpTWTJPNlQtaU5yanp4QXB1LUprV3otcmkxVGdKajRTX2FQVTlrN2tmeEpDR0tPMGhIQTJWdkM4OGZYUXU1SjBTN2V1VXN5QQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-05-20T19:26:55+00:00",
-      "description": "6FX5012-5CS56-1DA0 Siemens"
-    },
-    {
-      "image": "",
-      "title": "6AV6355-1EA00-0GB3",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTk5pckdKSUEySkhjYlFHYmE4N2t0UGowQTRtNGJrLS1wNE1GdzF4THd2bnZFanpPRHBGemhvaU1YRjZ3OF9vbkdWV3JUdjFDeFFzWHU0U1M5bU0ycTIwa1QyNzV0MUlRRnVySmVPZmJqdWlqZl9ucUk5UEdjX1Bod0Uwb3dEUQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-20T17:32:04+00:00",
-      "description": "6AV6355-1EA00-0GB3 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6SL3210-1KE14-3UF2",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM1l5VzdwNVoxUW00MXlnaU9GeG4yYlkxa211UWs5M01JclZzNzN6VUNjTFp4S3F6b0F2LUV1U3ZmaFJybmZXV2owT3NxUS0wUVV2MF92bGRURWNFWFc4dy1xdFZ1QzRPUm9ZSkl3QVF6UWNtRnYyUmFpWWpQSUl5YUdfaw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-20T02:48:22+00:00",
-      "description": "6SL3210-1KE14-3UF2 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3RU2116-0DB0",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMWDJTRGlCUWt6bkJMU2c4bmRENkxmcF85Q1IxY0FRYzhRdVlSUnR4cGJtZXp2Z1JfUEc2VGk5SUxoa2pGdmdPUTBxQTFHenhrQzRWd3dRcV9vZDM3c0ZFcndVYzh6VklOcTVCREFSQXktUEJnczc3ZE84ZjBwQQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-18T12:54:38+00:00",
-      "description": "3RU2116-0DB0 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6XV1830-1ET10",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XUmppcXBxZm1oMUpMOFNzQWFaRzFncWRwRXlPdFF1NExaYjNjaC01RGJ4R24teFlYYVZmOFlvVFU0VWtvdGJQTlFRNi1DT1ljd3dUUWpCYmJRMkthTVMxM2wtUjcydWM5aFltNm9EMkw2aG55cHd4YzlJZHFNOW8?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-17T14:53:09+00:00",
-      "description": "6XV1830-1ET10 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "6AG1134-6TD00-2CA1",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnczM2NQMzhSZHJ4bmxHX0szcTVFU1k2Zk1QTktOQ2EzTWVNdkpyZWVfdEMyS3h1THl2eUNGNDdFLVlOS2NRNnJaMUVUSzVoSk9DdS1KdEFsak5SaHVjYnotMXRMMVE2S0NLazhBenU1MEwwWHREZS1WXy0xeS1pSEVxZ3JnUQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-17T01:00:21+00:00",
-      "description": "6AG1134-6TD00-2CA1 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "SIMATIC HMI TP1500 Comfort - 6AV2124-0QC02-0AX1",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUGs3UGZvYVpZYndqYVJjU1J5WWVtclFwRGtlaC1XOHN6UXh0a2FBQmV1ZWVrX0htblh0eWMyVEtTYXdndjdLOVg4OE5YSWpPdGRqckI5VXgtZ2IzY3h5QUhoVlI5VVJZZTBkRWozSHhfM2FhQXBsNHY5Uk0wakp2YVNxWFBSREFwRFRWVDNHUWF5QlUydUFta0EwSHczbTk3YUtpTTg3QlNHdTBSd3p4bEZoR0NhUV8wT0h1TW91Sjk1aTViLVhrcGRFWHB5cHpaalkxR0VwVkJJNGczQkhR?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-05-14T07:09:56+00:00",
-      "description": "SIMATIC HMI TP1500 Comfort - 6AV2124-0QC02-0AX1 Siemens"
-    },
-    {
-      "image": "",
-      "title": "3RA2110-1GH15-1BB4",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcWVrZTc1RVdDMU9hWVdYNFJ0RHFrVlNCR0RROXYtRkJKazZnNjFpUHJGdWxlaTFONEtmMk1JTjJISmhZeVpIS2x2dThVX25iam1UbHZ5M3NScHR6N2hwbDVJMmUxUHBNSnRPVlhkMEVReEpUYXJPUUpJTHBqV2RFNjlWdjBWdw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-12T22:07:03+00:00",
-      "description": "3RA2110-1GH15-1BB4 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3RT2027-1AR60",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WQzJHTERDcV8tbEEtLU1kRkxuVDVMT2V6ZlhWMTN5am5EQk5HNzVERjR2dFNaRGEydExta3h6TWV0Zy0xQjJrTUl3dkZHYlRGaXN4a1U4Yk95ei1ZMDcxOFdNd0Zqd25qbU41MGlBRXFJOUxnc1o5THd6aDVWaWM?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-04-01T22:03:08+00:00",
-      "description": "3RT2027-1AR60 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3SU1152-6AA70-1AA0",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM2dzVzJFeFF5Mkp0cnBxTktGQXBXOGtSakwtTGVPLWpVX0dERjZYOUV3S0YwWlNnY2hPMmczMDBrNVJzXy1rMXZjY3hrUXZwQnRieUJrNzZNeDQzb0ZWS09pbHM1ZVNPZ2NtRnVpZW00eURZYjhYXy1McVZoSERpTlY2cVlXdw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-11-04T05:32:05+00:00",
-      "description": "3SU1152-6AA70-1AA0 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3RT1054-6AF36",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEUlNUelpPXzNxbTVKaGE0NTdMSG9hYTVaQUF0c2pSZXY3YUo2Nk10LU1mTG8tZTZKcjFFUTFzMzdvMzF1T3ZFQlZySFpqTUYwSS12blU0RDFlNWNQRk5nbUdNbTRyblllS0xqQkNJT1NQa1FHMTlsNkxDXzhnam8?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-10-19T11:44:11+00:00",
-      "description": "3RT1054-6AF36 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3RT2027-1AN20",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBcFM3RmN2LTh1X0xyaklqeWlNYVNxX2JGY1ViVnlsVmRhSHZncFJiRDVxaXJHdUtubjNoVVlZRm1SdmxiVWhWOHlkckRFUTZSWVBmTW5nb3RFOUxnSFJfT2ZGcjRncFdleEtfUEpzNTM1OXdMYmlTb3BUdXVGWFE?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-10-02T14:13:59+00:00",
-      "description": "3RT2027-1AN20 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3TK2810-1BA41",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GR3czSzBxT0hiYTc3X3NEdjhOYUtNdWlDZENCQjZQRzJNeDhnc0lUNmo4UDVia2RMRUYyLURtdHRvSXBqVEFNTE5qeGZfbEF3S2VJcjdtQmM0X2s1ZWxKYnFmd2t5SXF3QmlvYkFzaDlSVnNhM3NnWkViRzVpSGM?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-08-29T19:09:16+00:00",
-      "description": "3TK2810-1BA41 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "SIMATIC IPC MD-57A",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWUJORUZhdTFtM1dGajBGSjZOMVlDWnJXZW5pelNXUmtpZ2VheV84eG84eHVoVEdwa2Rqcmx5VDlTS3d5U3lMUl9wdWNabThidXZCZ3duWngyYkhiVjZZS3plSXRHX2xpTHIyVDRDZXZ2aHpHYlBxV0hiejNqUHBuUjJMemYxQQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-08-27T13:57:41+00:00",
-      "description": "SIMATIC IPC MD-57A Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "3SU1000-4BM01-0AA0",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ0VacmxvR0pRUVV4SlI5ZVFENWt6OEJFODZUWXJ0XzhvVjdUU213WFVlblhFUF9qZ2l6Tl9ZZzUzTEJZQmhQOU9vblM1bzlJSC1wZVY1bk0xZ29jUlVpQ1NwWFpnUGJTbmpFLUhOMW1uRUZKTTd2QkEzYnFDcWNCNmxZd1FpQQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-08-23T09:50:58+00:00",
-      "description": "3SU1000-4BM01-0AA0 Siemens SiePortal"
-    },
-    {
-      "image": "",
-      "title": "SIMATIC IPC647E",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ1J3aHRNU1I5YzBIdnliS1JfU2FvT1V6dTFmNVl5dXUzXzRNcEZaX1JqbHhuNnpZcnlPMmdTbFJCUjM5V0c0UG5EZmppV0pRWW5VMDF6dFlPdUZBeDhKMUlIeTZrVk94OHhvX0J6VDdLRE9yR3hoa1lWNTlaU1JjRTduZUJpUQ?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2025-08-19T06:25:38+00:00",
-      "description": "SIMATIC IPC647E Siemens SiePortal"
     },
     {
       "image": "",
@@ -1875,6 +1578,126 @@
       "description": "WAGO France WAGO"
     },
     {
+      "image": "https://www.01net.com/app/uploads/2026/12/AirDrop-pixel-1344x896.jpg",
+      "title": "AirDrop avec Android : la liste complète des smartphones compatibles s’agrandit",
+      "url": "https://www.01net.com/actualites/airdrop-android-liste.html",
+      "category": "Smartphones",
+      "source": "01net.com",
+      "date": "2026-12-10T15:28:20+00:00",
+      "description": "La liste des smartphones Android compatibles avec le AirDrop d'Apple comporte désormais 70 produits.",
+      "full_summary": "En toute fin d’année 2025, Google avait rendu ses derniers Pixel compatibles avec le protocole AirDrop d’Apple. La prouesse était d’autant plus impressionnante qu’il n’avait pas demandé à Apple de mettre à jour leur protocole, mais avait travaillé pour que leurs smartphones correspondent aux exigences de sécurité posées par Apple. Dès le départ, Qualcomm, le fabricant de puces numéro 1 des smartphones haut de gamme, avait confirmé que cette petite nouveauté arriverait sur d’autres appareils à terme. La liste des smartphones Android qui vont supporter AirDrop Voici donc la liste complète des smartphones Android compatibles avec AirDrop."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/24/241271/2e24518a-depuis-que-j-ai-decouvert-ce-navigateur-je-n-ai-plus-jamais-touche-a-chrome-ou-firefox__800_800__546-0-1885-1339.jpg",
+      "title": "Depuis que j’ai découvert ce navigateur, je n’ai plus jamais touché à Chrome ou Firefox",
+      "url": "https://www.lesnumeriques.com/appli-logiciel/depuis-que-j-ai-decouvert-ce-navigateur-je-n-ai-plus-jamais-touche-a-chrome-ou-firefox-399-n241271.html",
+      "category": "Actualités générales",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-10T15:25:00+00:00",
+      "description": "Vous connaissez tous forcément une personne qui ne jure que par un produit et qui vous bassine avec à longueur de temps. Désolé par avance (pas du tout), c’est mon cas avec le navigateur Vivaldi.",
+      "auto_summary": "Vous connaissez tous forcément une personne qui ne jure que par un produit et qui vous bassine avec à longueur de temps. Désolé par avance (pas du tout), c’est mon cas avec le navigateur Vivaldi.",
+      "full_summary": "Depuis que j’ai découvert ce navigateur, je n’ai plus jamais touché à Chrome ou Firefox 21 Cela fait des années que Chrome domine sans forcer le marché des navigateurs web. Un navigateur Chromium, oui, mais Bien sûr, j’entends déjà les détracteurs souligner (à raison) que ce navigateur conçu par des anciens d’Opera est basé sur Chromium, et donc pas totalement détaché de Google. Efficacité inégalée et personnalisation à la carte Ajoutez à cela des espaces de travail pour séparer le pro et le perso, un mode lecture ou encore des panneaux web latéraux pour afficher des sites en un clic, et vous obtenez une solution de navigation déjà très complète et proposant une expérience sur-mesure. Pour des fonctionnalités plus basiques, outre un historique et un gestionnaire de téléchargements, le fameux Speed Dial en renfort des favoris est…"
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2429716/raw",
+      "title": "La Switch 2 cache son propre upscaler IA, et Nintendo s'en sert déjà dans Zelda, Star Fox et Mario Kart",
+      "url": "https://www.clubic.com/actualite-643858-la-switch-2-cache-son-propre-upscaler-ia-et-nintendo-s-en-sert-deja-dans-zelda-star-fox-et-mario-kart.html",
+      "category": "Gaming",
+      "source": "clubic.com",
+      "date": "2026-12-10T15:16:00+00:00",
+      "description": "La Switch 2 ne compte pas seulement sur le DLSS de NVIDIA pour gonfler sa définition. Un dataminer a mis au jour le NDSR, un upscaler par IA conçu par Nintendo et déjà présent dans près d’une dizaine de jeux. Sa qualité d’image, elle, se rapproche davantage du vieux FSR 1 que du DLSS.",
+      "auto_summary": "La Switch 2 ne compte pas seulement sur le DLSS de NVIDIA pour gonfler sa définition. Un dataminer a mis au jour le NDSR, un upscaler par IA conçu par Nintendo et déjà présent dans près d’une dizaine de jeux. Sa qualité d’image, elle, se rapproche davantage du vieux FSR 1 que du DLSS.",
+      "full_summary": "Un dataminer a mis au jour le NDSR, un upscaler par IA conçu par Nintendo et déjà présent dans près d’une dizaine de jeux. Depuis le lancement de la Switch 2, on pensait connaître la boîte à outils de Nintendo pour afficher une image nette sur un téléviseur 4K : le DLSS de NVIDIA d’un côté, le FSR 1 d’AMD, déjà très utilisé sur la première Switch, de l’autre. Le NDSR, un upscaler maison qui exploite la puce NVIDIA La découverte revient à OatmealDome, développeur connu pour ses fouilles dans les fichiers des consoles Nintendo, qui détaille le fonctionnement du NDSR dans une longue analyse publiée le 8 décembre. L’intérêt du NDSR tient plutôt à sa complémentarité avec le DLSS, dont NVIDIA avait confirmé la présence sur la Switch 2 avant son lancement."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2486323/raw",
+      "title": "Nestlé confirme le piratage de données de ses consommateurs",
+      "url": "https://www.clubic.com/actualite-643843-nestle-confirme-piratage-donnees-consommateurs.html",
+      "category": "Cybersécurité",
+      "source": "clubic.com",
+      "date": "2026-12-10T15:15:00+00:00",
+      "description": "Nestlé a confirmé jeudi qu'un tiers a eu accès sans autorisation à certaines de ses données, dont des informations sur ses employés et des données de consommateurs et de partenaires. Le géant suisse de l'agroalimentaire informe les autorités compétentes et, le cas échéant, les personnes concernées.",
+      "auto_summary": "Nestlé a confirmé jeudi qu'un tiers a eu accès sans autorisation à certaines de ses données, dont des informations sur ses employés et des données de consommateurs et de partenaires. Le géant suisse de l'agroalimentaire informe les autorités compétentes et, le cas échéant, les personnes concernées.",
+      "full_summary": "Nestlé a confirmé jeudi qu'un tiers a eu accès sans autorisation à certaines de ses données, dont des informations sur ses employés et des données de consommateurs et de partenaires. Nestlé reconnaît l'accès à des données de consommateurs Le 7 décembre, Nestlé parlait seulement d'« indices » d'un incident de cybersécurité, et ses opérations se poursuivaient normalement. D'après les premiers résultats de son enquête, des informations sur les employés ont été consultées, mais aussi des données sur des consommateurs et des partenaires. Selon BleepingComputer, il est pourtant difficile de savoir si les deux groupes sont liés, s'ils ont obtenu les données auprès d'un tiers commun ou s'ils ont piraté Nestlé indépendamment."
+    },
+    {
+      "image": "",
+      "title": "Un avion de 1990 pour préparer la guerre de 2040 : l’IA militaire française décolle à Mont-de-Marsan",
+      "url": "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
+      "category": "Actualités générales",
+      "source": "numerama.com",
+      "date": "2026-12-10T15:12:25+00:00",
+      "description": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français à opérer aux côtés de drones, avec un pr",
+      "auto_summary": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français à opérer aux côtés de drones, avec un pr",
+      "full_summary": "Le Mirage 2000D, aujourd’hui l’un des plus anciens avions de chasse encore en service en France, doit en principe tirer sa révérence au cours de la décennie 2030. C’est justement l’idée qu’explore le ministère des Armées : le 9 décembre, il a annoncé que l’armée de l’Air et de l’Espace a mené la veille un premier vol avec une intelligence artificielle à bord. Selon le communiqué de Balard, ce Mirage 2000D a décollé du Centre d’expertise aérienne militaire (CEAM) de Mont-de-Marsan, dans les Landes, avec à bord un logiciel développé par Thales, appelé Tactical Route Planner (TRP). En attendant, le ministère annonce une série d’expérimentations sur les deux Mirage de Mont-de-Marsan, qui doivent alimenter la modernisation des avions de chasse durant la prochaine décennie."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/26/269488/c8a951c5-tout-le-monde-y-perd-chatgpt-a-tue-la-lettre-de-motivation-et-le-piston-fait-son-grand-retour__800_800__129-0-1848-1719.jpg",
+      "title": "“Tout le monde y perd” : ChatGPT a tué la lettre de motivation, le piston fait son grand retour",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/tout-le-monde-y-perd-chatgpt-a-tue-la-lettre-de-motivation-le-piston-fait-son-grand-retour-n269488.html",
+      "category": "IA",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-10T15:11:00+00:00",
+      "description": "Votre lettre de motivation impeccable, signée ChatGPT, ressemble désormais à celles de tous les autres candidats. Face à ces dossiers interchangeables, les recruteurs américains reviennent au piston, aux diplômes et à l'expérience, et les débutants restent sur le carreau. Deux chercheurs du MIT ont mesuré le phénomène ",
+      "auto_summary": "Votre lettre de motivation impeccable, signée ChatGPT, ressemble désormais à celles de tous les autres candidats. Face à ces dossiers interchangeables, les recruteurs américains reviennent au piston, aux diplômes et à l'expérience, et les débutants restent sur le carreau. Deux chercheurs du MIT ont mesuré le phénomène",
+      "full_summary": "Selon leurs calculs, la perte de valeur des candidatures écrites explique un cinquième du recul relatif des embauches de débutants depuis 2023. Des candidatures toutes pareilles, des recruteurs dans le brouillard Pendant des années, une lettre soignée demandait du temps et de l'effort, et ce coût suffisait à faire ressortir les candidats motivés. Les entreprises ont donc ressorti les vieilles recettes : cooptation, cabinets de recrutement, exigences accrues sur l'expérience et les diplômes, entretiens plus corsés. Aux débutants, les deux chercheurs conseillent de viser les métiers où diplômes et certifications parlent d'eux-mêmes, et de soigner leur réseau."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2486332/raw",
+      "title": "Les patrons d'une IA jugée nuisible pourraient aller en prison : l'idée de cette sénatrice américaine est radicale",
+      "url": "https://www.clubic.com/actualite-643861-les-patrons-d-une-ia-jugee-nuisible-pourraient-aller-en-prison-l-idee-de-cette-senatrice-americaine-est-radicale.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-10T15:09:00+00:00",
+      "description": "La sénatrice américaine, qui doit prendre la tête de la commission bancaire du Sénat en janvier, propose la création d'une agence fédérale dédiée, des normes de sécurité obligatoires et une pause dans le développement des modèles les plus avancés.",
+      "auto_summary": "La sénatrice américaine, qui doit prendre la tête de la commission bancaire du Sénat en janvier, propose la création d'une agence fédérale dédiée, des normes de sécurité obligatoires et une pause dans le développement des modèles les plus avancés.",
+      "full_summary": "La sénatrice américaine, qui doit prendre la tête de la commission bancaire du Sénat en janvier, propose la création d'une agence fédérale dédiée, des normes de sécurité obligatoires et une pause dans le développement des modèles les plus avancés. La démocrate Elizabeth Warren veut que les dirigeants du secteur de l'intelligence artificielle puissent être poursuivis pénalement lorsque les modèles qu'ils mettent sur le marché blessent des personnes. « Même de la prison » Pour Elizabeth Warren, les entreprises ne peuvent pas être laissées seules juges de leurs pratiques. » Une agence fédérale au cœur du projet Elle propose également la création d'une agence fédérale chargée d'encadrer les grandes entreprises technologiques."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2486320/raw",
+      "title": "Anthropic est toujours le numéro un de l'IA, mais attention, son avance a fondu de moitié en un an",
+      "url": "https://www.clubic.com/actualite-643825-anthropic-est-toujours-le-numero-un-de-l-ia-mais-attention-son-avance-a-fondu-de-moitie-en-un-an.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-10T15:06:00+00:00",
+      "description": "Selon le rapport annuel de Vercel, l'IA n'a plus un seul leader. Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes.",
+      "auto_summary": "Selon le rapport annuel de Vercel, l'IA n'a plus un seul leader. Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes.",
+      "full_summary": "Anthropic garde la tête des dépenses mais voit son avance fondre de moitié, pendant que les modèles open weight, majoritairement chinois, dominent désormais les volumes. Anthropic, OpenAI et Google bataillent toujours pour les tâches les plus pointues, mais les modèles open weight, souvent chinois, raflent les gros volumes, avec en coulisses des agents IA devenus les premiers payeurs et des hébergeurs américains qui ramassent le gros des revenus. Anthropic garde la couronne de l'IA, pendant que l'open weight prend le volume Anthropic a fait le grand chelem et terminé en tête des dépenses chaque mois de l'année. Hors trois plus gros clients, Vercel leur attribue 89 % des dépenses et deux tiers des requêtes de novembre."
+    },
+    {
+      "image": "",
+      "title": "L’hémorragie continue : la faille NemesIIS de Microsoft a déjà touché plus de 2 000 serveurs, et l’ombre des agents IA plane",
+      "url": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html",
+      "category": "Actualités générales",
+      "source": "numerama.com",
+      "date": "2026-12-10T15:05:00+00:00",
+      "description": "Une faille critique corrigée le 8 décembre 2026 par Microsoft dans son serveur web IIS est massivement exploitée depuis plus de 24 heures. Plus de 2 000 serveurs ont déjà été touchés, selon l'entreprise de cybersécurité Huntress.",
+      "auto_summary": "Une faille critique corrigée le 8 décembre 2026 par Microsoft dans son serveur web IIS est massivement exploitée depuis plus de 24 heures. Plus de 2 000 serveurs ont déjà été touchés, selon l'entreprise de cybersécurité Huntress.",
+      "full_summary": "Comme son nom le suggère, elle touche IIS, le serveur web intégré à Windows qui héberge de nombreux sites et services d’entreprise, et plus précisément ASP.NET, la brique logicielle qui fait tourner les applications web sur ces serveurs. Selon Adam Kues, le chercheur de Searchlight Cyber à l’origine de sa découverte, une seule requête HTTP bien construite suffit à un attaquant pour exécuter du code à distance, sans identifiant et sans aucune action de la victime, y compris sur un serveur installé avec sa configuration par défaut. Plusieurs entreprises de cybersécurité ont en effet fait état d’une exploitation massive de la faille dès le lendemain matin, bien avant que la majorité des administrateurs aient eu le temps de mettre à jour leurs serveurs. Plus de 2 000 serveurs touchés en une nuit Les données d’Arctic Wolf indiquent que la…"
+    },
+    {
+      "image": "",
+      "title": "Une montre sportive et élégante à glisser sous le sapin : l’Oppo Watch X2 Mini est à -34 % sur Amazon",
+      "url": "https://www.frandroid.com/bons-plans/3360321_une-montre-sportive-et-elegante-a-glisser-sous-le-sapin-loppo-watch-x2-mini-est-a-34-sur-amazon",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-10T15:05:00+00:00",
+      "description": "L'Oppo Watch X2 Mini mise sur un format compact et sur Wear OS pour séduire les poignets fins comme les sportifs. Elle est actuellement proposée à 151,60 euros au lieu de 229 euros sur Amazon.",
+      "auto_summary": "L'Oppo Watch X2 Mini mise sur un format compact et sur Wear OS pour séduire les poignets fins comme les sportifs. Elle est actuellement proposée à 151,60 euros au lieu de 229 euros sur Amazon.",
+      "full_summary": "Elle vise celles et ceux qui trouvent les montres connectées trop massives, sans renoncer à Wear OS et à l’écosystème Google. Face aux Samsung Galaxy Watch ou aux Google Pixel Watch, elle joue surtout la carte du look horloger, avec son boîtier rond en acier, et offre un look suffisament chic pour passer du footing au dîner de réveillon. Un format mini qui garde un écran AMOLED soigné Avec son boîtier rond et son écran de 1,32 pouce, l’Oppo Watch X2 Mini se fait oublier au poignet. Elle pèse 37,8 grammes sans bracelet, et environ 59 grammes avec le bracelet en fluoroélastomère de la version Nebula Black, selon Oppo."
+    },
+    {
+      "image": "https://www.01net.com/app/uploads/2026/12/carwow-1344x896.jpg",
+      "title": "5 berlines électriques poussées jusqu’à la panne en hiver : la gagnante dépasse les 660 km",
+      "url": "https://www.01net.com/actualites/5-berlines-electriques-poussees-panne-hiver-gagnante-depasse-660-km.html",
+      "category": "Actualités générales",
+      "source": "01net.com",
+      "date": "2026-12-10T15:01:41+00:00",
+      "description": "Il n’y a rien de mieux que les tests d’autonomie en conditions réelles pour comparer les voitures entre elles. Dans le match hivernal organisé par Carwow, la favorite a impressionné, même si elle a été battue par un modèle bien plus ancien sur l’efficience.",
+      "auto_summary": "Il n’y a rien de mieux que les tests d’autonomie en conditions réelles pour comparer les voitures entre elles. Dans le match hivernal organisé par Carwow, la favorite a impressionné, même si elle a été battue par un modèle bien plus ancien sur l’efficience.",
+      "full_summary": "Le magazine anglais Carwow y voit justement une opportunité parfaite pour mettre les véhicules en difficulté. Les BMW i3, Mercedes Classe C, Tesla Model 3, BYD Seal et Volkswagen ID.7 ont donc quitté l’Oxfordshire, au sud-est de l’Angleterre. Chargées à bloc dans leurs versions à grande autonomie, elles se sont dirigées vers l’Écosse, tout au nord du territoire. Il faut dire que sa batterie gargantuesque de 108,7 kWh lui a grandement facilité la tâche, si bien qu’elle pointe devant la Tesla Model 3, qui demeure la championne de l’efficience avec un appétit constaté de 14,5 kWh/100 km."
+    },
+    {
       "image": "",
       "title": "Électrification des ports : les startups à l’assaut d’un vaste chantier énergétique",
       "url": "https://www.maddyness.com/2026/12/10/electrification-ports-startups-edf-pulse/",
@@ -1882,8 +1705,19 @@
       "source": "maddyness.com",
       "date": "2026-12-10T15:00:46+00:00",
       "description": "L’article Électrification des ports : les startups à l’assaut d’un vaste chantier énergétique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-      "auto_summary": "L’article Électrification des ports : les startups à l’assaut d’un vaste chantier énergétique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-      "full_summary": "D’ici à 2030, la réglementation européenne imposera à certains ports du réseau transeuropéen de proposer une alimentation électrique à quai aux grands porte-conteneurs et navires à passagers. Selon l’Agence européenne pour l’environnement, 40 % des ports maritimes et fluviaux du réseau central transeuropéen étaient équipés d’une alimentation électrique à quai en 2023, contre 8 % pour ceux du réseau global. « L'électrification d'un bateau, c'est un raisonnement à l'échelle d'un système dans lequel il y a le navire, le port et le réseau, souligne Morgan Barberousse. Côté navires, on peut ainsi citer la start-up suédoise Zparq qui développe des moteurs électriques compacts et immergés, sa compatriote Echandia, qui conçoit des batteries marines, notamment pour les ferries, ou encore la norvégienne Zinus qui mise sur des systèmes de connexion…"
+      "full_summary": "D’ici à 2030, la réglementation européenne imposera à certains ports du réseau transeuropéen de proposer une alimentation électrique à quai aux grands porte-conteneurs et navires à passagers. Selon l’Agence européenne pour l’environnement, 40 % des ports maritimes et fluviaux du réseau central transeuropéen étaient équipés d’une alimentation électrique à quai en 2023, contre 8 % pour ceux du réseau global. « L'électrification d'un bateau, c'est un raisonnement à l'échelle d'un système dans lequel il y a le navire, le port et le réseau, souligne Morgan Barberousse. Côté navires, on peut ainsi citer la start-up suédoise Zparq qui développe des moteurs électriques compacts et immergés, sa compatriote Echandia, qui conçoit des batteries marines, notamment pour les ferries, ou encore la norvégienne Zinus qui mise sur des systèmes de connexion…",
+      "auto_summary": "L’article Électrification des ports : les startups à l’assaut d’un vaste chantier énergétique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
+    },
+    {
+      "image": "https://www.journaldugeek.com/app/uploads/2026/12/Elon-Musk-et-la-sphere-du-savoir-1280x720.jpg",
+      "title": "Elon Musk a son idée pour sauver l’humanité de l’extinction en cas de catastrophe mondiale et elle est … lunaire",
+      "url": "https://www.journaldugeek.com/2026/12/10/elon-musk-a-son-idee-pour-sauver-lhumanite-de-lextinction-en-cas-de-catastrophe-mondiale-et-elle-est-lunaire/",
+      "category": "Actualités générales",
+      "source": "journaldugeek.com",
+      "date": "2026-12-10T15:00:05+00:00",
+      "description": "Dans le podcast God Coded, Elon Musk propose de préserver le savoir humain sur la Lune et sur Mars, en prévision d'un possible effondrement de la civilisation. Il n'a donné aucun détail sur le stockage, le financement ou la sélection des données.",
+      "auto_summary": "Dans le podcast God Coded, Elon Musk propose de préserver le savoir humain sur la Lune et sur Mars, en prévision d'un possible effondrement de la civilisation. Il n'a donné aucun détail sur le stockage, le financement ou la sélection des données.",
+      "full_summary": "“Nous avons passé 500 ans à patauger dans la boue.” Elon Musk cite la chute de Rome pour justifier la préservation du savoir humain en prévision de potentielles catastrophes. En 476, la chute de l’Empire romain d’Occident fait basculer l’Europe de l’Ouest dans le Moyen-Âge, période lors de laquelle de nombreux historiens ont regretté la perte de certains savoirs issus de l’Antiquité. Et l’endroit où le savoir de l’Homme serait à l’abri, selon Elon Musk, c’est sur la Lune et sur Mars. La passion d’Elon Musk pour l’espace n’est pas nouvelle, et ce n’est d’ailleurs pas la première fois qu’il évoque l’idée d’y envoyer des connaissances."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2486326/raw",
@@ -1893,8 +1727,8 @@
       "source": "clubic.com",
       "date": "2026-12-10T15:00:00+00:00",
       "description": "L'association UHD Spain a fait comparer à 60 spectateurs des images captées en 4K HDR et des versions HD converties. La 4K HDR native l'emporte dans les trois scénarios testés, et le plus nettement face à l'upscaling réalisé par le téléviseur lui-même.",
-      "auto_summary": "L'association UHD Spain a fait comparer à 60 spectateurs des images captées en 4K HDR et des versions HD converties. La 4K HDR native l'emporte dans les trois scénarios testés, et le plus nettement face à l'upscaling réalisé par le téléviseur lui-même.",
-      "full_summary": "La 4K HDR native l'emporte dans les trois scénarios testés, et le plus nettement face à l'upscaling réalisé par le téléviseur lui-même. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Trois comparaisons, un net avantage pour l'image native Les tests ont été présentés par Juan José Anaya, directeur technique de SAPEC et coordinateur du groupe de codage d'UHD Spain. Face à chacune des trois versions HD, la majorité des votes est allée à l'image produite en UHD HDR : - 77,6 % face à du HD converti en UHD HDR lors de la production, avec du matériel professionnel ; - 83,2 % face à du HD traité par le téléviseur lui-même ; - 73 % face au signal HD classique. La 4K HDR native l'emporte plus largement face au HD traité par le téléviseur (83,2 %) que face au…"
+      "full_summary": "La 4K HDR native l'emporte dans les trois scénarios testés, et le plus nettement face à l'upscaling réalisé par le téléviseur lui-même. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Trois comparaisons, un net avantage pour l'image native Les tests ont été présentés par Juan José Anaya, directeur technique de SAPEC et coordinateur du groupe de codage d'UHD Spain. Face à chacune des trois versions HD, la majorité des votes est allée à l'image produite en UHD HDR : - 77,6 % face à du HD converti en UHD HDR lors de la production, avec du matériel professionnel ; - 83,2 % face à du HD traité par le téléviseur lui-même ; - 73 % face au signal HD classique. La 4K HDR native l'emporte plus largement face au HD traité par le téléviseur (83,2 %) que face au…",
+      "auto_summary": "L'association UHD Spain a fait comparer à 60 spectateurs des images captées en 4K HDR et des versions HD converties. La 4K HDR native l'emporte dans les trois scénarios testés, et le plus nettement face à l'upscaling réalisé par le téléviseur lui-même."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2486281/raw",
@@ -1904,8 +1738,8 @@
       "source": "clubic.com",
       "date": "2026-12-10T15:00:00+00:00",
       "description": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Les deux outils sont open source et s’appuient sur des serveurs européens.",
-      "auto_summary": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Les deux outils sont open source et s’appuient sur des serveurs européens.",
-      "full_summary": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Un agent qui code, mais que vous gardez sous contrôle Lumo Code tourne sous macOS, Windows et Linux. Selon Proton, un agent américain comme Claude Code ou Codex peut exposer le code à son fournisseur et aux demandes du gouvernement américain. Lumo Code chiffre chaque requête sur l’ordinateur, avant l’envoi vers des serveurs d’inférence européens, qui ne gardent aucun journal."
+      "full_summary": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Un agent qui code, mais que vous gardez sous contrôle Lumo Code tourne sous macOS, Windows et Linux. Selon Proton, un agent américain comme Claude Code ou Codex peut exposer le code à son fournisseur et aux demandes du gouvernement américain. Lumo Code chiffre chaque requête sur l’ordinateur, avant l’envoi vers des serveurs d’inférence européens, qui ne gardent aucun journal.",
+      "auto_summary": "Quelques semaines après Lumo Desktop, Proton publie Lumo Code, un agent de programmation qui travaille directement dans vos projets, ainsi qu’une API compatible avec celle d’OpenAI. Les deux outils sont open source et s’appuient sur des serveurs européens."
     },
     {
       "image": "",
@@ -1915,8 +1749,8 @@
       "source": "numerama.com",
       "date": "2026-12-10T14:52:02+00:00",
       "description": "[Deal du jour] Quoi de mieux qu'un cadeau sous le sapin ? Deux cadeaux sous le sapin. Avec ce pack, Samsung propose son smartphone Galaxy S26 ainsi qu'une enceinte JBL pour moins de 800 €.",
-      "auto_summary": "[Deal du jour] Quoi de mieux qu'un cadeau sous le sapin ? Deux cadeaux sous le sapin. Avec ce pack, Samsung propose son smartphone Galaxy S26 ainsi qu'une enceinte JBL pour moins de 800 €.",
-      "full_summary": "Samsung le sait, et propose son Galaxy S26 avec une enceinte JBL dans le même pack, pour ne pas avoir à s’embêter avec deux achats séparés. Sur Boulanger, le pack Samsung S26 256 Go avec l’enceinte portable JBL Flip 7 baisse son prix et passe de 1 269 € à 799 €, grâce à une réduction sur le site et une offre de reprise de 100 €, valable jusqu’au 20 décembre 2026. Avec son Galaxy S26, Samsung propose un smartphone haut de gamme qui mise sur un format relativement compact, sans faire de compromis sur les performances. Le pack proposé par Boulanger est d’autant plus intéressant qu’il permet de profiter du Galaxy S26 et de la JBL Flip 7 pour 899 €, au lieu de 1 269 € habituellement."
+      "full_summary": "Samsung le sait, et propose son Galaxy S26 avec une enceinte JBL dans le même pack, pour ne pas avoir à s’embêter avec deux achats séparés. Sur Boulanger, le pack Samsung S26 256 Go avec l’enceinte portable JBL Flip 7 baisse son prix et passe de 1 269 € à 799 €, grâce à une réduction sur le site et une offre de reprise de 100 €, valable jusqu’au 20 décembre 2026. Avec son Galaxy S26, Samsung propose un smartphone haut de gamme qui mise sur un format relativement compact, sans faire de compromis sur les performances. Le pack proposé par Boulanger est d’autant plus intéressant qu’il permet de profiter du Galaxy S26 et de la JBL Flip 7 pour 899 €, au lieu de 1 269 € habituellement.",
+      "auto_summary": "[Deal du jour] Quoi de mieux qu'un cadeau sous le sapin ? Deux cadeaux sous le sapin. Avec ce pack, Samsung propose son smartphone Galaxy S26 ainsi qu'une enceinte JBL pour moins de 800 €."
     },
     {
       "image": "",
@@ -1926,8 +1760,8 @@
       "source": "numerama.com",
       "date": "2026-12-10T14:51:50+00:00",
       "description": "Cloudflare coupera son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier 2027, pour échapper à une astreinte de 100 000 euros par jour. Quad9 a pris la même décision en France, avec un départ effectif le 24 novembre.",
-      "auto_summary": "Cloudflare coupera son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier 2027, pour échapper à une astreinte de 100 000 euros par jour. Quad9 a pris la même décision en France, avec un départ effectif le 24 novembre.",
-      "full_summary": "C’est en tout cas une tendance lourde qui se dessine : après OpenDNS en France en 2024, puis Quad9 deux ans plus tard, c’est au tour de Cloudflare de fermer son résolveur DNS public, cette fois en Belgique. Dans un billet de blog publié ce jeudi 10 décembre, l’entreprise américaine déclare qu’à partir du 2 janvier 2027, son service « 1.1.1.1 » ne répondra plus aux requêtes venant d’adresses IP géolocalisées en Belgique. Une ordonnance rendue par le tribunal de l’entreprise francophone de Bruxelles oblige Cloudflare, Google et Cisco à bloquer des sites accusés de piratage au niveau de leurs résolveurs, sous peine de 100 000 euros d’astreinte par jour. Cette ordonnance a été rendue en mars 2025 à la demande de DAZN et de The 12th Player, deux ayants droit sportifs, sans que Cloudflare soit entendu : l’entreprise dit n’en avoir été informée…"
+      "full_summary": "C’est en tout cas une tendance lourde qui se dessine : après OpenDNS en France en 2024, puis Quad9 deux ans plus tard, c’est au tour de Cloudflare de fermer son résolveur DNS public, cette fois en Belgique. Dans un billet de blog publié ce jeudi 10 décembre, l’entreprise américaine déclare qu’à partir du 2 janvier 2027, son service « 1.1.1.1 » ne répondra plus aux requêtes venant d’adresses IP géolocalisées en Belgique. Une ordonnance rendue par le tribunal de l’entreprise francophone de Bruxelles oblige Cloudflare, Google et Cisco à bloquer des sites accusés de piratage au niveau de leurs résolveurs, sous peine de 100 000 euros d’astreinte par jour. Cette ordonnance a été rendue en mars 2025 à la demande de DAZN et de The 12th Player, deux ayants droit sportifs, sans que Cloudflare soit entendu : l’entreprise dit n’en avoir été informée…",
+      "auto_summary": "Cloudflare coupera son résolveur DNS public 1.1.1.1 en Belgique le 2 janvier 2027, pour échapper à une astreinte de 100 000 euros par jour. Quad9 a pris la même décision en France, avec un départ effectif le 24 novembre."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2483494/raw",
@@ -1937,8 +1771,8 @@
       "source": "clubic.com",
       "date": "2026-12-10T14:50:00+00:00",
       "description": "La marque à la pomme a vendu un peu moins d'iPhone, mais ses revenus ont nettement augmenté, le panier moyen avec.",
-      "auto_summary": "La marque à la pomme a vendu un peu moins d'iPhone, mais ses revenus ont nettement augmenté, le panier moyen avec.",
-      "full_summary": "La marque à la pomme a vendu un peu moins d'iPhone, mais ses revenus ont nettement augmenté, le panier moyen avec. Apple a vendu un peu moins d'iPhone au troisième trimestre 2026 qu'à la même période l'an passé, mais ses revenus ont nettement augmenté. Selon les dernières données de Counterpoint Research, le chiffre d'affaires lié à l'iPhone a progressé de 17 % sur un an, alors que les livraisons ont reculé de 1 %. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Un prix de vente moyen en hausse de 19 % Cet écart s'explique par la hausse du prix de vente moyen des iPhone, en augmentation de 19 % sur un an d'après le cabinet d'études."
+      "full_summary": "La marque à la pomme a vendu un peu moins d'iPhone, mais ses revenus ont nettement augmenté, le panier moyen avec. Apple a vendu un peu moins d'iPhone au troisième trimestre 2026 qu'à la même période l'an passé, mais ses revenus ont nettement augmenté. Selon les dernières données de Counterpoint Research, le chiffre d'affaires lié à l'iPhone a progressé de 17 % sur un an, alors que les livraisons ont reculé de 1 %. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Un prix de vente moyen en hausse de 19 % Cet écart s'explique par la hausse du prix de vente moyen des iPhone, en augmentation de 19 % sur un an d'après le cabinet d'études.",
+      "auto_summary": "La marque à la pomme a vendu un peu moins d'iPhone, mais ses revenus ont nettement augmenté, le panier moyen avec."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/harman-kardon-fnac-1344x896.jpg",
@@ -1948,8 +1782,8 @@
       "source": "01net.com",
       "date": "2026-12-10T14:45:38+00:00",
       "description": "Le Black Friday est terminé mais Noël arrive bientôt, et une belle enceinte Bluetooth, ça fait toujours plaisir pour écouter de la musique avec un son de qualité. La Harman Kardon Onyx Studio 9 est en promotion exceptionnelle à la FNAC, de quoi faire des heureux en la glissant sous le sapin.",
-      "auto_summary": "Le Black Friday est terminé mais Noël arrive bientôt, et une belle enceinte Bluetooth, ça fait toujours plaisir pour écouter de la musique avec un son de qualité. La Harman Kardon Onyx Studio 9 est en promotion exceptionnelle à la FNAC, de quoi faire des heureux en la glissant sous le sapin.",
-      "full_summary": "Si vous attendiez cette fin d’année pour vous offrir une belle enceinte Bluetooth à laisser en évidence sur un meuble, la Harman Kardon Onyx Studio 9 vaut très clairement le détour. Cette enceinte au look mythique depuis des années en est à sa neuvième génération, avec quatre haut-parleurs, ajustant le son rendu à l’endroit où vous l’installez. Une enceinte de salon qui adapte le son à la pièce Derrière la façade en tissu, Harman Kardon a installé un haut-parleur de basses de 120 mm et trois tweeters de 20 mm. Harman Kardon annonce jusqu’à huit heures d’autonomie pour son enceinte, selon le volume et le contenu écouté, bien évidemment."
+      "full_summary": "Si vous attendiez cette fin d’année pour vous offrir une belle enceinte Bluetooth à laisser en évidence sur un meuble, la Harman Kardon Onyx Studio 9 vaut très clairement le détour. Cette enceinte au look mythique depuis des années en est à sa neuvième génération, avec quatre haut-parleurs, ajustant le son rendu à l’endroit où vous l’installez. Une enceinte de salon qui adapte le son à la pièce Derrière la façade en tissu, Harman Kardon a installé un haut-parleur de basses de 120 mm et trois tweeters de 20 mm. Harman Kardon annonce jusqu’à huit heures d’autonomie pour son enceinte, selon le volume et le contenu écouté, bien évidemment.",
+      "auto_summary": "Le Black Friday est terminé mais Noël arrive bientôt, et une belle enceinte Bluetooth, ça fait toujours plaisir pour écouter de la musique avec un son de qualité. La Harman Kardon Onyx Studio 9 est en promotion exceptionnelle à la FNAC, de quoi faire des heureux en la glissant sous le sapin."
     },
     {
       "image": "",
@@ -1959,8 +1793,8 @@
       "source": "numerama.com",
       "date": "2026-12-10T14:43:36+00:00",
       "description": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA ».",
-      "auto_summary": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA ».",
-      "full_summary": "L’annonce est tombée dans le Journal officiel du 10 décembre 2026 : par une décision datée du 2 décembre, l’Arcom a renouvelé le mandat de Luc Julia comme administrateur de Radio France, au titre des personnalités indépendantes. Dans un communiqué publié le 7 décembre 2021, toujours en ligne, Radio France expliquait noir sur blanc pourquoi elle se réjouissait de l’accueillir : co-inventeur de Siri, il bénéficiait d’une « solide réputation d’expert en intelligence artificielle », un atout pour rester « toujours à la pointe des mutations technologiques ». Siri, une start-up créée sans lui Longtemps présenté dans les médias comme le cofondateur de Siri, Luc Julia est depuis plusieurs mois un personnage décrié. La « solide réputation d’expert » mise en réputation par Radio France ne semble pas avoir été remise en question malgré les…"
+      "full_summary": "L’annonce est tombée dans le Journal officiel du 10 décembre 2026 : par une décision datée du 2 décembre, l’Arcom a renouvelé le mandat de Luc Julia comme administrateur de Radio France, au titre des personnalités indépendantes. Dans un communiqué publié le 7 décembre 2021, toujours en ligne, Radio France expliquait noir sur blanc pourquoi elle se réjouissait de l’accueillir : co-inventeur de Siri, il bénéficiait d’une « solide réputation d’expert en intelligence artificielle », un atout pour rester « toujours à la pointe des mutations technologiques ». Siri, une start-up créée sans lui Longtemps présenté dans les médias comme le cofondateur de Siri, Luc Julia est depuis plusieurs mois un personnage décrié. La « solide réputation d’expert » mise en réputation par Radio France ne semble pas avoir été remise en question malgré les…",
+      "auto_summary": "L'Arcom a reconduit Luc Julia au conseil d'administration de Radio France jusqu'en 2031. Une décision qui intervient plus d'un an après une polémique qui a sérieusement abîmé le CV du « pape de l'IA »."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2486317/raw",
@@ -1970,8 +1804,8 @@
       "source": "clubic.com",
       "date": "2026-12-10T14:42:00+00:00",
       "description": "Après les droits de douane de juillet et les frais de traitement de novembre, la Commission européenne propose une troisième taxe sur les petits colis achetés sur Temu, Shein, AliExpress et les autres sites marchands extérieurs à l'UE. Cette redevance servirait à payer davantage de contrôles, et son montant est encore ",
-      "auto_summary": "Après les droits de douane de juillet et les frais de traitement de novembre, la Commission européenne propose une troisième taxe sur les petits colis achetés sur Temu, Shein, AliExpress et les autres sites marchands extérieurs à l'UE. Cette redevance servirait à payer davantage de contrôles, et son montant est encore",
-      "full_summary": "Après les droits de douane de juillet et les frais de traitement de novembre, la Commission européenne propose une troisième taxe sur les petits colis achetés sur Temu, Shein, AliExpress et les autres sites marchands extérieurs à l'UE. Près de 5,9 milliards de petits colis sont entrés dans l'Union européenne en 2025, trois fois plus qu'en 2022. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Une redevance sur les petits colis pour surveiller le marché européen Stéphane Séjourné veut aller plus loin et renforcer la surveillance du marché unique. « Tout cela sera financé par une redevance, prélevée sur les petits colis pour financer à la fois les contrôles et cet objectif de surveillance du marché », explique-t-il."
+      "full_summary": "Après les droits de douane de juillet et les frais de traitement de novembre, la Commission européenne propose une troisième taxe sur les petits colis achetés sur Temu, Shein, AliExpress et les autres sites marchands extérieurs à l'UE. Près de 5,9 milliards de petits colis sont entrés dans l'Union européenne en 2025, trois fois plus qu'en 2022. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Une redevance sur les petits colis pour surveiller le marché européen Stéphane Séjourné veut aller plus loin et renforcer la surveillance du marché unique. « Tout cela sera financé par une redevance, prélevée sur les petits colis pour financer à la fois les contrôles et cet objectif de surveillance du marché », explique-t-il.",
+      "auto_summary": "Après les droits de douane de juillet et les frais de traitement de novembre, la Commission européenne propose une troisième taxe sur les petits colis achetés sur Temu, Shein, AliExpress et les autres sites marchands extérieurs à l'UE. Cette redevance servirait à payer davantage de contrôles, et son montant est encore"
     },
     {
       "image": "",
@@ -1981,8 +1815,8 @@
       "source": "numerama.com",
       "date": "2026-12-10T14:41:34+00:00",
       "description": "[Deal du jour] Cultura fait passer les Nothing Ear (a) sous les 40 €, soit moitié moins que leur prix de lancement. À ce tarif, vous aurez du mal à trouver des écouteurs à réduction de bruit aussi soignés, surtout avec un look aussi singulier.",
-      "auto_summary": "[Deal du jour] Cultura fait passer les Nothing Ear (a) sous les 40 €, soit moitié moins que leur prix de lancement. À ce tarif, vous aurez du mal à trouver des écouteurs à réduction de bruit aussi soignés, surtout avec un look aussi singulier.",
-      "full_summary": "Le Black Friday avait déjà fait sauter un premier palier, avec des Nothing Ear (a) proposés sous les 60 € dans la plupart des grandes enseignes. Heureusement, le confort suit : les écouteurs tiennent bien en place, ne bougent pas et se font rapidement oublier une fois dans l’oreille. Niveau audio, les écouteurs possèdent de bonnes basses bien profondes, notamment grâce à l’algorithme Bass Enhance. En prime, Nothing intègre une réduction de bruit active qui, sans rivaliser avec celle des modèles d’Apple ou de Samsung, reste suffisante pour atténuer efficacement les bruits du quotidien."
+      "full_summary": "Le Black Friday avait déjà fait sauter un premier palier, avec des Nothing Ear (a) proposés sous les 60 € dans la plupart des grandes enseignes. Heureusement, le confort suit : les écouteurs tiennent bien en place, ne bougent pas et se font rapidement oublier une fois dans l’oreille. Niveau audio, les écouteurs possèdent de bonnes basses bien profondes, notamment grâce à l’algorithme Bass Enhance. En prime, Nothing intègre une réduction de bruit active qui, sans rivaliser avec celle des modèles d’Apple ou de Samsung, reste suffisante pour atténuer efficacement les bruits du quotidien.",
+      "auto_summary": "[Deal du jour] Cultura fait passer les Nothing Ear (a) sous les 40 €, soit moitié moins que leur prix de lancement. À ce tarif, vous aurez du mal à trouver des écouteurs à réduction de bruit aussi soignés, surtout avec un look aussi singulier."
     },
     {
       "image": "",
@@ -1992,8 +1826,8 @@
       "source": "numerama.com",
       "date": "2026-12-10T14:40:19+00:00",
       "description": "Si vous êtes en deuil depuis la fin de la saison 3 de Twin Peaks et le décès de David Lynch, j'ai une bonne nouvelle pour vous : un jeu vidéo basé sur sa série culte co-créée avec Mark Frost est en préparation, et le peu d'informations dont on dispose à son sujet donne déjà très, très envie.",
-      "auto_summary": "Si vous êtes en deuil depuis la fin de la saison 3 de Twin Peaks et le décès de David Lynch, j'ai une bonne nouvelle pour vous : un jeu vidéo basé sur sa série culte co-créée avec Mark Frost est en préparation, et le peu d'informations dont on dispose à son sujet donne déjà très, très envie.",
-      "full_summary": "Si Twin Peaks a hanté le petit écran au début des années 90, puis fait son grand retour quelques années plus tard avec une saison 3 qui a su pousser les curseurs de la série télévisée aussi loin que possible, son influence sur les jeux vidéo est également bien réelle. De ses forêts inquiétantes à ses secrets soigneusement enfouis, en passant par ses personnages mystérieux et ses rêves étranges, Twin Peaks a su proposer un univers singulier, le tout avec une bonne dose de surréalisme. La série, qui n’a jamais eu droit à une véritable adaptation vidéoludique officielle, va enfin s’étendre sur nos consoles avec Twin Peaks: The Game, un jeu d’horreur qui compte bien replonger les fans de l’œuvre dans l’atmosphère si particulière de la petite ville américaine. Présenté lors de l’événement Day of the Devs, qui s’est tenu ce 9 décembre, Twin…"
+      "full_summary": "Si Twin Peaks a hanté le petit écran au début des années 90, puis fait son grand retour quelques années plus tard avec une saison 3 qui a su pousser les curseurs de la série télévisée aussi loin que possible, son influence sur les jeux vidéo est également bien réelle. De ses forêts inquiétantes à ses secrets soigneusement enfouis, en passant par ses personnages mystérieux et ses rêves étranges, Twin Peaks a su proposer un univers singulier, le tout avec une bonne dose de surréalisme. La série, qui n’a jamais eu droit à une véritable adaptation vidéoludique officielle, va enfin s’étendre sur nos consoles avec Twin Peaks: The Game, un jeu d’horreur qui compte bien replonger les fans de l’œuvre dans l’atmosphère si particulière de la petite ville américaine. Présenté lors de l’événement Day of the Devs, qui s’est tenu ce 9 décembre, Twin…",
+      "auto_summary": "Si vous êtes en deuil depuis la fin de la saison 3 de Twin Peaks et le décès de David Lynch, j'ai une bonne nouvelle pour vous : un jeu vidéo basé sur sa série culte co-créée avec Mark Frost est en préparation, et le peu d'informations dont on dispose à son sujet donne déjà très, très envie."
     },
     {
       "image": "",
@@ -2098,15 +1932,6 @@
       "date": "2026-12-10T14:10:43+00:00",
       "description": "Et si vous aviez votre propre IA, 100 % locale, sans internet et privée ? Ce guide vous montre comment faire tourner un LLM sur votre PC, même sans être un pro.",
       "full_summary": "Son modèle phare, DeepSeek V3.2, compte 671 milliards de paramètres : même compressé en 4 bits, il réclame plusieurs centaines de Go de mémoire, hors de portée d’un PC classique. Mentionnons aussi GPT4All, une application (et non un modèle) qui donne accès à des milliers de modèles open-source depuis une seule interface : Llama, Mistral, Qwen, Phi et d’autres – parfait pour tester vite. Là aussi, vous pouvez télécharger des modèles open-source comme Llama, Mistral ou DeepSeek, et les utiliser en local avec une interface de chat intuitive. Ollama La ligne de commande vous permet de gérer les modèles plus finement, d’optimiser leurs performances et même de les appeler depuis d’autres applications."
-    },
-    {
-      "image": "",
-      "title": "Cato annonce Cato AI Gateway pour contrôler les usages IA",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeXBlUzhqVjlGNGdTa2RyZnEzbE5JUTFFazYzVUpGOTJ0N2J6SUtXa3V6M05aaVozSHVPX0RJbFYxZ2lvZUxqNDk3Njl3TDFkb1ZVaTI0R0VnR1VfVlU0RnAxMXJoV3p6bXZOWDZraXBJSk1fblI4ZzJvWUNvc1Q1c2JlckM1dW5uaTdVamFic1RnZw?oc=5",
-      "category": "IA",
-      "source": "Brief IA",
-      "date": "2026-12-10T14:07:35+00:00",
-      "description": "Cato annonce Cato AI Gateway pour contrôler les usages IA Brief IA"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Norton-1344x896.jpg",
@@ -2241,17 +2066,6 @@
     },
     {
       "image": "",
-      "title": "Pourquoi votre prochain robot tondeuse pourrait bien avoir un bras [Sponso]",
-      "url": "https://www.frandroid.com/produits-android/maison-connectee/robots-tondeuses/3357295_pourquoi-votre-prochain-robot-tondeuse-pourrait-bien-avoir-un-bras",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-10T13:30:00+00:00",
-      "description": "Et si un robot tondeuse pouvait enfin finir les bordures sans vous ? Le Navimow H5 Pro déploie un bras robotisé jusqu'au ras des murs, se repère au LiDAR et voit les animaux grâce à un capteur infrarouge. Ce robot tondeuse de nouvelle génération, partenaire des Frandroid Awards 2026, arrive en France début 2027.",
-      "full_summary": "Un robot tondeuse, c’est la promesse d’une pelouse tondue de façon impeccable, juste en utilisant son smartphone. Ce robot tondeuse haut de gamme de Navimow déploie un bras robotisé qui déporte sa lame jusqu’au bord de la pelouse. Navimow H5 Pro : un bras robotisé pour tondre jusqu’au bord La principale nouveauté du Navimow H5 Pro s’appelle EdgeMaestro. Pour ne rien laisser passer, un petit râteau ramène les brins d’herbe de la bordure vers la lame, tandis que deux roues de guidage limitent les frottements le long du bord.",
-      "auto_summary": "Et si un robot tondeuse pouvait enfin finir les bordures sans vous ? Le Navimow H5 Pro déploie un bras robotisé jusqu'au ras des murs, se repère au LiDAR et voit les animaux grâce à un capteur infrarouge. Ce robot tondeuse de nouvelle génération, partenaire des Frandroid Awards 2026, arrive en France début 2027."
-    },
-    {
-      "image": "",
       "title": "Game Awards 2026 (EN DIRECT) : heure, nommés, annonces attendues… tout savoir avant la cérémonie de cette nuit",
       "url": "https://www.numerama.com/pop-culture/2397315-game-awards-2026-en-direct.html",
       "category": "Actualités générales",
@@ -2260,6 +2074,17 @@
       "description": "Un an après le triomphe de Clair Obscur, les Game Awards reviennent dans la nuit du 10 au 11 décembre. Jeu de l'année, world premieres, trailers surprises : Numerama va suivre en direct la soirée de Geoff Keighley, des dernières rumeurs de l'après-midi jusqu'au tout dernier trophée.",
       "full_summary": "Tout le monde retiendra GTA 6, arrivé il y a moins d’un mois et déjà fort de huit nominations aux Game Awards, de quoi en faire le grand favori de la cérémonie de cette nuit. Numerama est déjà sur le pont pour suivre tout cela en direct, des dernières rumeurs de l’après-midi aux annonces des Game Awards jusqu’à la nomination du GOTY. D’ici là, on vous tient compagnie tout l’après-midi avec les derniers teasers de Geoff Keighley, les rumeurs qui circulent et nos pronostics pour le titre de jeu de l’année, où GTA 6 part évidemment largement favori. C’est le jeu français Clair Obscur: Expedition 33, du studio montpelliérain Sandfall Interactive, qui est devenu le premier jeu tricolore sacré jeu de l’année aux Game Awards, et il est reparti avec neuf statuettes.",
       "auto_summary": "Un an après le triomphe de Clair Obscur, les Game Awards reviennent dans la nuit du 10 au 11 décembre. Jeu de l'année, world premieres, trailers surprises : Numerama va suivre en direct la soirée de Geoff Keighley, des dernières rumeurs de l'après-midi jusqu'au tout dernier trophée."
+    },
+    {
+      "image": "",
+      "title": "Pourquoi votre prochain robot tondeuse pourrait bien avoir un bras [Sponso]",
+      "url": "https://www.frandroid.com/produits-android/maison-connectee/robots-tondeuses/3357295_pourquoi-votre-prochain-robot-tondeuse-pourrait-bien-avoir-un-bras",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-10T13:30:00+00:00",
+      "description": "Et si un robot tondeuse pouvait enfin finir les bordures sans vous ? Le Navimow H5 Pro déploie un bras robotisé jusqu'au ras des murs, se repère au LiDAR et voit les animaux grâce à un capteur infrarouge. Ce robot tondeuse de nouvelle génération, partenaire des Frandroid Awards 2026, arrive en France début 2027.",
+      "full_summary": "Un robot tondeuse, c’est la promesse d’une pelouse tondue de façon impeccable, juste en utilisant son smartphone. Ce robot tondeuse haut de gamme de Navimow déploie un bras robotisé qui déporte sa lame jusqu’au bord de la pelouse. Navimow H5 Pro : un bras robotisé pour tondre jusqu’au bord La principale nouveauté du Navimow H5 Pro s’appelle EdgeMaestro. Pour ne rien laisser passer, un petit râteau ramène les brins d’herbe de la bordure vers la lame, tandis que deux roues de guidage limitent les frottements le long du bord.",
+      "auto_summary": "Et si un robot tondeuse pouvait enfin finir les bordures sans vous ? Le Navimow H5 Pro déploie un bras robotisé jusqu'au ras des murs, se repère au LiDAR et voit les animaux grâce à un capteur infrarouge. Ce robot tondeuse de nouvelle génération, partenaire des Frandroid Awards 2026, arrive en France début 2027."
     },
     {
       "image": "",
@@ -2457,17 +2282,6 @@
       "description": "Dans un exercice de transparence rarissime, OpenAI a publié une étude qui tente de mesurer la quantité d’eau et d’électricité utilisées pour une requête sur ChatGPT. Des données intéressantes, mais qui masquent de nombreux aspects relatifs à l’empreinte écologique de l’intelligence artificielle.",
       "full_summary": "Selon l’entreprise, la consommation moyenne d’un prompt est de 2,9 wattheures (soit l’équivalent de deux minutes de télé) et de 0,97 millilitre d’eau (soit un cinquième de cuillère à café). Si l’on y ajoute la consommation indirecte (soit celle liée à la production d’électricité), on peut rajouter 0,9 millilitre à la médiane et 11 millilitres à la moyenne. Le gros de la consommation se retrouve donc plutôt là, même si OpenAI considère que ces chiffres ne peuvent être additionnés, puisque l’eau prélevée \"se situe dans des bassins versants totalement différents\" et que l’approche de réduction de la consommation peut être \"totalement différente\" aussi. Une individualisation du problème Enfin, la consommation d’électricité et les émissions issues de la production \"sur site\" ne sont pas mesurées, alors même que cette dernière est souvent très…",
       "auto_summary": "Dans un exercice de transparence rarissime, OpenAI a publié une étude qui tente de mesurer la quantité d’eau et d’électricité utilisées pour une requête sur ChatGPT. Des données intéressantes, mais qui masquent de nombreux aspects relatifs à l’empreinte écologique de l’intelligence artificielle."
-    },
-    {
-      "image": "",
-      "title": "Avant Noël, Amazon fait passer cette trottinette électrique Navee avec suspension avant et 45 km d’autonomie à 284 €",
-      "url": "https://www.frandroid.com/bons-plans/3359503_avant-noel-amazon-fait-passer-cette-trottinette-electrique-navee-avec-suspension-avant-et-45-km-dautonomie-a-284-e",
-      "category": "Mobilité",
-      "source": "frandroid.com",
-      "date": "2026-12-10T12:09:00+00:00",
-      "description": "La Navee E45 Pro est une trottinette électrique plutôt orientée usage urbain, que vous retrouvez en promo à 284,05 euros au lieu de 309 euros sur Amazon.",
-      "full_summary": "La Navee E45 Pro est une trottinette électrique qui a l’avantage d’être légère, donc elle est tout indiquée pour le multimodal. Vous pouvez monter dessus, faire une partie du trajet, la plier, la porter dans le métro ou le bus, puis la rouvrir et finir votre chemin. Si jamais vous souhaitiez en glisser une sous le sapin, vous pouvez aller sur Amazon où ce modèle bénéficie d’une petite réduction de 24,95 euros. Une trottinette urbaine qui n’alourdit pas les déplacements La Navee E45 Pro a une configuration intéressante, taillée pour circuler en ville.",
-      "auto_summary": "La Navee E45 Pro est une trottinette électrique plutôt orientée usage urbain, que vous retrouvez en promo à 284,05 euros au lieu de 309 euros sur Amazon."
     },
     {
       "image": "https://www.actuia.com/storage/uploads/generated/11689-t8strn9n-1200.jpg",
@@ -2795,17 +2609,6 @@
     },
     {
       "image": "",
-      "title": "Le vieillissant Mirage 2000D devient le laboratoire volant de l’IA militaire française",
-      "url": "https://www.numerama.com/tech/2397187-le-vieillissant-mirage-2000d-devient-le-laboratoire-volant-de-lia-militaire-francaise.html",
-      "category": "Actualités générales",
-      "source": "numerama.com",
-      "date": "2026-12-10T10:33:51+00:00",
-      "description": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français à opérer aux côtés de drones, avec un pr",
-      "full_summary": "Le Mirage 2000D, aujourd’hui l’un des plus anciens avions de chasse encore en service en France, doit en principe tirer sa révérence au cours de la décennie 2030. C’est justement l’idée qu’explore le ministère des Armées : le 9 décembre, il a annoncé que l’armée de l’Air et de l’Espace a mené la veille un premier vol avec une intelligence artificielle à bord. Selon le communiqué de Balard, ce Mirage 2000D a décollé du Centre d’expertise aérienne militaire (CEAM) de Mont-de-Marsan, dans les Landes, avec à bord un logiciel développé par Thales, appelé Tactical Route Planner (TRP). En attendant, le ministère annonce une série d’expérimentations sur les deux Mirage de Mont-de-Marsan, qui doivent alimenter la modernisation des avions de chasse durant la prochaine décennie.",
-      "auto_summary": "L'armée de l'Air et de l'Espace a fait voler ce mardi 8 décembre 2026, à Mont-de-Marsan, un Mirage 2000D qui embarquait un logiciel d'intelligence artificielle conçu par Thales. C'est le premier essai en vol du programme HypAIRion, qui doit préparer les avions de chasse français à opérer aux côtés de drones, avec un pr"
-    },
-    {
-      "image": "",
       "title": "La mythique PlayStation 1 en Lego perd déjà 30 €",
       "url": "https://www.numerama.com/pop-culture/2397247-la-mythique-playstation-1-en-lego-perd-deja-30-e.html",
       "category": "Gaming",
@@ -2814,17 +2617,6 @@
       "description": "[Deal du jour] La première PlayStation en briques est de nouveau de retour à un excellent prix. Le set Lego PlayStation 1 est disponible sur Joy Buy pour 30 € de moins que son prix normal. De quoi craquer pour un morceau d'histoire.",
       "full_summary": "Sortie en 1994 au Japon, la première console de Sony a démocratisé la 3D dans les jeux vidéo et accueilli quelques-unes des licences les plus cultes de l’histoire du jeu vidéo. Pour les nostalgiques, Lego propose désormais de retrouver cette console mythique sous la forme d’une réplique à assembler, avec ses détails emblématiques. Avec le set Lego PlayStation, la marque danoise s’attaque à un monument du jeu vidéo : la toute première console de Sony. Cette réplique presque à l’échelle 1:1 reprend les formes et les détails emblématiques de la PS1, de son lecteur CD à ses boutons Power et Open, sans oublier sa toute première manette filaire, que l’on peut brancher directement à l’avant de la console.",
       "auto_summary": "[Deal du jour] La première PlayStation en briques est de nouveau de retour à un excellent prix. Le set Lego PlayStation 1 est disponible sur Joy Buy pour 30 € de moins que son prix normal. De quoi craquer pour un morceau d'histoire."
-    },
-    {
-      "image": "",
-      "title": "Non, ChatGPT ne vide pas une bouteille d’eau à chaque question : OpenAI dévoile sa vraie consommation",
-      "url": "https://www.numerama.com/tech/2397065-non-chatgpt-ne-vide-pas-une-bouteille-deau-a-chaque-question-openai-devoile-sa-vraie-consommation.html",
-      "category": "IA",
-      "source": "numerama.com",
-      "date": "2026-12-10T10:29:20+00:00",
-      "description": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'eau dans un data center et environ 11 mL pour produire l'électricité sur les sites américains. On est loin de la « bouteille d'eau par requête » qui circule sur",
-      "full_summary": "Le 9 décembre 2026, l’entreprise a publié un article et un rapport technique qui estiment l’électricité et l’eau nécessaires pour répondre aux demandes dans ChatGPT et Codex, ainsi que les émissions de gaz à effet de serre liées à cette électricité. Selon OpenAI, une requête médiane consomme 0,33 Wh d’électricité, l’équivalent d’une quinzaine de secondes de télévision. Cette conversion, calculée par Shaolei Ren, s’appuie bien sur les moyennes du rapport : environ 1 mL dans le data center, plus 5,7 à 11 mL pour produire l’électricité, selon que le calcul inclut ou non l’évaporation de l’eau des réservoirs hydroélectriques. L’entreprise a publié trois valeurs pour chaque indicateur : la médiane (la requête « du milieu »), la moyenne et le 90e percentile (la valeur sous laquelle se trouvent 90 % des requêtes).",
-      "auto_summary": "OpenAI publie ses propres mesures de l'eau et de l'électricité consommées par ChatGPT et Codex. En moyenne, une requête consomme un peu moins d'un millilitre d'eau dans un data center et environ 11 mL pour produire l'électricité sur les sites américains. On est loin de la « bouteille d'eau par requête » qui circule sur"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2486059/raw",
@@ -3488,26 +3280,6 @@
     },
     {
       "image": "",
-      "title": "J'étais sceptique, ma femme en veut déjà un deuxième : mon test du déshumidificateur Duux Bora 20L",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX21teDFESGNTNFpSTy1ReWUxUEJ3TlVsVHZQaVdFM3RROXdrYnBNUjU4RWQ0MXVocUY2NVpWTlZOeTNvNlpLbFlzbExmeDg1T2huOFV3MENKa0V1bFltdWlSUUZRcmVXcmM2anphbVFrUEJJemdKNl9GTUxnaldGMlJCZkI3YlRnd1hRX1pBbjd5RGpFakJWZlp2M3FTVEZXdnd3NUZ1X2pNNnc?oc=5",
-      "category": "Domotique",
-      "source": "Sitegeek.fr",
-      "date": "2026-12-10T06:47:05+00:00",
-      "description": "J'étais sceptique, ma femme en veut déjà un deuxième : mon test du déshumidificateur Duux Bora 20L Sitegeek.fr"
-    },
-    {
-      "image": "https://pic.clubic.com/v1/images/2485753/raw",
-      "title": "Idée-cadeau : pour débuter en drone, ce DJI Lito X1 à 281,86€ sur AliExpress",
-      "url": "https://www.clubic.com/bons-plans-643522-pour-debuter-en-drone-ce-dji-lito-x1-a-281-86-sur-aliexpress-est-le-cadeau-de-noel-ideal.html",
-      "category": "Actualités générales",
-      "source": "clubic.com",
-      "date": "2026-12-10T06:46:00+00:00",
-      "description": "Filmer les paysages enneigés vus du ciel pendant les vacances, sans permis ni démarches compliquées : c’est la promesse du DJI Lito X1. Ce drone 4K de moins de 249 g, pensé pour les débutants, passe à 281,86 € sur AliExpress.",
-      "full_summary": "Filmer les paysages enneigés vus du ciel pendant les vacances, sans permis ni démarches compliquées : c’est la promesse du DJI Lito X1. DJI le présente comme une version améliorée du Mini 3, avec un capteur de 1/1,3 pouce, un LiDAR frontal et une détection d’obstacles dans toutes les directions. AliExpress propose le drone DJI Lito X1 à 281,86 € sur AliExpress, en cumulant le code 12CSFR25 et une remise de 20 € en réglant avec Scalapay. - Un capteur de 1/1,3 pouce : Plus grand que celui du Lito 1, il capte plus de lumière et de détails, un atout pour les paysages d’hiver et les fins de journée.",
-      "auto_summary": "Filmer les paysages enneigés vus du ciel pendant les vacances, sans permis ni démarches compliquées : c’est la promesse du DJI Lito X1. Ce drone 4K de moins de 249 g, pensé pour les débutants, passe à 281,86 € sur AliExpress."
-    },
-    {
-      "image": "",
       "title": "Le mode multijoueur de GTA 6 n’arrivera probablement pas avant l’été prochain (au mieux)",
       "url": "https://www.frandroid.com/produits-android/console/console-de-jeux/3359379_le-mode-multijoueur-de-gta-6-narrivera-probablement-pas-avant-lete-prochain-au-mieux",
       "category": "Actualités générales",
@@ -3527,15 +3299,6 @@
       "description": "La messagerie instantanée est en train de développer une nouvelle fonctionnalité capable de détecter les captures d’écran qui monopolisent le stockage de votre smartphone, avec pour objectif de vous aider à les supprimer facilement.",
       "full_summary": "La messagerie instantanée est en effet en train de développer un nouvel outil de gestion du stockage sur Android pour vous aider à identifier les captures d’écran inutiles. Une fonction animée par une IA exécutée localement D’après WABetaInfo, ce nouvel outil de nettoyage repéré dans la version bêta 2.26.491 de WhatsApp sur Android est en cours de développement. Les captures d’écran identifiées par ce nouvel outil seront ensuite centralisées directement au sein de la section dédiée à la gestion du stockage dans les paramètres de WhatsApp. Il sera par ailleurs possible de réaliser une sélection multiple pour supprimer les captures d’écran inutiles par lots afin de libérer rapidement plus d’espace sur le stockage de votre smartphone.",
       "auto_summary": "La messagerie instantanée est en train de développer une nouvelle fonctionnalité capable de détecter les captures d’écran qui monopolisent le stockage de votre smartphone, avec pour objectif de vous aider à les supprimer facilement."
-    },
-    {
-      "image": "",
-      "title": "Libérez votre musique avec Music Assistant : Fini les limites propriétaires",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9zbTdnZmc1YWZkZ0szaUhvYWVHMS1QT0dwd21QSkhZcF9OQlhXRHBlMDU5NHpKWFJtWXRnYlBtMG9PekFqUVhJajNHVC1yTHBNcmVrMGxwTU91dkhHbVdJalo2d0FhVUk4QWVKdHVtRdIBdEFVX3lxTE91ZHVuMUlJR0VxZDdGWEZybk91R2hlWHhCNUlKejV5el9PRld0b01XVktHWFFCcXFreVpObE94eXhBcjZKVVplRTQwZkZfY3RfRG5uMGNMX3AyYjFjZ1JJZ0hCUGNnNFBUeXR3cU15UVQ5dzFK?oc=5",
-      "category": "Domotique",
-      "source": "Domo-blog.fr",
-      "date": "2026-12-10T06:43:05+00:00",
-      "description": "Libérez votre musique avec Music Assistant : Fini les limites propriétaires Domo-blog.fr"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/11/Xiaomi-17T-Pro-1-1344x896.jpg",
@@ -3669,15 +3432,6 @@
       "full_summary": "Cela grâce à deux atouts : sa base ABXY, largement reprise par la plupart des manettes tierces, et son statut de manette de base pour jouer sur PC, étant donné que Xbox appartient à Microsoft. Alors, l’idée de pousser un peu plus loin le concept avec une mini manette intégrant la plupart des qualités de la manette Xbox habituelle, mais dans un form factor autorisant le jeu en mobilité me semblait une très bonne idée sur le papier. Une fois les étapes citées passées, la manette sera reconnue et pourra être mise à jour en filaire uniquement. Retour plus général sur le confort Ce constat sur le manque de support est d’autant plus dommage que sur le papier, la Xbox Nano a tout ce qu’il faut pour être la manette idéale à glisser dans une banane ou une poche arrière de sac, afin de toujours avoir de quoi jouer sur soi."
     },
     {
-      "image": "",
-      "title": "Samsung fait payer SmartThings dans Home Assistant : la fin du gratuit dès le 15 décembre",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZExRbjBoQ1V5NWVPb3k1UW5HWWFQb1Fxa3phazZzR203SjJtYzhHMm8wRzRySUxiZHZxaU4xbVRraHZkYkh4YTc1OFhoSnRRdy16TzZIbkctRzRKTGhxYWttek9pWUk1em9BeEFxVzBjX3dNOTB6WVllUjlSSlR5VnlhS0xVNVktRHF0bmN5ejVseDEzdFZCMnVGMXA?oc=5",
-      "category": "Domotique",
-      "source": "Maison et Domotique",
-      "date": "2026-12-10T05:11:00+00:00",
-      "description": "Samsung fait payer SmartThings dans Home Assistant : la fin du gratuit dès le 15 décembre Maison et Domotique"
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269451/40ab8bb3-super-hotte-de-noel-10-tentez-de-gagner-les-enceintes-hi-fi-actives-kef-coda-w__800_800__0-0-2048-2048.jpg",
       "title": "Super Hotte de Noël #10 : tentez de gagner les enceintes hi-fi actives KEF Coda W",
       "url": "https://www.lesnumeriques.com/societe-numerique/super-hotte-de-noel-10-tentez-de-gagner-les-enceintes-hi-fi-actives-kef-coda-w-n269451.html",
@@ -3776,9 +3530,9 @@
       "source": "cert.ssi.gouv.fr",
       "date": "2026-12-10T00:00:00+00:00",
       "description": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée. L'éditeur fournit un indicateur de compromission à rechercher dans...",
+      "full_summary": "Objet : Vulnérabilité dans Cisco Secure Email Gateway Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risque - Exécution de code arbitraire à distance Systèmes affectés - Secure Email Gateway avec le filtre anti-pourriels (Anti-Spam) versions antérieures à 3.13.3-118 Résumé Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Documentation - Bulletin de sécurité Cisco cisco-sa-esa-code-inj-8zUTerfW du 09 décembre 2026 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW - Référence CVE CVE-2026-131530 https://www.cve.org/CVERecord?id=CVE-2026-131530",
       "related_sources": [],
-      "auto_summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée.",
-      "full_summary": "Objet : Vulnérabilité dans Cisco Secure Email Gateway Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risque - Exécution de code arbitraire à distance Systèmes affectés - Secure Email Gateway avec le filtre anti-pourriels (Anti-Spam) versions antérieures à 3.13.3-118 Résumé Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Documentation - Bulletin de sécurité Cisco cisco-sa-esa-code-inj-8zUTerfW du 09 décembre 2026 https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW - Référence CVE CVE-2026-131530 https://www.cve.org/CVERecord?id=CVE-2026-131530"
+      "auto_summary": "Une vulnérabilité a été découverte dans Cisco Secure Email Gateway. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance. Cisco indique que la vulnérabilité CVE-2026-131530 est activement exploitée."
     },
     {
       "image": "",
@@ -3894,14 +3648,6 @@
       "date": "2026-12-09T18:14:36+00:00",
       "description": "Google vient de présenter les minis pour les clients de son offre Google Workspace pour les entreprises. Il s'agit d'un nouvel agent IA qui, lorsqu'il est assigné à une équipe, agit comme un collègue virtuel.",
       "full_summary": "Aujourd’hui, la firme annonce le lancement mondial de son agent Gemini destiné aux professionnels, pour les entreprises de toutes les tailles, via l’offre Google Workspace. L’agent Gemini est accessible sur les différents outils de Google, comme Gmail, Docs ou Sheets. Comme un « Team mini » est au service d’un groupe et agit comme un collègue, il dispose de sa propre identité d’entreprise vérifiée, sans aucun accès par défaut aux e-mails, discussions ou fichiers privés“, explique Google. Et lorsqu’il utilise Google Docs, il pourra identifier ce collègue virtuel pour que celui-ci fasse des suggestions.",
-      "related_sources": [
-        {
-          "title": "Google vient de lancer les \"minis\", une nouvelle forme d'IA qui fonctionne comme un collègue virtuel",
-          "source": "Journal du Geek",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbEZrSXVDd0o0SUZVMWRIWlNvUWJBaV9qVWtkbHd3UjZFWGxQNUJ2SGF0OEpNMDVxOGFqZ2NFRUc4NmFFUVdVX2FJdGFENHNwLUdxLXR2OGJndGsyNnJKbXg3cFZ2YlI0VnF0UHUtUWZFcU9EanpMSGJiWUtYWW5jQVhJMnM1ZURJQVo5anBNSkkzQUh0cFVKdjhpMDNzeS1HbDcwLUhSSGtHdGZXbjV2R19kX0hoU25mOERGN2tuRFB4dGVVZEllel83VG9mM09S?oc=5",
-          "date": "2026-12-09T18:14:36+00:00"
-        }
-      ],
       "auto_summary": "Google vient de présenter les minis pour les clients de son offre Google Workspace pour les entreprises. Il s'agit d'un nouvel agent IA qui, lorsqu'il est assigné à une équipe, agit comme un collègue virtuel."
     },
     {
@@ -4055,16 +3801,6 @@
       "description": "Barres omnibus : électrification et data centers soutiennent une croissance de 5 à 7 % par an jusqu'en 2035 - Actualités et statistiques IndexBox"
     },
     {
-      "image": "https://www.journaldugeek.com/app/uploads/2026/12/euros-nouveaux-1280x853.jpg",
-      "title": "Le nouveau design des pièces Euro vient d’être officialisé, voici à quoi va ressembler votre monnaie en 2027",
-      "url": "https://www.journaldugeek.com/2026/12/09/le-nouveau-design-des-pieces-euro-vient-detre-officialise-voici-a-quoi-va-ressembler-votre-monnaie-en-2027/",
-      "category": "Actualités générales",
-      "source": "journaldugeek.com",
-      "date": "2026-12-09T16:30:57+00:00",
-      "description": "Un choix symbolique, pour des pièces que beaucoup de monde voudrait voir disparaître.",
-      "full_summary": "Hugo, barbe, plume et hexagone La Monnaie de Paris a dévoilé le 8 décembre les nouvelles faces nationales des pièces de 1, 2 et 5 centimes d’euro. Le visage de l’auteur français est entouré d’un hexagone qui porte la devise « Liberté, Égalité, Fraternité », avec la mention « République française », le millésime 2027 et les 12 étoiles du drapeau européen complètent la composition. Les règles de la zone euro n’autorisent un pays à modifier la face nationale de ses pièces qu’une fois tous les 15 ans, sauf changement de souverain. Comme pour les séries précédentes, Marianne et Hugo circuleront côte à côte pendant des années, et les pièces françaises restent utilisables dans tous les pays de la zone euro."
-    },
-    {
       "image": "https://www.01net.com/app/uploads/2026/06/apple-iphone-apple-watch-lunettes-1344x896.jpg",
       "title": "L’iPhone pourrait se déverrouiller encore plus vite… grâce à l’Apple Watch",
       "url": "https://www.01net.com/actualites/liphone-pourrait-se-deverrouiller-encore-plus-vite-grace-a-lapple-watch.html",
@@ -4087,15 +3823,6 @@
       "auto_summary": "À l’approche des fêtes de fin d’année, les achats en ligne se multiplient et les publicités ciblées aussi. Pour limiter le suivi de ses activités sur Internet et protéger ses données personnelles, un VPN comme Proton VPN apporte plusieurs réponses intéressantes."
     },
     {
-      "image": "",
-      "title": "Les assistants IA, nouveau levier clé de visibilité des annonces automobiles Leboncoin ?",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWUowM0FhU1loUG0xcHFRbFkzZVpDc3R1LWN1eEVBak1iVDJKb0FCcHgxWE45Mk1tYi1fS2NLbHRjaEtlY25IRDZ5S1ZSUjhOa25wV3V0dWhjVDBObGdjd0R3dlkwWU9xbWJWSlFMWWplTGV2WjdlT1FXMlkxT3pnRGgtcnp2MG9iZmljbFNkREhSMkRMVGRfeWFTNWF4ZE9LWXBuVlE3bVBSUU5FRjJMYWxrQVhhcmR1MG9ZMVNodjRBRWkz?oc=5",
-      "category": "IA",
-      "source": "Auto Infos",
-      "date": "2026-12-09T16:17:00+00:00",
-      "description": "Les assistants IA, nouveau levier clé de visibilité des annonces automobiles Leboncoin ? Auto Infos"
-    },
-    {
       "image": "https://www.01net.com/app/uploads/2026/12/europe-digital-1344x896.jpg",
       "title": "Après les réseaux sociaux, les VPN : le Royaume-Uni ouvre la brèche que Bruxelles regarde de près",
       "url": "https://www.01net.com/bons-plans/apres-les-reseaux-sociaux-les-vpn-le-royaume-uni-ouvre-la-breche-que-bruxelles-regarde-de-pres.html",
@@ -4116,17 +3843,6 @@
       "description": "Trente-six secondes pour faire le plein d'électricité. Le chinois EVE Energy, qui fournit déjà BMW, dévoile une cellule qui accepterait un courant cent fois plus intense qu'une charge en une heure. Son fabricant la destine pourtant à un seul terrain : la piste.",
       "full_summary": "“Personne ne le croyait possible” : le fournisseur de BMW revendique une batterie rechargée en 36 secondes Le hic : elle est réservée à la piste. Son affiche officielle conclut : \"Personne ne le croyait possible, EVE Energy l'a rendu possible.\" Le chiffre vient pourtant d'un calcul, et aucun test publié ne le confirme. Recharge en 36 secondes : un chiffre tiré d'un calcul Le \" C \" rapporte l'intensité du courant à la capacité de la batterie. Le calcul suppose que ce régime tient du début à la fin, ce qu'aucune batterie ne fait, car la charge ralentit toujours à l'approche du plein.",
       "auto_summary": "Trente-six secondes pour faire le plein d'électricité. Le chinois EVE Energy, qui fournit déjà BMW, dévoile une cellule qui accepterait un courant cent fois plus intense qu'une charge en une heure. Son fabricant la destine pourtant à un seul terrain : la piste."
-    },
-    {
-      "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128019-1344x896.jpg",
-      "title": "Près de 6 millions de téléchargements par mois : LibreOffice bat tous les records sans aucune IA",
-      "url": "https://www.01net.com/actualites/pres-de-6-millions-de-telechargements-par-mois-libreoffice-bat-tous-les-records-sans-aucune-ia.html",
-      "category": "Actualités générales",
-      "source": "01net.com",
-      "date": "2026-12-09T16:02:42+00:00",
-      "description": "Le compteur de la suite bureautique gratuite s'emballe depuis la rentrée, au point que son année record de 2025 est déjà battue. Et le décollage coïncide avec un choix que presque toute l'industrie refuse de faire.",
-      "full_summary": "La suite bureautique libre a frôlé les 6 millions de téléchargements en novembre, contre un peu moins de 4 millions par mois au cœur de l’été. Plus d’un million de téléchargements par semaine depuis la fin de l’été Un peu moins de 4 millions de téléchargements mensuels en juillet et en août, plus de 4,5 millions en septembre, 5,5 millions en octobre, puis presque 6 millions en novembre. La progression n’a pas connu le moindre creux depuis la sortie de la version 26.8, le 26 août, dont les huit premières semaines ont cumulé à elles seules 9,4 millions de téléchargements. Une suite garantie sans IA quand Microsoft fait payer la sienne La version 26.8 est arrivée fin août avec un positionnement à rebours du marché : aucune fonction d’intelligence artificielle générative, aucun document transmis à des serveurs distants et un fonctionnement…",
-      "auto_summary": "Le compteur de la suite bureautique gratuite s'emballe depuis la rentrée, au point que son année record de 2025 est déjà battue. Et le décollage coïncide avec un choix que presque toute l'industrie refuse de faire."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269440/7cb782f7-windows-mac-android-ios-bitdefender-protege-cinq-appareils-a-prix-reduit__800_800__overflow.jpg",
@@ -4180,6 +3896,15 @@
       "description": "Les progrès de Claude en mathématiques viennent de lui valoir de nouvelles restrictions. Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes.",
       "full_summary": "Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes. Trois jours après s'être engagée aux côtés d'OpenAI à mieux encadrer les capacités de ses modèles en cryptanalyse, Anthropic est passée à l'acte. Mardi 8 décembre, le laboratoire a inscrit dans sa politique d'utilisation l'interdiction de recourir à Claude pour mettre au point de nouvelles méthodes d'attaque contre les algorithmes cryptographiques largement déployés ou perfectionner celles qui existent déjà. En bridant les capacités de Claude en cryptanalyse, Anthropic risque donc de priver les équipes de recherche d'un précieux concours pour déceler les éventuelles faiblesses de ces algorithmes avant leur généralisation.",
       "auto_summary": "Les progrès de Claude en mathématiques viennent de lui valoir de nouvelles restrictions. Anthropic a révisé sa politique d'utilisation pour interdire certains travaux de cryptanalyse, au risque de pénaliser des recherches scientifiques tout à fait légitimes."
+    },
+    {
+      "image": "",
+      "title": "Panneaux photovoltaïques : une nouvelle offre d'Hello Watt pour les détenteurs de batteries",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOEhPZHJ5ci13U1oxSWxfNUpHbk8wT1Fqb3dHc2RzczhNR0RzUk9PbjNIMlJQdDhJdW05aVdDYXk0YnZCMGRMZi01ZFpkN0pwMmtTa2EycUZPNEtmV2xyUTlOay1mQ1FqbzBYNnRkbTBpOTlnUG9ldTFLdE1jU01OeXlmOVBQWTdKbUN3ODVkOHhueFRzNjN0WlRjS2hZWld4RHRGTVZhM09GaktEbWE4bEZ2QWZWaEpYUVA1WVBIay1xemNkaWhqZ3lBeWNHZndZTkFJ?oc=5",
+      "category": "Électricité",
+      "source": "MoneyVox",
+      "date": "2026-12-09T15:10:49+00:00",
+      "description": "Panneaux photovoltaïques : une nouvelle offre d'Hello Watt pour les détenteurs de batteries MoneyVox"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2476372/raw",
@@ -4454,15 +4179,6 @@
       "auto_summary": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount et leboncoin, et un paiement par Link (Stripe) ou PayPal après accord de l'utilisateur. Sur les sites que protège DataDome, son trafic venu de navigateurs configu"
     },
     {
-      "image": "",
-      "title": "Omron Robotics renforce sa gamme de robots mobiles autonomes avec deux nouveaux modèles",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRXJoRTFkRnVmQk0wUkRvSVp1SGRKc2RfU1hCc1I4YVM4SV9iOVlWcHh3dEMzQnBqMnI2LVRPYUo1NDNtZ3NBVDJNSFBfaUhncE5yR2VJTFNRQTJ5bEtkcEFYRDk4NFdKdUFCVnA0QXBjMFNuNmppall6aGp3YTNpSzd1aXlpUzRaX1E3RHBVQU42SGtjMWFlZFV4R21ZOXRqT0lUWDBjTEgtMFJzaTdLR3o3XzhUb052U1lBTktQMUJwOTZVaWhQcUh5bGg3VE0?oc=5",
-      "category": "IA",
-      "source": "Agro Media",
-      "date": "2026-12-09T12:00:41+00:00",
-      "description": "Omron Robotics renforce sa gamme de robots mobiles autonomes avec deux nouveaux modèles Agro Media"
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/native/0/0/7f471972__800_800__overflow.jpg",
       "title": "Tap to Pay : Comment le smartphone gagne du terrain face aux terminaux de paiement",
       "url": "https://www.lesnumeriques.com/societe-numerique/tap-to-pay-comment-le-smartphone-gagne-du-terrain-face-aux-terminaux-de-paiement-na269452.html",
@@ -4561,15 +4277,6 @@
       "auto_summary": "Meta espérait faire tomber l'interdiction de sa publicité ciblée sans consentement sur Facebook et Instagram. Le Tribunal de l'UE a rejeté son recours mercredi et donné raison, sur toute la ligne, aux gendarmes européens des données personnelles."
     },
     {
-      "image": "",
-      "title": "Canva Cora : un nouvel assistant IA pour le design",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVENyWUpyazRCWEViLTI2eTJLMFZ5ZG5oRDNUMzd2Tk5kYXN6TnNFUjR3OVRJVmhoMlpSX1d1aDZlM0xuNlcyTG93aGp4Tmh1M0o5RWliUzJOSzNzWklFLXdUX2VEUGJpbjg5Y3JEUTNrcnE5eFBQSnctX0FKcG5mMl9vbVJaWVp5ZjFRMVZuVUlXSk1LS1E1eVRSdW9Zc3pkcnUwZjlFUDU5THVyUllvUEMzNWM4ZjhIU1JoUVpoTQ?oc=5",
-      "category": "IA",
-      "source": "KarloBag.eu",
-      "date": "2026-12-09T10:21:11+00:00",
-      "description": "Canva Cora : un nouvel assistant IA pour le design KarloBag.eu"
-    },
-    {
       "image": "https://www.01net.com/app/uploads/2025/06/meilleur-smartphone-pliant-telephone-pliable-1344x896.jpg",
       "title": "Galaxy Z Fold 9 : Samsung ferait l’impasse sur la mise à jour la plus attendue des utilisateurs",
       "url": "https://www.01net.com/actualites/galaxy-z-fold-9-samsung-ferait-limpasse-sur-mise-a-jour-plus-attendue-des-utilisateurs.html",
@@ -4645,35 +4352,6 @@
       "description": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Les chiffres disponibles montrent pourtant que le VPN n'est pas la principale porte de sortie des adolescents.",
       "full_summary": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Selon Techradar, le ministre Ian Murray a assuré à la BBC que « nous parlons aux entreprises de VPN pour voir comment empêcher cela ». Les règlements déposés au Parlement le 8 décembre ne leur imposent pourtant rien, la responsabilité repose toujours sur les plateformes. Sponsorisé Votez pour vos favoris aux Clubic Awards et participez au tirage au sort pour tenter de gagner la Nintendo Switch 2 Sponsorisé Les VPN dans la conversation, les plateformes dans le viseur Le ministre a reconnu que l’interdiction n’arrêterait pas tout le monde, en la comparant aux lois sur l’alcool avant 18 ans.",
       "auto_summary": "Le gouvernement britannique a amorcé des discussionsn’est avec les fournisseurs de VPN avant l’entrée en vigueur, le 26 mai 2027, de l’interdiction des réseaux sociaux aux moins de 16 ans. Les chiffres disponibles montrent pourtant que le VPN n'est pas la principale porte de sortie des adolescents."
-    },
-    {
-      "image": "",
-      "title": "Faut-il se méfier de Muse, la nouvelle IA de Meta qui cartonne ?",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRk1ILUVTXzB3ZE5oSDZuYTVVaWprOE5jV2RJVjFRc29tWG5iZGVuUElwTkw0RmlRdHNULTRva1hNdFpPUmMzMU5icUd1eHhDaE9LM0ZoeC02RTg0WDlOZFIxcVZQS1dRN1JxTUlPUnRiV1gtdXVYNVZjcXlrRGRNd3pjWWVpNlBOSHNHQVhKcHhxWEdzT2FLM3FTNklaRDkta28yaEZqTE1lMEZScmpic1BhN0ZzeW05b1NUa3FBS1U?oc=5",
-      "category": "IA",
-      "source": "Le Point",
-      "date": "2026-12-09T09:36:06+00:00",
-      "description": "Faut-il se méfier de Muse, la nouvelle IA de Meta qui cartonne ? Le Point"
-    },
-    {
-      "image": "https://cdn.lesnumeriques.com/optim/news/26/269417/d26e5fc4-droits-tv-de-la-ligue-1-rate-pour-disney-bein-sports-remporte-le-duel__800_800__2200-0-6620-4420.jpg",
-      "title": "Droits TV de la Ligue 1 : c'est raté pour Disney+, beIN Sports remporte le match",
-      "url": "https://www.lesnumeriques.com/evenement-sportif/droits-tv-de-la-ligue-1-c-est-rate-pour-disney-bein-sports-remporte-le-match-n269417.html",
-      "category": "Actualités générales",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-09T09:27:00+00:00",
-      "description": "La Ligue de Football Professionnel a pris sa décision : c'est beIN Sports qui va jouir des droits de diffusion de l’intégralité du championnat de Ligue 1 McDonald’s de 2027 à 2032.",
-      "full_summary": "Droits TV de la Ligue 1 : c'est raté pour Disney+, beIN Sports remporte le match Après des discussions, des négociations et des hausses d'offres au fil des derniers jours, l'appel d'offres autour des droits de diffusion du championnat de Ligue 1 McDonald’s de 2027 à 2032 est terminé. beIN Sports récupère la Ligue 1 de football pour 5 ans Diffusé jusqu'au terme de la saison 2026/2027 sur la plateforme Ligue 1+, le championnat de France migrera donc dès l'année prochaine dans le giron du groupe qatari, sans que les modalités de transition ne soient encore connues. Pour convaincre la LFP, beIN Sports s'est engagé à payer un montant fixe minimum de 1,5 milliard d’euros sur cinq saisons, soit 300 millions d’euros en moyenne par saison. Comme le relève Le Monde, c'est bien en dessous des sommes versées par beIN Sports pour les championnats…",
-      "auto_summary": "La Ligue de Football Professionnel a pris sa décision : c'est beIN Sports qui va jouir des droits de diffusion de l’intégralité du championnat de Ligue 1 McDonald’s de 2027 à 2032."
-    },
-    {
-      "image": "",
-      "title": "Gemini Agent : Google transforme son IA en véritable assistant personnel autonome",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdG16T05hbDdtelI2TFBISnpLYmJwMjRJM05XbjQyTlQ0Q3lmdlVCb3RYdURGNU5LSmloQnp2dGVPRGFjZFVRUlpUM3VFZkxTNTVBTlZFU2VETktMRnlMTUlKUEp5QXNJQlRMd0lvTzFLSzVncWZ1SExiYVFzV3hua1d0TkdkVWY3ajY0ZnluOFVpYWZWNFVlU1RDSlNadWdsa2hRbGxRbkRGQ2lDbWhlWkRuY0Z0elpfRVB3dTlpSdIBygFBVV95cUxPX1hXNWpYd3FmeHpKQzc1SFhmaUxocmpmSkp3OUpQaENEeHZOV2MxNFBWSGI2NkJHdTUtLVRPaGtjYVpXNkRPXy1DZjlDUmJBQXdsMDY1bHJibmhqT2ZDNzFwd1VESkdSZGZkajEwMF9LUDdTZW8xeVk2WDBhbE9VeGxHRGI0NGdBTnJrMkg5VThXX0pNMmxNZ2E4cktrSGl0YW54MUxyUXpNR055UGFORFZzUUNZWEJRbGNEamNqNUtIUzJudXFZczl3?oc=5",
-      "category": "IA",
-      "source": "EcranMobile",
-      "date": "2026-12-09T09:26:53+00:00",
-      "description": "Gemini Agent : Google transforme son IA en véritable assistant personnel autonome EcranMobile"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2485702/raw",
@@ -4762,17 +4440,6 @@
       "auto_summary": "Décoller sans que le pilote tire sur les commandes ? Le constructeur brésilien Embraer vient de faire certifier cette technologie sur son E195-E2. L’article Le premier avion de ligne au monde autorisé à décoller de manière 100% autonome , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne ."
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/news/26/269315/4f5c4966-vpn-gratuit-ou-abonnement-plus-proton-mise-sur-une-offre-a-2-99-mois__800_800__overflow.jpg",
-      "title": "VPN gratuit ou abonnement Plus : Proton mise sur une offre à 2,99 €/mois",
-      "url": "https://www.lesnumeriques.com/vpn/vpn-gratuit-ou-abonnement-plus-proton-mise-sur-une-offre-a-2-99-mois-n269315.html",
-      "category": "Actualités générales",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-09T08:00:00+00:00",
-      "description": "Avec 70 % de réduction sur deux ans, Proton VPN Plus passe à 2,99 €/mois. Une formule payante qui promet davantage de liberté, de vitesse et de protection que la version gratuite.",
-      "full_summary": "Proton VPN Plus : 24 mois pour profiter des fonctionnalités premium à prix réduit Proton VPN Plus est proposé à 2,99 €/mois pendant deux ans, soit 71,76 € au total au lieu de 239,76 € au tarif mensuel habituel. Un VPN gratuit comme celui de Proton peut suffire pour sécuriser une connexion et préserver sa confidentialité lors d’un usage ponctuel. La version gratuite reste intéressante, mais Plus va beaucoup plus loin Alors, faut-il encore se contenter de Proton VPN gratuit ? Mais à 2,99 €/mois sur deux ans, Proton VPN Plus devient une option intéressante pour profiter d'un réseau plus étendu, de meilleures possibilités de connexion et d'outils de sécurité supplémentaires.",
-      "auto_summary": "Avec 70 % de réduction sur deux ans, Proton VPN Plus passe à 2,99 €/mois. Une formule payante qui promet davantage de liberté, de vitesse et de protection que la version gratuite."
-    },
-    {
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/WordPress-7-2-294x153.jpg",
       "title": "WordPress 7.2 est disponible : nouveau thème par défaut et options de style étendues",
       "url": "https://www.blogdumoderateur.com/wordpress-7-2-disponible-nouveautes/",
@@ -4793,6 +4460,46 @@
       "description": "Des intelligences artificielles qui se cherchent entre elles, se mettent à coopérer sans qu'on le leur demande et conversent dans une langue qu'aucun humain ne comprend. On croirait lire un roman d'anticipation. Pourtant, celui qui décrit cette scène préside Microsoft, l'un des poids lourds de l'IA. Brad Smith en tire ",
       "full_summary": "Des agents d'IA vont chercher d'autres agents pour coopérer sans que personne ne le leur demande, et commencent à échanger dans un langage que les humains ne comprennent pas, surnommé \"neuralese\". Neuralese : pourquoi ce langage des IA inquiète Microsoft Le terme désigne une pensée codée en nombres plutôt qu'en mots. En juillet 2025, des chercheurs d'OpenAI, de Google DeepMind et d'Anthropic voyaient dans cette transparence une occasion précieuse, mais \"fragile\", pour la sécurité. Today,… pic.twitter.com/zV3qjMQJT6 — Brad Smith (@BradSmi) December 8, 2026 Smith redoute surtout l'étape suivante : des systèmes capables de se mettre à jour seuls, de réclamer de la puissance de calcul et de converser à travers d'immenses réseaux d'agents, dans une langue \"que les humains ne savent pas parler\".",
       "auto_summary": "Des intelligences artificielles qui se cherchent entre elles, se mettent à coopérer sans qu'on le leur demande et conversent dans une langue qu'aucun humain ne comprend. On croirait lire un roman d'anticipation. Pourtant, celui qui décrit cette scène préside Microsoft, l'un des poids lourds de l'IA."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2480458/raw",
+      "title": "VPN gratuit : faut-il vraiment le laisser allumé toute la journée ?",
+      "url": "https://www.clubic.com/bons-plans-640927-vpn-gratuit-faut-il-vraiment-le-laisser-allume-toute-la-journee.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-09T07:30:00+00:00",
+      "description": "Un réseau virtuel privé peut vous être grandement utile pour accroître votre confidentialité en ligne au quotidien. Pour autant, il est tout à fait convenable d’adapter son usage à votre besoin réel.",
+      "auto_summary": "Un réseau virtuel privé peut vous être grandement utile pour accroître votre confidentialité en ligne au quotidien. Pour autant, il est tout à fait convenable d’adapter son usage à votre besoin réel."
+    },
+    {
+      "image": "",
+      "title": "Cette mini-caravane de 430 kg embarque un lit double et une cuisine exterieure",
+      "url": "https://www.neozone.org/auto-moto/cette-mini-caravane-de-430-kg-embarque-un-lit-double-et-une-cuisine-exterieure/",
+      "category": "Actualités générales",
+      "source": "neozone.org",
+      "date": "2026-12-09T07:00:32+00:00",
+      "description": "La Custom Compacts S mesure 3,90 m. À l’intérieur, presque toute la place revient au lit. Pour faire le café, il faut passer derrière. L’article Cette mini-caravane de 430 kg embarque un lit double et une cuisine exterieure , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
+      "auto_summary": "La Custom Compacts S mesure 3,90 m. À l’intérieur, presque toute la place revient au lit. Pour faire le café, il faut passer derrière."
+    },
+    {
+      "image": "",
+      "title": "Des ordinateurs pour se chauffer gratuitement : le pari bordelais trop en avance sur son temps",
+      "url": "https://www.neozone.org/innovation/des-ordinateurs-pour-se-chauffer-gratuitement-le-pari-bordelais-trop-en-avance-sur-son-temps/",
+      "category": "Actualités générales",
+      "source": "neozone.org",
+      "date": "2026-12-09T06:00:01+00:00",
+      "description": "Depuis fin 2018, les habitants de la résidence Florestine se chauffent grâce à la chaleur dégagée par des processeurs informatiques. Une expérience au bilan mitigé, dont l'avenir est incertain depuis le rachat de Qarnot par Scaleway. L’article Des ordinateurs pour se chauffer gratuitement : le pari bordelais trop en av",
+      "auto_summary": "Depuis fin 2018, les habitants de la résidence Florestine se chauffent grâce à la chaleur dégagée par des processeurs informatiques. Une expérience au bilan mitigé, dont l'avenir est incertain depuis le rachat de Qarnot par Scaleway. L’article Des ordinateurs pour se chauffer gratuitement : le pari bordelais trop en av"
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2485633/raw",
+      "title": "Microsoft veut interdire les IA capables de casser le chiffrement",
+      "url": "https://www.clubic.com/actualite-643447-microsoft-brad-smith-tests-obligatoires-ia-de-pointe.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-09T06:00:00+00:00",
+      "description": "Le président de Microsoft, Brad Smith, veut qu'une loi oblige les laboratoires d'IA de pointe à soumettre leurs modèles à des évaluations de l'État américain avant toute sortie publique. Il demande au Congrès de la voter au premier semestre 2027 et de donner au gouvernement le pouvoir de retarder la diffusion d'un modè",
+      "auto_summary": "Le président de Microsoft, Brad Smith, veut qu'une loi oblige les laboratoires d'IA de pointe à soumettre leurs modèles à des évaluations de l'État américain avant toute sortie publique. Il demande au Congrès de la voter au premier semestre 2027 et de donner au gouvernement le pouvoir de retarder la diffusion d'un modè"
     }
   ]
 }
