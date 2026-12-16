@@ -5,9 +5,9 @@
     "failed": 97,
     "sources": [
       {
-        "source": "frandroid.com",
+        "source": "01net.com",
         "ok": true,
-        "articles": 15
+        "articles": 30
       },
       {
         "source": "numerama.com",
@@ -20,14 +20,24 @@
         "articles": 10
       },
       {
+        "source": "usinenouvelle.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "frandroid.com",
+        "ok": true,
+        "articles": 15
+      },
+      {
         "source": "journaldugeek.com",
         "ok": true,
         "articles": 30
       },
       {
-        "source": "usinenouvelle.com",
-        "ok": false,
-        "articles": 0
+        "source": "home-assistant.io",
+        "ok": true,
+        "articles": 20
       },
       {
         "source": "clubic.com",
@@ -35,9 +45,9 @@
         "articles": 50
       },
       {
-        "source": "01net.com",
+        "source": "clubic.com",
         "ok": true,
-        "articles": 30
+        "articles": 50
       },
       {
         "source": "01net.com",
@@ -50,24 +60,9 @@
         "articles": 15
       },
       {
-        "source": "clubic.com",
+        "source": "actuia.com",
         "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "home-assistant.io",
-        "ok": true,
-        "articles": 20
-      },
-      {
-        "source": "blogdumoderateur.com",
-        "ok": true,
-        "articles": 30
-      },
-      {
-        "source": "lesnumeriques.com",
-        "ok": true,
-        "articles": 16
+        "articles": 15
       },
       {
         "source": "automationworld.com",
@@ -77,7 +72,17 @@
       {
         "source": "lesnumeriques.com",
         "ok": true,
-        "articles": 40
+        "articles": 16
+      },
+      {
+        "source": "controleng.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "blogdumoderateur.com",
+        "ok": true,
+        "articles": 30
       },
       {
         "source": "pv-magazine.fr",
@@ -85,9 +90,9 @@
         "articles": 10
       },
       {
-        "source": "neozone.org",
+        "source": "cert.ssi.gouv.fr",
         "ok": true,
-        "articles": 20
+        "articles": 40
       },
       {
         "source": "controlglobal.com",
@@ -95,7 +100,7 @@
         "articles": 0
       },
       {
-        "source": "cert.ssi.gouv.fr",
+        "source": "lesnumeriques.com",
         "ok": true,
         "articles": 40
       },
@@ -105,12 +110,17 @@
         "articles": 40
       },
       {
-        "source": "actuia.com",
+        "source": "neozone.org",
         "ok": true,
-        "articles": 15
+        "articles": 20
       },
       {
-        "source": "controleng.com",
+        "source": "waterworld.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
         "ok": false,
         "articles": 0
       },
@@ -121,16 +131,6 @@
       },
       {
         "source": "automation.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "waterworld.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": false,
         "articles": 0
       },
@@ -148,6 +148,11 @@
         "source": "industrialcyber.co",
         "ok": true,
         "articles": 9
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -578,15 +583,10 @@
         "source": "news.google.com",
         "ok": false,
         "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
       }
     ]
   },
-  "updated_at": "2026-12-16T19:02:30.976955+00:00",
+  "updated_at": "2026-12-16T19:32:08.872857+00:00",
   "successful_feeds": 19,
   "articles": [
     {
@@ -1632,14 +1632,36 @@
       "description": "Décarbonation et numérique : des leviers pour séduire les talents industriels Les Echos"
     },
     {
+      "image": "https://www.journaldugeek.com/app/uploads/2026/10/iPhone-carte-bancaire-1280x853.jpg",
+      "title": "Deviner le mot de passe de votre smartphone serait un jeu d’enfant pour cette IA : voici sa technique",
+      "url": "https://www.journaldugeek.com/2026/12/16/deviner-le-mot-de-passe-de-votre-smartphone-serait-un-jeu-denfant-pour-cette-ia-voici-sa-technique/",
+      "category": "Smartphones",
+      "source": "journaldugeek.com",
+      "date": "2026-12-16T19:01:45+00:00",
+      "description": "Selon des chercheurs, le modèle GPT-6.3 Astra est capable de deviner le mot de passe pour déverrouiller un smartphone en analysant les mouvements du pouce de son utilisateur.",
+      "auto_summary": "Selon des chercheurs, le modèle GPT-6.3 Astra est capable de deviner le mot de passe pour déverrouiller un smartphone en analysant les mouvements du pouce de son utilisateur.",
+      "full_summary": "Mais, en plus d’apporter une amélioration générale des performances, GPT-6.3 Astra apporte aussi de nouvelles fonctionnalités, dont une “intelligence visuelle et audio” qui améliore l’analyse de son et de vidéos. Et, apparemment, cette fonctionnalité est tellement performante que GPT-6.3 Astra serait maintenant capable de deviner le code de déverrouillage d’un smartphone en analysant les mouvements du pouce de son utilisateur. Dans 4 vidéos sur 5, tournées avec l’écran du téléphone entièrement masqué, 6.3 Astra a deviné le mot de passe correct dès ses 10 premières tentatives“, explique la publication, qui est accompagnée d’une vidéo de démonstration. pic.twitter.com/kRafretCTy — Intelligence (DesignArena) (@Intelligence_ai) December 16, 2026 Voici ce qui a changé sur GPT-6.3 Astra Lors de la présentation de cette nouvelle IA, OpenAI a…"
+    },
+    {
+      "image": "https://www.journaldugeek.com/app/uploads/2026/12/apple-watch-ultra-1280x853.jpg",
+      "title": "Test Apple Watch Ultra 4 : deux jours d’autonomie, et ça change tout",
+      "url": "https://www.journaldugeek.com/test/test-apple-watch-ultra-4-deux-jours-dautonomie-et-ca-change-tout/",
+      "category": "Actualités générales",
+      "source": "journaldugeek.com",
+      "date": "2026-12-16T19:01:15+00:00",
+      "description": "Plus endurante, plus attentive à notre état de forme et toujours aussi agréable à utiliser, l'Apple Watch Ultra 4 affine sa recette. Si les nouveautés sont peu visibles au premier abord, elles font une vraie différence au quotidien. De quoi conforter sa place parmi les meilleures montres connectées du marché.",
+      "auto_summary": "Plus endurante, plus attentive à notre état de forme et toujours aussi agréable à utiliser, l'Apple Watch Ultra 4 affine sa recette. Si les nouveautés sont peu visibles au premier abord, elles font une vraie différence au quotidien. De quoi conforter sa place parmi les meilleures montres connectées du marché.",
+      "full_summary": "Depuis 2022, Apple cultive une certaine constance esthétique avec sa montre connectée haut de gamme. Apple annonce désormais 50 heures d’autonomie en usage classique, contre 42 heures pour l’Ultra 3 et 36 heures pour l’Ultra 2. Une montre sportive de plus en plus crédible GPS double fréquence, puissance en course à pied, charge d’entraînement, estimation de la VO2 max, séances fractionnées personnalisables, triathlon… Apple a considérablement étoffé son arsenal sportif au fil des générations. À notre sens, cette montre n’est pas encore taillée pour l’ultra-trail mais elle devient néanmoins de plus en plus crédible par rapport aux montres sportives dédiées."
+    },
+    {
       "image": "",
-      "title": "L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliards de dollars",
-      "url": "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliards-de-dollars/",
+      "title": "L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliard de dollars",
+      "url": "https://www.maddyness.com/2026/12/16/lex-fleuron-de-la-french-tech-criteo-va-se-faire-racheter-pour-15-milliard-de-dollars/",
       "category": "Actualités générales",
       "source": "maddyness.com",
       "date": "2026-12-16T18:46:23+00:00",
-      "description": "L’article L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliards de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
-      "auto_summary": "L’article L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliards de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "description": "L’article L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliard de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "auto_summary": "L’article L'ex-fleuron de la French Tech Criteo va se faire racheter pour 1,5 milliard de dollars est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
       "full_summary": "Le groupe, basé en Californie, entend aussi se servir de Criteo pour \"développer sa clientèle d'annonceurs à l'échelle mondiale et lancer ses solutions publicitaires dans l'Union européenne (UE)\", selon la même source. Dans le détail, AppLovin a fait une offre ferme de rachat pour un montant de 27,50 dollars par action en numéraire, ce qui valorise le groupe français à environ 1,5 milliard de dollars. Redomiciliation de son siège social Ex-fleuron de la French Tech, Criteo qui a été fondé à Paris en 2005 et est coté au Nasdaq, avait déjà entamé un pivot vers les États-Unis avec une démarche de redomiciliation de son siège social qui doit être finalisée en 2027. La croissance du groupe français, spécialisé dans le ciblage publicitaire, a pâti cette année de baisses de budgets et de pertes de contrats auprès de deux gros clients."
     },
     {
@@ -1650,8 +1672,8 @@
       "source": "journaldugeek.com",
       "date": "2026-12-16T18:34:01+00:00",
       "description": "Avengers : Doomsday livre un premier aperçu de Secret Wars et son impossible pari. On fait le point sur la scène postcrédits du film des frères Russo.",
-      "auto_summary": "Avengers : Doomsday livre un premier aperçu de Secret Wars et son impossible pari. On fait le point sur la scène postcrédits du film des frères Russo.",
-      "full_summary": "Vous faites partie des spectateurs privés de post-crédits et vous n’avez pas envie de payer un nouveau ticket pour voir quelques secondes de plus ? Un monde fracturé et le meilleur des comics Les spectateurs ont l’habitude, mais Marvel réserve toujours une petite surprise à la fin de la séance. Depuis Iron Man — où Nick Fury recrutait Tony Stark pour rejoindre les Avengers — les scènes post-générique sont devenues des éléments importants du spectacle Marvel. Avengers : Doomsday ne déroge pas à la règle, même si la séquence a laissé certains spectateurs circonspects."
+      "full_summary": "Vous faites partie des spectateurs privés de post-crédits et vous n’avez pas envie de payer un nouveau ticket pour voir quelques secondes de plus ? Un monde fracturé et le meilleur des comics Les spectateurs ont l’habitude, mais Marvel réserve toujours une petite surprise à la fin de la séance. Depuis Iron Man — où Nick Fury recrutait Tony Stark pour rejoindre les Avengers — les scènes post-générique sont devenues des éléments importants du spectacle Marvel. Avengers : Doomsday ne déroge pas à la règle, même si la séquence a laissé certains spectateurs circonspects.",
+      "auto_summary": "Avengers : Doomsday livre un premier aperçu de Secret Wars et son impossible pari. On fait le point sur la scène postcrédits du film des frères Russo."
     },
     {
       "image": "",
@@ -2105,17 +2127,6 @@
       "auto_summary": "Quand on partage une photo sur Internet, on ne pense pas forcément aux informations qu'elle embarque avec elle. Pourtant, un cliché peut révéler où et quand il a été pris, mais aussi le modèle de votre smartphone ou de votre appareil photo. Pour éviter de laisser traîner ces données, ExifCleaner les supprime en quelque"
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/news/26/269715/44fa17ac-tesla-fsd-l-europe-dit-enfin-oui-mais-une-partie-des-tesla-francaises-restera-sur-la-touche__1200_678__0-0-5472-3085.jpg",
-      "title": "Tesla : l'Union européenne valide la conduite assistée (ex-FSD), mais les modèles les plus anciens devront encore patienter",
-      "url": "https://www.lesnumeriques.com/voiture-electrique/tesla-l-union-europeenne-valide-la-conduite-assistee-ex-fsd-mais-les-modeles-les-plus-anciens-devront-encore-patienter-n269715.html",
-      "category": "Mobilité",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-16T15:37:00+00:00",
-      "description": "Huit mois après les Pays-Bas, c'est toute l'Union européenne qui donne son feu vert à la conduite assistée de Tesla, l'ex-FSD. Pour les propriétaires français, l'attente touche à sa fin, à condition de rouler dans une voiture assez récente et de patienter encore quelques semaines.",
-      "full_summary": "Tesla a annoncé le résultat sur X peu avant 11 h 30, et un porte-parole de la Commission européenne l'a confirmé à Reuters. Conduite assistée Tesla en France : la Commission détient la dernière clé Le texte devait rallier au moins quinze pays sur vingt-sept, représentant 65 % de la population de l'Union. Quelles Tesla auront droit à la conduite assistée L'homologation européenne couvre uniquement les voitures équipées de l'ordinateur de bord HW4, aussi appelé AI4, ou d'une version plus récente, soit les Model 3 et Model Y des dernières générations. À la suite des essais sur route menés par les services techniques du ministère des Transports, des évolutions techniques et des garanties apportées par Tesla au système à notre demande, la France votera en faveur du… — Philippe Tabarot (@PhilippeTabarot) December 4, 2026",
-      "auto_summary": "Huit mois après les Pays-Bas, c'est toute l'Union européenne qui donne son feu vert à la conduite assistée de Tesla, l'ex-FSD. Pour les propriétaires français, l'attente touche à sa fin, à condition de rouler dans une voiture assez récente et de patienter encore quelques semaines."
-    },
-    {
       "image": "https://www.actuia.com/storage/uploads/generated/11744-bfrxh0ge-1200.jpg",
       "title": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
       "url": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
@@ -2125,6 +2136,17 @@
       "description": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac ",
       "full_summary": "Qwen4-35B-A3B, un modèle ouvert de 35 milliards de paramètres, obtient 85,3 % de réussite en moyenne sur trois épreuves de mathématiques, de sciences et de programmation. La version qu'en publie LookAtMyQuant, un compilateur open source, obtient 83,5 %, sans que le modèle ait été réentraîné. La quantification code chaque poids sur moins de bits Qwen3.8-27B, autre modèle ouvert traité par le compilateur, compte 27 milliards de poids. Le compilateur mesure le dommage de chaque pièce compressée À chaque essai, LookAtMyQuant compresse une seule pièce du modèle, une matrice de poids par exemple.",
       "auto_summary": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mesures de l'auteur. Le code, sous licence MIT, tourne sur Mac"
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/26/269715/44fa17ac-tesla-fsd-l-europe-dit-enfin-oui-mais-une-partie-des-tesla-francaises-restera-sur-la-touche__1200_678__0-0-5472-3085.jpg",
+      "title": "Tesla : l'Union européenne valide la conduite assistée (ex-FSD), mais les modèles les plus anciens devront encore patienter",
+      "url": "https://www.lesnumeriques.com/voiture-electrique/tesla-l-union-europeenne-valide-la-conduite-assistee-ex-fsd-mais-les-modeles-les-plus-anciens-devront-encore-patienter-n269715.html",
+      "category": "Mobilité",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-16T15:37:00+00:00",
+      "description": "Huit mois après les Pays-Bas, c'est toute l'Union européenne qui donne son feu vert à la conduite assistée de Tesla, l'ex-FSD. Pour les propriétaires français, l'attente touche à sa fin, à condition de rouler dans une voiture assez récente et de patienter encore quelques semaines.",
+      "full_summary": "Tesla a annoncé le résultat sur X peu avant 11 h 30, et un porte-parole de la Commission européenne l'a confirmé à Reuters. Conduite assistée Tesla en France : la Commission détient la dernière clé Le texte devait rallier au moins quinze pays sur vingt-sept, représentant 65 % de la population de l'Union. Quelles Tesla auront droit à la conduite assistée L'homologation européenne couvre uniquement les voitures équipées de l'ordinateur de bord HW4, aussi appelé AI4, ou d'une version plus récente, soit les Model 3 et Model Y des dernières générations. À la suite des essais sur route menés par les services techniques du ministère des Transports, des évolutions techniques et des garanties apportées par Tesla au système à notre demande, la France votera en faveur du… — Philippe Tabarot (@PhilippeTabarot) December 4, 2026",
+      "auto_summary": "Huit mois après les Pays-Bas, c'est toute l'Union européenne qui donne son feu vert à la conduite assistée de Tesla, l'ex-FSD. Pour les propriétaires français, l'attente touche à sa fin, à condition de rouler dans une voiture assez récente et de patienter encore quelques semaines."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Infinity-vision-Avengers-Doomsday-1344x896.jpg",
@@ -2542,16 +2564,6 @@
       "auto_summary": "L’Autorité française de la concurrence a infligé une amende de 275 millions d’euros à Meta pour abus de position dominante sur le marché de la publicité en ligne. Cette sanction fait suite à une plainte déposée par Adloox en 2022 et s’ajoute aux différentes amendes déjà infligées au géant américain en Europe."
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/native/0/0/a981d1b6__1200_678__821-63-2779-1167.jpg",
-      "title": "Medion Avantum 15 S2 MD600079 : un 15 pouces en aluminium avec 32 Go de mémoire et le NPU d'Intel, chez Boulanger",
-      "url": "https://www.lesnumeriques.com/ordinateur-portable/medion-avantum-15-s2-md600079-un-15-pouces-en-aluminium-avec-32-go-de-memoire-et-le-npu-d-intel-chez-boulanger-na269675.html",
-      "category": "Informatique",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-16T13:00:00+00:00",
-      "description": "Sous la barre des 1000 €, trouver un PC portable avec 32 Go relève presque du miracle.",
-      "full_summary": "Commercialisé depuis octobre, le Medion Avantum 15 S2 MD600079 aligne 32 Go de LPDDR5X cadencés à 8 500 MT/s (une quantité que l'on trouve rarement à 849,99 €, où les 16 Go font plutôt office de norme). Les 40 TOPS du NPU correspondent au seuil retenu par Microsoft pour la certification Copilot+, et Boulanger classe d'ailleurs ce Medion parmi les PC Copilot+ de son catalogue. Medion, une marque allemande au catalogue de Boulanger Fondée en 1983 à Essen, Medion construit depuis plus de quarante ans sa réputation sur le rapport entre l'équipement et le prix, d'abord en Allemagne puis sur l'ensemble du marché européen. Le reste du catalogue de la marque est regroupé sur la page Medion de Boulanger, où l'on trouve aussi bien des unités centrales et des mini-PC que des portables en 14, 15 et 17 pouces à des prix attractifs, sans oublier les…"
-    },
-    {
       "image": "",
       "title": "Deux nouveaux padels solaires signés SeeYouSun",
       "url": "https://www.pv-magazine.fr/2026/12/16/deux-nouveaux-padels-solaires-signes-seeyousun/",
@@ -2561,6 +2573,16 @@
       "description": "À Liffré et Saint-Aubin-du-Cormier, en Ille-et-Vilaine, deux complexes sportifs solaires accueilleront plus d’1,3 MWc de puissance photovoltaïque. Leur ouverture est prévue à l’été 2027.",
       "full_summary": "Alors que le padel connaît un essor spectaculaire en France, SeeYouSun accompagne le développement de cette discipline sur le territoire de Liffré-Cormier Communauté (35). En concertation avec les acteurs locaux, l’opérateur solaire développe, finance et construit deux nouveaux complexes de padel, dont il assurera l’exploitation sportive avec sa marque dédiée Latribu padel, à partir de l’été prochain. Situés à Liffré et à Saint-Aubin-du-Cormier, les deux complexes seront équipés de centrales photovoltaïques en toiture, qui produiront chaque année près de 803 MWh d’électricité renouvelable. Ce dispositif est déjà utilisé via le complexe Latribu padel de Saint-Rémy-sur-Durolle, dans le Puy-de-Dôme, où près de 40 foyers bénéficient de l’électricité solaire produite sur la toiture des terrains.",
       "auto_summary": "À Liffré et Saint-Aubin-du-Cormier, en Ille-et-Vilaine, deux complexes sportifs solaires accueilleront plus d’1,3 MWc de puissance photovoltaïque. Leur ouverture est prévue à l’été 2027."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/native/0/0/a981d1b6__1200_678__821-63-2779-1167.jpg",
+      "title": "Medion Avantum 15 S2 MD600079 : un 15 pouces en aluminium avec 32 Go de mémoire et le NPU d'Intel, chez Boulanger",
+      "url": "https://www.lesnumeriques.com/ordinateur-portable/medion-avantum-15-s2-md600079-un-15-pouces-en-aluminium-avec-32-go-de-memoire-et-le-npu-d-intel-chez-boulanger-na269675.html",
+      "category": "Informatique",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-16T13:00:00+00:00",
+      "description": "Sous la barre des 1000 €, trouver un PC portable avec 32 Go relève presque du miracle.",
+      "full_summary": "Commercialisé depuis octobre, le Medion Avantum 15 S2 MD600079 aligne 32 Go de LPDDR5X cadencés à 8 500 MT/s (une quantité que l'on trouve rarement à 849,99 €, où les 16 Go font plutôt office de norme). Les 40 TOPS du NPU correspondent au seuil retenu par Microsoft pour la certification Copilot+, et Boulanger classe d'ailleurs ce Medion parmi les PC Copilot+ de son catalogue. Medion, une marque allemande au catalogue de Boulanger Fondée en 1983 à Essen, Medion construit depuis plus de quarante ans sa réputation sur le rapport entre l'équipement et le prix, d'abord en Allemagne puis sur l'ensemble du marché européen. Le reste du catalogue de la marque est regroupé sur la page Medion de Boulanger, où l'on trouve aussi bien des unités centrales et des mini-PC que des portables en 14, 15 et 17 pouces à des prix attractifs, sans oublier les…"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/sumup-noel-1344x896.jpg",
@@ -2990,16 +3012,6 @@
       "auto_summary": "L’article FDJ UNITED et Sopht : quand un grand groupe mise sur une startup pour décarboner son informatique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/program/26/269702/e6f80c61-live-twitch-des-nums-tops-et-flops-de-l-annee-cine-serie_png__1200_678__0-5-2000-1132.jpg",
-      "title": "Live Twitch des Nums : tops et flops de l'année ciné-série !",
-      "url": "https://www.lesnumeriques.com/emission/live-twitch-des-nums-tops-et-flops-de-l-annee-cine-serie-em269702.html",
-      "category": "Actualités générales",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-16T10:00:00+00:00",
-      "description": "Retrouvez le live ciné-séries du mercredi avec Bastien et Thibaud ! Cette semaine, dernière émission streaming de l'année, on fait le récap et on rattrape les dernières news et trailers.",
-      "auto_summary": "Retrouvez le live ciné-séries du mercredi avec Bastien et Thibaud ! Cette semaine, dernière émission streaming de l'année, on fait le récap et on rattrape les dernières news et trailers."
-    },
-    {
       "image": "",
       "title": "Naviguer le marché PV africain en 2027 (3/3) : infrastructures, interconnexions et commerce solaire transfrontalier",
       "url": "https://www.pv-magazine.fr/2026/12/16/naviguer-le-marche-pv-africain-en-2027-3-3-infrastructures-interconnexions-et-commerce-solaire-transfrontalier/",
@@ -3009,6 +3021,16 @@
       "description": "Dernier volet de la série réalisée avec l'Alliance solaire internationale (ISA). Awadhesh Kumar Jha y soutient que le potentiel solaire de l'Afrique ne doit pas s'arrêter à ses frontières. Interconnexions, complémentarité des ressources et marchés régionaux de l'électricité sont, selon lui, les clés pour acheminer le s",
       "full_summary": "Naviguer le marché PV africain en 2027 (3/3) : infrastructures, interconnexions et commerce solaire transfrontalier Une grande partie du débat sur le potentiel solaire de l’Afrique porte sur l’abondance de la ressource, la baisse des coûts technologiques et la hausse de la demande d’électricité. Pour mesurer le véritable potentiel solaire de l’Afrique, il faut considérer ensemble la production solaire, les infrastructures de transport d’électricité et les marchés de l’électricité. L’interconnexion régionale peut créer des marchés pour le solaire Le Pool énergétique d’Afrique australe (SAPP) montre bien comment les marchés régionaux de l’électricité peuvent influencer les décisions d’investissement dans les projets solaires. De même, les investisseurs et les développeurs de projets solaires en Afrique doivent évaluer le marché régional de…",
       "auto_summary": "Dernier volet de la série réalisée avec l'Alliance solaire internationale (ISA). Awadhesh Kumar Jha y soutient que le potentiel solaire de l'Afrique ne doit pas s'arrêter à ses frontières. Interconnexions, complémentarité des ressources et marchés régionaux de l'électricité sont, selon lui, les clés pour acheminer le s"
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/program/26/269702/e6f80c61-live-twitch-des-nums-tops-et-flops-de-l-annee-cine-serie_png__1200_678__0-5-2000-1132.jpg",
+      "title": "Live Twitch des Nums : tops et flops de l'année ciné-série !",
+      "url": "https://www.lesnumeriques.com/emission/live-twitch-des-nums-tops-et-flops-de-l-annee-cine-serie-em269702.html",
+      "category": "Actualités générales",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-16T10:00:00+00:00",
+      "description": "Retrouvez le live ciné-séries du mercredi avec Bastien et Thibaud ! Cette semaine, dernière émission streaming de l'année, on fait le récap et on rattrape les dernières news et trailers.",
+      "auto_summary": "Retrouvez le live ciné-séries du mercredi avec Bastien et Thibaud ! Cette semaine, dernière émission streaming de l'année, on fait le récap et on rattrape les dernières news et trailers."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2462965/raw",
@@ -3516,17 +3538,6 @@
       "auto_summary": "Kodak relancera en 2027 la fabrication de microfilms, un support capable, selon le fabricant, de conserver des documents pendant 500 ans. L’article Kodak ressuscite le microfilm, une invention centenaire pour protéger nos archives , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne ."
     },
     {
-      "image": "https://www.journaldugeek.com/app/uploads/2026/11/navigo-google-wallet-6-1280x853.jpg",
-      "title": "Navigo sur smartphone : le guide complet pour dématérialiser votre abonnement en 2027",
-      "url": "https://www.journaldugeek.com/2026/12/16/navigo-sur-smartphone-le-guide-complet-pour-dematerialiser-votre-abonnement-en-2027/",
-      "category": "Smartphones",
-      "source": "journaldugeek.com",
-      "date": "2026-12-16T06:00:00+00:00",
-      "description": "Après des années d'attente, tous les forfaits Navigo ou presque passent sur smartphone. Le transfert est simple, mais il désactive votre carte. Voici ce qu'il faut savoir avant de sauter le pas.",
-      "full_summary": "Ce qui fonctionne aujourd’hui sur smartphone Sur Android, la recharge du passe Navigo par téléphone existe depuis longtemps, puis l’application Île-de-France Mobilités a permis d’acheter et de valider des titres directement avec un smartphone compatible NFC. Sur iPhone, la carte Navigo a rejoint l’application Cartes, l’ancien Wallet, en mai 2024, avec les tickets, les forfaits semaine et mois. Transférer son Navigo annuel sur Wallet La procédure suppose de posséder une carte physique associée à un abonnement annuel en cours de validité. On met à jour l’application Île-de-France Mobilités, on se connecte à son compte, on choisit l’option de transfert du Navigo annuel, puis on pose la carte contre le dos du téléphone.",
-      "auto_summary": "Après des années d'attente, tous les forfaits Navigo ou presque passent sur smartphone. Le transfert est simple, mais il désactive votre carte. Voici ce qu'il faut savoir avant de sauter le pas."
-    },
-    {
       "image": "https://pic.clubic.com/v1/images/2487490/raw",
       "title": "Des mots de passe saisis sur Cdiscount ont pu être captés lors d'une cyberattaque",
       "url": "https://www.clubic.com/actualite-644671-cdiscount-cyberattaque-mots-de-passe-captes-reinitialises.html",
@@ -3591,17 +3602,6 @@
       "description": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf....",
       "full_summary": "Objet : Compromission de l'environnement de développement Redis Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Pour l'instant, Redis n'est pas en mesure d'indiquer l'étendue des secrets qui auraient pu être exposés, voire compromis. Selon eux, sont potentiellement affectés ceux qui utilisent : - RediSearch, RedisJSON ou RedisTimeSeries ; - jsonpath_rs ; - RedisLabs/terraform-provider-rediscloud ; - memtier_benchmark ou d'autres outils de mesures de performance Redis. Documentation - site officiel Redis du 15 décembre 2026 https://redis.io/fr/ - Billet de blogue Aikido du 16 décembre 2026 https://www.aikido.dev/blog/redis-github-accounts-compromised",
       "auto_summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud Terraform. Aikido a publié un billet de blogue (cf...."
-    },
-    {
-      "image": "https://www.journaldugeek.com/app/uploads/2026/12/critique-doomsday-marvel-1-1280x853.jpg",
-      "title": "Critique Avengers Doomsday : Marvel rate son grand retour",
-      "url": "https://www.journaldugeek.com/critique/critique-avengers-doomsday-il-fallait-un-miracle/",
-      "category": "Actualités générales",
-      "source": "journaldugeek.com",
-      "date": "2026-12-15T23:01:55+00:00",
-      "description": "Après une saga du multivers au mieux chaotique au pire désastreuse, les frères Russo sauvent-ils Marvel ? RDJ est excellent, le film beaucoup moins. Critique garantie sans spoilers.",
-      "full_summary": "Il faut dire que les dernières années n’ont pas été de tout repos pour Kevin Feige et ses équipes, la phase du multivers a été ponctuée d’immenses échecs (The Marvels) et de trop rares réussites (Deadpool & Wolverine). Parce qu’il doit trop en raconter et parce qu’il a trop de personnages à faire intervenir, Avengers : Doomsday en oublie d’être tangible. Les Russo ont beau essayer de reproduire le miracle qu’ont été les deux derniers volets de la saga Avengers, ils ne touchent pas du doigt le sacré. Au bout du compte, et même s’il est encore trop tôt pour dire si Doom rivalisera avec Thanos au panthéon des méchants Marvel, Doomsday a réussi son pari en donnant vie au Doom le plus convaincant à ce jour.",
-      "auto_summary": "Après une saga du multivers au mieux chaotique au pire désastreuse, les frères Russo sauvent-ils Marvel ? RDJ est excellent, le film beaucoup moins. Critique garantie sans spoilers."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269681/4d9a4647-super-hotte-de-noel-16-tentez-de-gagner-le-pack-laifen-neo-special-laifen-wave-pro-laifen-p3__1200_678__2-746-2047-1899.jpg",
@@ -4226,8 +4226,8 @@
       "source": "clubic.com",
       "date": "2026-12-15T08:21:00+00:00",
       "description": "Un chercheur a passé 814 firmwares d’écrans au crible d’un agent IA et en a extrait 12 clés privées HDCP, de quoi déchiffrer la vidéo qui circule dans un câble HDMI. La protection n’a pas été cassée : les fabricants avaient simplement laissé les clés en libre accès.",
-      "auto_summary": "Un chercheur a passé 814 firmwares d’écrans au crible d’un agent IA et en a extrait 12 clés privées HDCP, de quoi déchiffrer la vidéo qui circule dans un câble HDMI. La protection n’a pas été cassée : les fabricants avaient simplement laissé les clés en libre accès.",
-      "full_summary": "Un chercheur a passé 814 firmwares d’écrans au crible d’un agent IA et en a extrait 12 clés privées HDCP, de quoi déchiffrer la vidéo qui circule dans un câble HDMI. HDCP, c’est le verrou invisible qui chiffre l’image entre votre ordinateur et votre écran, pour empêcher quiconque de l’enregistrer au passage. Sponsorisé Un agent IA, 814 firmwares et 12 clés Xusheng Li, chercheur chez Vector 35, l’éditeur de l’outil d’analyse Binary Ninja, détaille ses travaux dans un article publié le 10 décembre. Xusheng Li a donc branché un analyseur logique sur le câble HDMI : un Pixio PX278 Wave et un Samsung U32J590 présentaient bien des identités divulguées."
+      "full_summary": "Un chercheur a passé 814 firmwares d’écrans au crible d’un agent IA et en a extrait 12 clés privées HDCP, de quoi déchiffrer la vidéo qui circule dans un câble HDMI. HDCP, c’est le verrou invisible qui chiffre l’image entre votre ordinateur et votre écran, pour empêcher quiconque de l’enregistrer au passage. Sponsorisé Un agent IA, 814 firmwares et 12 clés Xusheng Li, chercheur chez Vector 35, l’éditeur de l’outil d’analyse Binary Ninja, détaille ses travaux dans un article publié le 10 décembre. Xusheng Li a donc branché un analyseur logique sur le câble HDMI : un Pixio PX278 Wave et un Samsung U32J590 présentaient bien des identités divulguées.",
+      "auto_summary": "Un chercheur a passé 814 firmwares d’écrans au crible d’un agent IA et en a extrait 12 clés privées HDCP, de quoi déchiffrer la vidéo qui circule dans un câble HDMI. La protection n’a pas été cassée : les fabricants avaient simplement laissé les clés en libre accès."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2487244/raw",
@@ -4237,8 +4237,8 @@
       "source": "clubic.com",
       "date": "2026-12-15T08:10:00+00:00",
       "description": "Deux hackers ont réussi à s’introduire chez la NASA et dans près de 80 organismes publics américains. Une attaque majeure qui illustre la vitesse à laquelle l’intelligence artificielle (IA) change la donne en cybersécurité.",
-      "auto_summary": "Deux hackers ont réussi à s’introduire chez la NASA et dans près de 80 organismes publics américains. Une attaque majeure qui illustre la vitesse à laquelle l’intelligence artificielle (IA) change la donne en cybersécurité.",
-      "full_summary": "Deux hackers ont réussi à s’introduire chez la NASA et dans près de 80 organismes publics américains. Une attaque majeure qui illustre la vitesse à laquelle l’intelligence artificielle (IA) change la donne en cybersécurité. Elle a affecté le FBI à deux reprises, mais également le Pentagone, le Trésor, le département de la Sécurité intérieure et même le cloud de l’US Air Force. Une série noire qui a coûté son poste au directeur de la cybersécurité du pays, limogé par Donald Trump."
+      "full_summary": "Deux hackers ont réussi à s’introduire chez la NASA et dans près de 80 organismes publics américains. Une attaque majeure qui illustre la vitesse à laquelle l’intelligence artificielle (IA) change la donne en cybersécurité. Elle a affecté le FBI à deux reprises, mais également le Pentagone, le Trésor, le département de la Sécurité intérieure et même le cloud de l’US Air Force. Une série noire qui a coûté son poste au directeur de la cybersécurité du pays, limogé par Donald Trump.",
+      "auto_summary": "Deux hackers ont réussi à s’introduire chez la NASA et dans près de 80 organismes publics américains. Une attaque majeure qui illustre la vitesse à laquelle l’intelligence artificielle (IA) change la donne en cybersécurité."
     },
     {
       "image": "",
@@ -4248,8 +4248,8 @@
       "source": "neozone.org",
       "date": "2026-12-15T08:00:29+00:00",
       "description": "Une artiste japonaise assemble différentes mousses naturelles pour créer des tableaux végétaux qui ne nécessitent ni arrosage ni taille. L’article Ces étonnants tableaux japonais en mousse naturelle ne nécessitent aucun arrosage , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
-      "auto_summary": "Une artiste japonaise assemble différentes mousses naturelles pour créer des tableaux végétaux qui ne nécessitent ni arrosage ni taille. L’article Ces étonnants tableaux japonais en mousse naturelle ne nécessitent aucun arrosage , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
-      "full_summary": "Chez moi, les plantes grasses, les succulentes et quelques plantes carnivores se partagent donc la décoration végétale. Je reconnais que j’aimerais pourtant accrocher un petit bout de forêt au mur de mon bureau, à condition de pouvoir l’oublier comme n’importe quel autre tableau ! Au Japon, l’artiste Mami Ogura réalise des tableaux à partir de véritables mousses naturelles qui, étonnamment, ne réclament pas une seule goutte d’eau. Dix nuances et variétés de mousses dans un même tableau Mami Ogura travaille dans le domaine de la décoration florale depuis l’âge de 18 ans."
+      "full_summary": "Chez moi, les plantes grasses, les succulentes et quelques plantes carnivores se partagent donc la décoration végétale. Je reconnais que j’aimerais pourtant accrocher un petit bout de forêt au mur de mon bureau, à condition de pouvoir l’oublier comme n’importe quel autre tableau ! Au Japon, l’artiste Mami Ogura réalise des tableaux à partir de véritables mousses naturelles qui, étonnamment, ne réclament pas une seule goutte d’eau. Dix nuances et variétés de mousses dans un même tableau Mami Ogura travaille dans le domaine de la décoration florale depuis l’âge de 18 ans.",
+      "auto_summary": "Une artiste japonaise assemble différentes mousses naturelles pour créer des tableaux végétaux qui ne nécessitent ni arrosage ni taille. L’article Ces étonnants tableaux japonais en mousse naturelle ne nécessitent aucun arrosage , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne ."
     },
     {
       "image": "https://www.actuia.com/storage/uploads/generated/11740-xgugjcyg-1200.jpg",
@@ -4259,8 +4259,8 @@
       "source": "actuia.com",
       "date": "2026-12-15T07:58:11+00:00",
       "description": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 millia",
-      "auto_summary": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 millia",
-      "full_summary": "Les banques qui ont introduit Anthropic en Bourse ont commencé lundi 14 décembre à publier leurs analyses sur le titre. Sur les vingt maisons qui ont lancé leur suivi lundi, toutes à l'achat ou l'équivalent, dix-sept appartenaient au syndicat de 22 banques de l'opération, dont Morgan Stanley, Goldman Sachs et JPMorgan, d'après The Motley Fool. Cinq banques prévoient environ 60 milliards de dollars de trésorerie consommée en 2027 Les notes de cinq banques du syndicat consultées par Yahoo Finance voient le chiffre d'affaires d'Anthropic approcher ou dépasser 1 000 milliards de dollars par an en 2031. Les avis des banques précèdent d'un jour le déblocage de 303 millions d'actions détenues avant l'introduction, vendables à partir du mardi 15 décembre, soit environ 2 % des quelque 13,4 milliards de titres en circulation."
+      "full_summary": "Les banques qui ont introduit Anthropic en Bourse ont commencé lundi 14 décembre à publier leurs analyses sur le titre. Sur les vingt maisons qui ont lancé leur suivi lundi, toutes à l'achat ou l'équivalent, dix-sept appartenaient au syndicat de 22 banques de l'opération, dont Morgan Stanley, Goldman Sachs et JPMorgan, d'après The Motley Fool. Cinq banques prévoient environ 60 milliards de dollars de trésorerie consommée en 2027 Les notes de cinq banques du syndicat consultées par Yahoo Finance voient le chiffre d'affaires d'Anthropic approcher ou dépasser 1 000 milliards de dollars par an en 2031. Les avis des banques précèdent d'un jour le déblocage de 303 millions d'actions détenues avant l'introduction, vendables à partir du mardi 15 décembre, soit environ 2 % des quelque 13,4 milliards de titres en circulation.",
+      "auto_summary": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158 en moyenne. Cinq de ces banques prévoient environ 60 millia"
     },
     {
       "image": "https://f.hellowork.com/blogdumoderateur/2026/10/Yann_Despres_Gendarmerie_Podcast_Swello-294x154.jpg",
@@ -4270,8 +4270,8 @@
       "source": "blogdumoderateur.com",
       "date": "2026-12-15T07:50:11+00:00",
       "description": "Invité du podcast Follow Back, produit par Swello en partenariat avec BDM, Yann Despres détaille comment la gendarmerie nationale produit ses contenus sociaux en interne et répond aux fake news.",
-      "auto_summary": "Invité du podcast Follow Back, produit par Swello en partenariat avec BDM, Yann Despres détaille comment la gendarmerie nationale produit ses contenus sociaux en interne et répond aux fake news.",
-      "full_summary": "Pour ce nouvel épisode, Jonathan Noble, CEO et cofondateur de Swello, reçoit Yann Despres, adjoint au chef de la section des médias sociaux au sein du SIRPA-Gendarmerie (pour Service d’Information et de Relations Publics des Armées – Gendarmerie), qui correspond au service de communication de la gendarmerie nationale. Ce dernier revient sur l’organisation d’une équipe qui produit l’intégralité de ses contenus en interne, sur sa méthode pour mettre en avant les gendarmes de terrain et sur sa gestion de la désinformation, jusqu’à ses usages de l’IA générative. Yann Despres, Adjoint au chef de la section des médias sociaux, Gendarmerie nationale Diplômé de l’ISEE Business School, Yann Despres a occupé des postes de chargé de communication et de responsable communication dans le privé (E.Leclerc, Air Liquide) comme dans le public (Groupe La…"
+      "full_summary": "Pour ce nouvel épisode, Jonathan Noble, CEO et cofondateur de Swello, reçoit Yann Despres, adjoint au chef de la section des médias sociaux au sein du SIRPA-Gendarmerie (pour Service d’Information et de Relations Publics des Armées – Gendarmerie), qui correspond au service de communication de la gendarmerie nationale. Ce dernier revient sur l’organisation d’une équipe qui produit l’intégralité de ses contenus en interne, sur sa méthode pour mettre en avant les gendarmes de terrain et sur sa gestion de la désinformation, jusqu’à ses usages de l’IA générative. Yann Despres, Adjoint au chef de la section des médias sociaux, Gendarmerie nationale Diplômé de l’ISEE Business School, Yann Despres a occupé des postes de chargé de communication et de responsable communication dans le privé (E.Leclerc, Air Liquide) comme dans le public (Groupe La…",
+      "auto_summary": "Invité du podcast Follow Back, produit par Swello en partenariat avec BDM, Yann Despres détaille comment la gendarmerie nationale produit ses contenus sociaux en interne et répond aux fake news."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2478145/raw",
@@ -4281,8 +4281,8 @@
       "source": "clubic.com",
       "date": "2026-12-15T07:47:00+00:00",
       "description": "Dans les paramètres avancés de Chrome, et des autres navigateurs Chromium vous pouvez retrouver une note de 0 à 100 attribuée aux sites que vous fréquentez. Cette dernière influence notamment vos notifications et vos onglets.",
-      "auto_summary": "Dans les paramètres avancés de Chrome, et des autres navigateurs Chromium vous pouvez retrouver une note de 0 à 100 attribuée aux sites que vous fréquentez. Cette dernière influence notamment vos notifications et vos onglets.",
-      "full_summary": "Dans les paramètres avancés de Chrome, et des autres navigateurs Chromium vous pouvez retrouver une note de 0 à 100 attribuée aux sites que vous fréquentez. Pour voir les vôtres, il suffira de taper chrome://site-engagement dans la barre d’adresse. Sponsorisé Des points à gagner, des notifications à perdre La page liste les sites suivis, avec un graphique et trois colonnes, Base, Bonus et Total. Tapez 0 pour remettre à plat un site envahissant, ou 100 pour observer comment Chrome réagit."
+      "full_summary": "Dans les paramètres avancés de Chrome, et des autres navigateurs Chromium vous pouvez retrouver une note de 0 à 100 attribuée aux sites que vous fréquentez. Pour voir les vôtres, il suffira de taper chrome://site-engagement dans la barre d’adresse. Sponsorisé Des points à gagner, des notifications à perdre La page liste les sites suivis, avec un graphique et trois colonnes, Base, Bonus et Total. Tapez 0 pour remettre à plat un site envahissant, ou 100 pour observer comment Chrome réagit.",
+      "auto_summary": "Dans les paramètres avancés de Chrome, et des autres navigateurs Chromium vous pouvez retrouver une note de 0 à 100 attribuée aux sites que vous fréquentez. Cette dernière influence notamment vos notifications et vos onglets."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2485975/raw",
@@ -4292,8 +4292,8 @@
       "source": "clubic.com",
       "date": "2026-12-15T07:30:00+00:00",
       "description": "Un smartphone sous le sapin, c'est toujours un cadeau qui fait son petit effet. Encore plus quand il s'agit d'équiper un enfant de la famille. Mais avant de le glisser dans son emballage, mieux vaut prendre quelques minutes pour le configurer correctement.",
-      "auto_summary": "Un smartphone sous le sapin, c'est toujours un cadeau qui fait son petit effet. Encore plus quand il s'agit d'équiper un enfant de la famille. Mais avant de le glisser dans son emballage, mieux vaut prendre quelques minutes pour le configurer correctement.",
-      "full_summary": "Contrôle parental, téléchargements, navigation Internet, protection des données… Voici quelques réglages à ne pas oublier pour que votre enfant puisse profiter immédiatement de son nouveau téléphone, tout en naviguant plus sereinement. Mieux vaut créer un compte enfant, associé à celui d'un parent, afin de bénéficier des outils de supervision prévus par Apple et Google. Un petit tour dans ces menus peut éviter bien des déconvenues… Protéger sa navigation et ses données personnelles C'est probablement le point auquel on pense le moins au moment d'offrir un smartphone. Ne pas oublier les autres appareils de la famille La protection numérique ne concerne pas uniquement le smartphone fraîchement déballé : les parents ont eux aussi leurs habitudes de navigation, leurs applications et leurs appareils à protéger."
+      "full_summary": "Contrôle parental, téléchargements, navigation Internet, protection des données… Voici quelques réglages à ne pas oublier pour que votre enfant puisse profiter immédiatement de son nouveau téléphone, tout en naviguant plus sereinement. Mieux vaut créer un compte enfant, associé à celui d'un parent, afin de bénéficier des outils de supervision prévus par Apple et Google. Un petit tour dans ces menus peut éviter bien des déconvenues… Protéger sa navigation et ses données personnelles C'est probablement le point auquel on pense le moins au moment d'offrir un smartphone. Ne pas oublier les autres appareils de la famille La protection numérique ne concerne pas uniquement le smartphone fraîchement déballé : les parents ont eux aussi leurs habitudes de navigation, leurs applications et leurs appareils à protéger.",
+      "auto_summary": "Un smartphone sous le sapin, c'est toujours un cadeau qui fait son petit effet. Encore plus quand il s'agit d'équiper un enfant de la famille. Mais avant de le glisser dans son emballage, mieux vaut prendre quelques minutes pour le configurer correctement."
     },
     {
       "image": "",
@@ -4303,7 +4303,8 @@
       "source": "pv-magazine.fr",
       "date": "2026-12-15T07:30:00+00:00",
       "description": "L’adoption, hier, de la partie « recettes » du budget 2027 grâce au 49-3 du gouvernement entraîne la fin du tarif nul d’accise pour les opérations d’autoconsommation collective.",
-      "auto_summary": "L’adoption, hier, de la partie « recettes » du budget 2027 grâce au 49-3 du gouvernement entraîne la fin du tarif nul d’accise pour les opérations d’autoconsommation collective."
+      "auto_summary": "L’adoption, hier, de la partie « recettes » du budget 2027 grâce au 49-3 du gouvernement entraîne la fin du tarif nul d’accise pour les opérations d’autoconsommation collective.",
+      "full_summary": "Votée au Sénat le 27 novembre, la fin de l’exonération d’accise sur l’électricité pour les opérations d’autoconsommation collective de moins d’1 MWc a été confirmée, hier, par l’adoption, grâce à l’article 49-3 de la Constitution, de la partie « recettes » du projet de loi de finances pour 2027. Il stipule que le tarif nul ne vaudra plus que pour l’électricité consommée « sur le site où elle a été produite, sans avoir transité par un réseau public de distribution d’électricité ». La partie « recettes » de loi de finances pour 2027 ne retient pas non plus l’élargissement, pourtant proposé par le Sénat, du suramortissement « industrie 4.0 » des PME et ETI aux équipements d’autoconsommation individuelle ou collective d’énergie renouvelable. Deux ans, c’est donc le laps de temps qu’aura duré l’exonération d’accise pour les participants d’une…"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2487238/raw",
@@ -4313,7 +4314,8 @@
       "source": "clubic.com",
       "date": "2026-12-15T07:01:00+00:00",
       "description": "Plus de 3 000 noms de domaine d'entreprises ont été détournés via des zones DNS orphelines, dont ceux de 341 sociétés françaises. Scovery, ONYPHE et Epieos décrivent une campagne active depuis mi-2023, menée sans aucune intrusion.",
-      "auto_summary": "Plus de 3 000 noms de domaine d'entreprises ont été détournés via des zones DNS orphelines, dont ceux de 341 sociétés françaises. Scovery, ONYPHE et Epieos décrivent une campagne active depuis mi-2023, menée sans aucune intrusion."
+      "auto_summary": "Plus de 3 000 noms de domaine d'entreprises ont été détournés via des zones DNS orphelines, dont ceux de 341 sociétés françaises. Scovery, ONYPHE et Epieos décrivent une campagne active depuis mi-2023, menée sans aucune intrusion.",
+      "full_summary": "Plus de 3 000 noms de domaine d'entreprises ont été détournés via des zones DNS orphelines, dont ceux de 341 sociétés françaises. Une entreprise qui lance un projet chez Microsoft Azure, AWS Route 53 ou DigitalOcean peut confier un sous-domaine, disons projet.exemple.com, aux serveurs de noms du fournisseur. L'entreprise supprime alors la zone DNS hébergée chez son fournisseur cloud, sans forcément retirer les enregistrements NS de sa zone principale, et ces panneaux continuent d'indiquer des serveurs qui ne gèrent plus rien pour elle. Si un tiers parvient à faire répondre sa propre zone sur les serveurs toujours désignés, le sous-domaine passe sous son contrôle, et des mois plus tard, une adresse liée au projet peut afficher un site de paris."
     },
     {
       "image": "",
@@ -4323,7 +4325,8 @@
       "source": "neozone.org",
       "date": "2026-12-15T07:00:04+00:00",
       "description": "Une entreprise néo-zélandaise a imaginé des chaussures pour enfants imprimées en 3D, capables de s'agrandir de cinq pointures américaines. L’article Ces chaussures pour enfants imprimées en 3D grandissent de cinq pointures , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne .",
-      "auto_summary": "Une entreprise néo-zélandaise a imaginé des chaussures pour enfants imprimées en 3D, capables de s'agrandir de cinq pointures américaines. L’article Ces chaussures pour enfants imprimées en 3D grandissent de cinq pointures , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne ."
+      "auto_summary": "Une entreprise néo-zélandaise a imaginé des chaussures pour enfants imprimées en 3D, capables de s'agrandir de cinq pointures américaines. L’article Ces chaussures pour enfants imprimées en 3D grandissent de cinq pointures , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne .",
+      "full_summary": "En Nouvelle-Zélande, Fits a imaginé une paire de chaussures pour enfants qui s’agrandit au fil de leur croissance, grâce à l’impression 3D. Et il n’a pas mis bien longtemps à passer du 39 au 46, au grand désespoir de ma mère qui lui achetait des chaussures tous les trois mois. Comme le rappelle l’Assurance maladie, des chaussures trop petites peuvent faire boiter un enfant. J’aurais bien aimé savoir combien de paires de chaussures pour enfants sont remisées dans les placards alors qu’elles n’ont pratiquement jamais servi !"
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269633/ed943d89-je-recommande-de-tout-mettre-hors-ligne-le-chef-cyber-de-l-otan-veut-couper-d-internet-tout-ce-qui-peut-l-etre-jusqu-a-nos-frigos__1200_678__0-54-1921-1137.jpg",
@@ -4333,7 +4336,8 @@
       "source": "lesnumeriques.com",
       "date": "2026-12-15T06:30:00+00:00",
       "description": "Vos données les plus précieuses seraient plus à l'abri loin du Web. C'est le conseil d'un haut responsable de la cyberdéfense alliée. Selon lui, les pirates manient désormais l'IA avec une redoutable aisance, et il doute même qu'un réfrigérateur ait besoin d'Internet.",
-      "auto_summary": "Vos données les plus précieuses seraient plus à l'abri loin du Web. C'est le conseil d'un haut responsable de la cyberdéfense alliée. Selon lui, les pirates manient désormais l'IA avec une redoutable aisance, et il doute même qu'un réfrigérateur ait besoin d'Internet."
+      "auto_summary": "Vos données les plus précieuses seraient plus à l'abri loin du Web. C'est le conseil d'un haut responsable de la cyberdéfense alliée. Selon lui, les pirates manient désormais l'IA avec une redoutable aisance, et il doute même qu'un réfrigérateur ait besoin d'Internet.",
+      "full_summary": "“Je recommande de tout mettre hors ligne” : le chef cyber de l'OTAN veut couper d'Internet tout ce qui peut l'être, jusqu'à nos frigos 1 Tõnis Saar dirige à Tallinn le Centre d'excellence de cyberdéfense coopérative de l'OTAN (CCDCOE). Le 10 décembre, dans un entretien accordé à Bloomberg, il a exhorté États, entreprises et particuliers à déconnecter autant que possible leurs données sensibles. Pourquoi le chef cyber de l'OTAN veut sortir nos données d'Internet “Les méchants ont commencé à utiliser l'IA plus efficacement contre nous”, constate le responsable estonien, aux commandes du centre depuis août 2025. Sa conclusion est radicale : “Honnêtement, je recommanderais de tout mettre hors ligne, autant que possible.” Son diagnostic repose sur un basculement très concret."
     },
     {
       "image": "https://f.hellowork.com/blogdumoderateur/2026/12/livres-blancs-bien-preparer-2027-294x159.jpg",
@@ -4343,7 +4347,8 @@
       "source": "blogdumoderateur.com",
       "date": "2026-12-15T06:00:16+00:00",
       "description": "Publicité dans ChatGPT, visibilité dans les réponses de Google, ambassadorat ou attentes des recruteurs… Voici une sélection de ressources gratuites à destination des marketeurs et des communicants, pour nourrir vos prochaines stratégies digitales.",
-      "auto_summary": "Publicité dans ChatGPT, visibilité dans les réponses de Google, ambassadorat ou attentes des recruteurs… Voici une sélection de ressources gratuites à destination des marketeurs et des communicants, pour nourrir vos prochaines stratégies digitales."
+      "auto_summary": "Publicité dans ChatGPT, visibilité dans les réponses de Google, ambassadorat ou attentes des recruteurs… Voici une sélection de ressources gratuites à destination des marketeurs et des communicants, pour nourrir vos prochaines stratégies digitales.",
+      "full_summary": "Télécharger le livre blanc Google AI Overviews : le guide après les premières analyses en France Les AI Overviews de Google s’affichent en France depuis le 22 juillet 2026. Dans ce guide de 36 pages, Origine by ORIXA, agence de conseil media et search, aide les marques à savoir si ce nouveau levier correspond à leurs objectifs. Dans ce livre blanc de 30 pages, TimeOne, agence de performance marketing du groupe Isoskèle, invite les marques B2C à dépasser le coût par lead, qui ne dit rien de la valeur commerciale d’un contact. Dans ce guide de 43 pages, 18h08, agence de marketing d’influence indépendante, présente quatre formats d’ambassadorat, à savoir la collaboration fil rouge, la co-création, l’incarnation et l’ambassadorat à la performance."
     },
     {
       "image": "",
@@ -4353,7 +4358,8 @@
       "source": "neozone.org",
       "date": "2026-12-15T06:00:00+00:00",
       "description": "Une entreprise américaine a conçu un boîtier pour chauffer l'eau grâce au soleil, sans batterie. Il n'est malheureusement pas encore compatible en France. L’article SunHopper-D, le boîtier qui transforme votre ballon d’eau chaude en batterie solaire , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne .",
-      "auto_summary": "Une entreprise américaine a conçu un boîtier pour chauffer l'eau grâce au soleil, sans batterie. Il n'est malheureusement pas encore compatible en France. L’article SunHopper-D, le boîtier qui transforme votre ballon d’eau chaude en batterie solaire , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne ."
+      "auto_summary": "Une entreprise américaine a conçu un boîtier pour chauffer l'eau grâce au soleil, sans batterie. Il n'est malheureusement pas encore compatible en France. L’article SunHopper-D, le boîtier qui transforme votre ballon d’eau chaude en batterie solaire , rédigé par Méline Kleczinski , est apparu en premier sur NeozOne .",
+      "full_summary": "Les factures commencent sérieusement à me faire grincer des dents, mais celles d’un ballon électrique me font un peu peur aussi ! L’entreprise GreenPWR, installée dans l’Illinois, a imaginé un onduleur spécialement destiné à alimenter la résistance d’un chauffe-eau électrique avec des panneaux photovoltaïques dédiés. Trois panneaux de 500 W permettraient d’atteindre la puissance photovoltaïque maximale du boîtier, sous réserve de respecter ses caractéristiques électriques. Autre avantage pour les foyers équipés en tout électrique : le SunHopper-D peut continuer à chauffer l’eau pendant une coupure de courant, tant que les panneaux produisent suffisamment."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/26/269632/36fba9a3-dans-42-heures-internet-s-eteindra-un-compte-qui-se-prend-pour-l-ia-de-terminator-affole-le-web-avec-23-millions-de-vues_png__1200_678__182-137-1884-1096.jpg",
@@ -4363,7 +4369,8 @@
       "source": "lesnumeriques.com",
       "date": "2026-12-15T05:45:00+00:00",
       "description": "Une seule phrase, aucune preuve et des millions de lecteurs inquiets. Un compte anonyme annonce la fin d'Internet pour cet après-midi. Il a suffi de deux pannes géantes, chez Microsoft puis chez Meta, pour donner du crédit à cette prédiction.",
-      "auto_summary": "Une seule phrase, aucune preuve et des millions de lecteurs inquiets. Un compte anonyme annonce la fin d'Internet pour cet après-midi. Il a suffi de deux pannes géantes, chez Microsoft puis chez Meta, pour donner du crédit à cette prédiction."
+      "auto_summary": "Une seule phrase, aucune preuve et des millions de lecteurs inquiets. Un compte anonyme annonce la fin d'Internet pour cet après-midi. Il a suffi de deux pannes géantes, chez Microsoft puis chez Meta, pour donner du crédit à cette prédiction.",
+      "full_summary": "“Internet s'éteindra” aujourd'hui à 15h25 : un compte qui se prend pour l'IA de Terminator affole le web avec plus de 23 millions de vues 2 Le dimanche 13 décembre à 21h25, heure de Paris, le compte Skynet a publié sur X un message lapidaire : Internet devait s'éteindre dans le monde entier sous 42 heures. Lundi soir, ce post dépassait déjà 23 millions de vues et 124 000 mentions “j'aime”. Un compte crypto derrière l'alerte “Dans 42 heures, Internet s'éteindra.” Le message s'arrête là, sans la moindre source ni explication. Dimanche soir, la compagnie imputait elle-même ses déboires à une panne mondiale de Microsoft."
     },
     {
       "image": "",
@@ -4382,8 +4389,8 @@
       "source": "cert.ssi.gouv.fr",
       "date": "2026-12-15T00:00:00+00:00",
       "description": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "auto_summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-      "full_summary": "Objet : Vulnérabilité dans GitLab Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risque - Exécution de code arbitraire à distance Systèmes affectés - GitLab versions 19.5.x antérieures à 19.5.11 - GitLab versions 19.6.x antérieures à 19.6.4 - GitLab versions antérieures à 19.4.13 Résumé Une vulnérabilité a été découverte dans GitLab. Documentation - Bulletin de sécurité GitLab du 15 décembre 2026 https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/ - Référence CVE CVE-2026-151084 https://www.cve.org/CVERecord?id=CVE-2026-151084"
+      "full_summary": "Objet : Vulnérabilité dans GitLab Gestion du document Une gestion de version détaillée se trouve à la fin de ce document. Risque - Exécution de code arbitraire à distance Systèmes affectés - GitLab versions 19.5.x antérieures à 19.5.11 - GitLab versions 19.6.x antérieures à 19.6.4 - GitLab versions antérieures à 19.4.13 Résumé Une vulnérabilité a été découverte dans GitLab. Documentation - Bulletin de sécurité GitLab du 15 décembre 2026 https://docs.gitlab.com/releases/patches/patch-release-gitlab-19-6-4-released/ - Référence CVE CVE-2026-151084 https://www.cve.org/CVERecord?id=CVE-2026-151084",
+      "auto_summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2480242/raw",
@@ -4393,8 +4400,8 @@
       "source": "clubic.com",
       "date": "2026-12-14T20:18:00+00:00",
       "description": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Un suspect a été arrêté en Roumanie, mais le groupe n’a pas disparu pour autant.",
-      "auto_summary": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Un suspect a été arrêté en Roumanie, mais le groupe n’a pas disparu pour autant.",
-      "full_summary": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Baptisée « Dystopia », l’opération menée le 9 décembre contre Akira a permis de saisir ou de perturber plus de 300 serveurs et noms de domaine utilisés par le groupe, selon le bilan publié ce lundi par Europol et Eurojust et relayé par The Hacker News. Europol le présente comme un hébergeur « bulletproof », ces prestataires qui louent des serveurs en fermant les yeux sur ce qu’ils hébergent, au service d’Akira et d’autres groupes cybercriminels. Une PME du crime organisé, toujours en activité Contrairement à la plupart des gangs, qui louent leur logiciel à des affiliés contre une part des rançons, Akira fonctionne comme une entreprise, explique Europol."
+      "full_summary": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Baptisée « Dystopia », l’opération menée le 9 décembre contre Akira a permis de saisir ou de perturber plus de 300 serveurs et noms de domaine utilisés par le groupe, selon le bilan publié ce lundi par Europol et Eurojust et relayé par The Hacker News. Europol le présente comme un hébergeur « bulletproof », ces prestataires qui louent des serveurs en fermant les yeux sur ce qu’ils hébergent, au service d’Akira et d’autres groupes cybercriminels. Une PME du crime organisé, toujours en activité Contrairement à la plupart des gangs, qui louent leur logiciel à des affiliés contre une part des rançons, Akira fonctionne comme une entreprise, explique Europol.",
+      "auto_summary": "Une opération internationale coordonnée par Europol a frappé l’infrastructure d’Akira, l’un des gangs de ransomware les plus prolifiques de ces dernières années. Un suspect a été arrêté en Roumanie, mais le groupe n’a pas disparu pour autant."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2288157/raw",
@@ -4404,8 +4411,8 @@
       "source": "clubic.com",
       "date": "2026-12-14T19:43:00+00:00",
       "description": "C'est une nouvelle fuite de données qui touche une institution française. Cette fois, c'est le géant des laboratoires de biologie médicale Cerballiance qui fait les frais d'une cyberattaque.",
-      "auto_summary": "C'est une nouvelle fuite de données qui touche une institution française. Cette fois, c'est le géant des laboratoires de biologie médicale Cerballiance qui fait les frais d'une cyberattaque.",
-      "full_summary": "Et ce lundi 14 décembre, c'est le réseau de de laboratoires de biologie médicale Cerballiance qui doit à son tour faire son annonce. Sponsorisé Cerballiance annonce avoir détecté une faille de sécurité Cerballiance vient d'annoncer dans un communiqué avoir à son tour subi une faille de sécurité. Le réseau a par ailleurs indiqué à l'AFP, comme le rapporte Le Figaro, qu'un « accès non autorisé à des données administratives de certains de ses patients en Île-de-France a eu lieu récemment ». Les coordonnées et les numéros de sécurité sociale récupérés par le pirate Les pirates sont, dans cette opération, passés par un serveur utilisé par un prestataire de Cerballiance."
+      "full_summary": "Et ce lundi 14 décembre, c'est le réseau de de laboratoires de biologie médicale Cerballiance qui doit à son tour faire son annonce. Sponsorisé Cerballiance annonce avoir détecté une faille de sécurité Cerballiance vient d'annoncer dans un communiqué avoir à son tour subi une faille de sécurité. Le réseau a par ailleurs indiqué à l'AFP, comme le rapporte Le Figaro, qu'un « accès non autorisé à des données administratives de certains de ses patients en Île-de-France a eu lieu récemment ». Les coordonnées et les numéros de sécurité sociale récupérés par le pirate Les pirates sont, dans cette opération, passés par un serveur utilisé par un prestataire de Cerballiance.",
+      "auto_summary": "C'est une nouvelle fuite de données qui touche une institution française. Cette fois, c'est le géant des laboratoires de biologie médicale Cerballiance qui fait les frais d'une cyberattaque."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2486629/raw",
@@ -4415,7 +4422,8 @@
       "source": "clubic.com",
       "date": "2026-12-14T17:30:00+00:00",
       "description": "Sur un Wi-Fi public, en consultant votre banque ou en envoyant un document de travail, vos échanges sont chiffrés. Ce chiffrement repose sur des problèmes mathématiques qu'un ordinateur classique ne sait pas résoudre en un temps raisonnable. Un ordinateur quantique suffisamment puissant, en revanche, pourrait en venir ",
-      "auto_summary": "Sur un Wi-Fi public, en consultant votre banque ou en envoyant un document de travail, vos échanges sont chiffrés. Ce chiffrement repose sur des problèmes mathématiques qu'un ordinateur classique ne sait pas résoudre en un temps raisonnable. Un ordinateur quantique suffisamment puissant, en revanche, pourrait en venir"
+      "auto_summary": "Sur un Wi-Fi public, en consultant votre banque ou en envoyant un document de travail, vos échanges sont chiffrés. Ce chiffrement repose sur des problèmes mathématiques qu'un ordinateur classique ne sait pas résoudre en un temps raisonnable. Un ordinateur quantique suffisamment puissant, en revanche, pourrait en venir",
+      "full_summary": "Ce chiffrement repose sur des problèmes mathématiques qu'un ordinateur classique ne sait pas résoudre en un temps raisonnable. Pour les informations qui gardent leur valeur pendant des années (santé, finances, documents professionnels), la question se pose donc dès maintenant. Ce qu'apporte ExpressVPN, concrètement ExpressVPN a ajouté une couche post-quantique à l'établissement des clés de ses connexions, d'abord sur Lightway puis sur WireGuard, adopté avec cette protection. Comment activer la protection post-quantique Il n'y a pas d'option à cocher : la protection est active dès que l'application est à jour et que la connexion passe par Lightway ou WireGuard."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/08/Smartphone-1344x896.jpg",
@@ -4425,7 +4433,8 @@
       "source": "01net.com",
       "date": "2026-12-14T17:09:06+00:00",
       "description": "Jusqu'à 16,5% d'augmentation : c'est ce que redoute le cabinet d'analyse économique IDC pour les smartphones en 2027, après près de 30% cette année. Même chose pour les PC et ordinateurs portables, qui vont continuer à connaître de fortes hausses de prix.",
-      "auto_summary": "Jusqu'à 16,5% d'augmentation : c'est ce que redoute le cabinet d'analyse économique IDC pour les smartphones en 2027, après près de 30% cette année. Même chose pour les PC et ordinateurs portables, qui vont continuer à connaître de fortes hausses de prix."
+      "auto_summary": "Jusqu'à 16,5% d'augmentation : c'est ce que redoute le cabinet d'analyse économique IDC pour les smartphones en 2027, après près de 30% cette année. Même chose pour les PC et ordinateurs portables, qui vont continuer à connaître de fortes hausses de prix.",
+      "full_summary": "Ce rapport démontre que les ventes de smartphones et d’ordinateurs devraient continuer à baisser, mais surtout que les prix devraient continuer à augmenter. Moins d’un milliard de smartphones expédiés l’année prochaine (à des prix plus élevés) Chiffre assez choc : en 2027, le nombre de smartphones expédiés des usines pourrait atteindre 953 millions d’unités en 2027 (contre 1,09 milliard cette année). IDC explique que ce serait « la première fois depuis 2012 que le marché des smartphone passerait sous la barre du milliard d’unités livrées annuellement. Et cela ne va pas aller en s’arrangeant pour eux, puisqu’IDC explique que le prix de vente moyen d’un smartphone dans le monde a bondi de 28,7% en 2026 (il a atteint 586 dollars)."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2480728/raw",
@@ -4435,7 +4444,8 @@
       "source": "clubic.com",
       "date": "2026-12-14T16:54:00+00:00",
       "description": "Si beaucoup d'employés des start-ups de l'IA vivent une opulence exceptionnelle, elle ne les pousse semble-t-il pas à l'insouciance. Bien au contraire même, comme on le voit avec cette nouvelle tendance !",
-      "auto_summary": "Si beaucoup d'employés des start-ups de l'IA vivent une opulence exceptionnelle, elle ne les pousse semble-t-il pas à l'insouciance. Bien au contraire même, comme on le voit avec cette nouvelle tendance !"
+      "auto_summary": "Si beaucoup d'employés des start-ups de l'IA vivent une opulence exceptionnelle, elle ne les pousse semble-t-il pas à l'insouciance. Bien au contraire même, comme on le voit avec cette nouvelle tendance !",
+      "full_summary": "Si beaucoup d'employés des start-ups de l'IA vivent une opulence exceptionnelle, elle ne les pousse semble-t-il pas à l'insouciance. L'exemple d'Anthropic a montré combien l'IA pouvait faire exploser d'un coup les revenus de nombreuses personnes au sein d'une entreprise très jeune. Dans l'IA aujourd'hui en Californie, il y a ainsi de très nombreux employés qui sont devenus millionnaires, et même beaucoup plus pour certains. Cette tendance qui touche tout le secteur de l'intelligence artificielle serait encore plus observable chez les employés d'Anthropic et OpenAI."
     },
     {
       "image": "",
@@ -4464,8 +4474,8 @@
       "source": "lesnumeriques.com",
       "date": "2026-12-14T14:46:00+00:00",
       "description": "La Nasa, un laboratoire nucléaire, des tribunaux fédéraux et des dizaines de mairies américaines : deux pirates épaulés par l'intelligence artificielle ont forcé leurs serveurs en quelques heures, grâce à une faille Microsoft corrigée la veille. Ils se sont fait prendre en laissant traîner leurs propres carnets de bord",
-      "auto_summary": "La Nasa, un laboratoire nucléaire, des tribunaux fédéraux et des dizaines de mairies américaines : deux pirates épaulés par l'intelligence artificielle ont forcé leurs serveurs en quelques heures, grâce à une faille Microsoft corrigée la veille. Ils se sont fait prendre en laissant traîner leurs propres carnets de bord",
-      "full_summary": "Cyberattaque à la Nasa et sur un site nucléaire : l'IA a permis à deux pirates d'infiltrer 80 administrations américaines 3 Quatre jours après les révélations sur l'intrusion au Cyber Command du Pentagone, Reuters dévoile ce 14 décembre une autre vague d'attaques. Près de 80 administrations fédérales, d'États et locales y sont passées, dont la Nasa, le laboratoire nucléaire d'Oak Ridge et l'ancien site d'essais atomiques du Nevada. Faille NemesIIS : une seule requête pour prendre la main sur un serveur Microsoft a corrigé le 8 décembre une faille notée 9,8 sur 10 en gravité, baptisée NemesIIS. D'après Hudson Rock et SOCRadar, les deux pirates auraient potentiellement fait plus de 300 victimes."
+      "full_summary": "Cyberattaque à la Nasa et sur un site nucléaire : l'IA a permis à deux pirates d'infiltrer 80 administrations américaines 3 Quatre jours après les révélations sur l'intrusion au Cyber Command du Pentagone, Reuters dévoile ce 14 décembre une autre vague d'attaques. Près de 80 administrations fédérales, d'États et locales y sont passées, dont la Nasa, le laboratoire nucléaire d'Oak Ridge et l'ancien site d'essais atomiques du Nevada. Faille NemesIIS : une seule requête pour prendre la main sur un serveur Microsoft a corrigé le 8 décembre une faille notée 9,8 sur 10 en gravité, baptisée NemesIIS. D'après Hudson Rock et SOCRadar, les deux pirates auraient potentiellement fait plus de 300 victimes.",
+      "auto_summary": "La Nasa, un laboratoire nucléaire, des tribunaux fédéraux et des dizaines de mairies américaines : deux pirates épaulés par l'intelligence artificielle ont forcé leurs serveurs en quelques heures, grâce à une faille Microsoft corrigée la veille. Ils se sont fait prendre en laissant traîner leurs propres carnets de bord"
     },
     {
       "image": "https://www.actuia.com/storage/uploads/generated/11736-epej6vig-1200.jpg",
@@ -4555,8 +4565,8 @@
       "source": "clubic.com",
       "date": "2026-12-14T10:31:00+00:00",
       "description": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Objectif présumé : détourner les comptes des assistants IA pour en monnayer l'accès.",
-      "auto_summary": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Objectif présumé : détourner les comptes des assistants IA pour en monnayer l'accès.",
-      "full_summary": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Si les premières tentatives d’exploitation avaient déjà permis d'établir que les cybercriminels s'intéressaient aux identifiants des services d'IA, les dernières investigations menées par les chercheurs de Lupovis révèlent l'existence d'un second logiciel malveillant qui les prend pour cible prioritaire. Une erreur dans la génération du code de certains modules JavaScript permet en effet aux pirates de contourner les restrictions d'accès aux fichiers imposées par Vite, mais aussi de faire exécuter leurs propres instructions au serveur sans authentification préalable. Le logiciel malveillant pousse même ses recherches jusque dans le trousseau de sécurité de macOS pour récupérer les…"
+      "full_summary": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Si les premières tentatives d’exploitation avaient déjà permis d'établir que les cybercriminels s'intéressaient aux identifiants des services d'IA, les dernières investigations menées par les chercheurs de Lupovis révèlent l'existence d'un second logiciel malveillant qui les prend pour cible prioritaire. Une erreur dans la génération du code de certains modules JavaScript permet en effet aux pirates de contourner les restrictions d'accès aux fichiers imposées par Vite, mais aussi de faire exécuter leurs propres instructions au serveur sans authentification préalable. Le logiciel malveillant pousse même ses recherches jusque dans le trousseau de sécurité de macOS pour récupérer les…",
+      "auto_summary": "Trois variantes d'un même malware exploitant une faille critique dans l'outil de développement web Vite ont été repérées en moins de sept heures ce samedi. Objectif présumé : détourner les comptes des assistants IA pour en monnayer l'accès."
     },
     {
       "image": "",
