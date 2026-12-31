@@ -1,9 +1,14 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 96,
-    "failed": 20,
+    "successful": 105,
+    "failed": 11,
     "sources": [
+      {
+        "source": "frandroid.com",
+        "ok": true,
+        "articles": 15
+      },
       {
         "source": "numerama.com",
         "ok": true,
@@ -15,34 +20,19 @@
         "articles": 30
       },
       {
-        "source": "01net.com",
-        "ok": true,
-        "articles": 30
-      },
-      {
         "source": "maddyness.com",
         "ok": true,
         "articles": 10
       },
       {
-        "source": "frandroid.com",
-        "ok": true,
-        "articles": 15
-      },
-      {
-        "source": "usinenouvelle.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "home-assistant.io",
-        "ok": true,
-        "articles": 20
-      },
-      {
         "source": "clubic.com",
         "ok": true,
         "articles": 50
+      },
+      {
+        "source": "01net.com",
+        "ok": true,
+        "articles": 30
       },
       {
         "source": "frandroid.com",
@@ -50,9 +40,9 @@
         "articles": 15
       },
       {
-        "source": "clubic.com",
+        "source": "actuia.com",
         "ok": true,
-        "articles": 50
+        "articles": 15
       },
       {
         "source": "01net.com",
@@ -65,24 +55,19 @@
         "articles": 16
       },
       {
+        "source": "lesnumeriques.com",
+        "ok": true,
+        "articles": 40
+      },
+      {
         "source": "automationworld.com",
         "ok": false,
         "articles": 0
       },
       {
-        "source": "actuia.com",
+        "source": "clubic.com",
         "ok": true,
-        "articles": 15
-      },
-      {
-        "source": "pv-magazine.fr",
-        "ok": true,
-        "articles": 10
-      },
-      {
-        "source": "lesnumeriques.com",
-        "ok": true,
-        "articles": 40
+        "articles": 50
       },
       {
         "source": "blogdumoderateur.com",
@@ -90,9 +75,9 @@
         "articles": 30
       },
       {
-        "source": "controleng.com",
-        "ok": false,
-        "articles": 0
+        "source": "home-assistant.io",
+        "ok": true,
+        "articles": 20
       },
       {
         "source": "neozone.org",
@@ -100,24 +85,34 @@
         "articles": 20
       },
       {
+        "source": "pv-magazine.fr",
+        "ok": true,
+        "articles": 10
+      },
+      {
+        "source": "controleng.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "lembarque.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "usinenouvelle.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
         "source": "controlglobal.com",
         "ok": false,
         "articles": 0
       },
       {
-        "source": "news.google.com",
+        "source": "cert.ssi.gouv.fr",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 40
       },
       {
         "source": "waterworld.com",
@@ -130,19 +125,54 @@
         "articles": 0
       },
       {
+        "source": "cert.ssi.gouv.fr",
+        "ok": true,
+        "articles": 40
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
         "source": "news.google.com",
         "ok": true,
         "articles": 1
       },
       {
-        "source": "cert.ssi.gouv.fr",
+        "source": "news.google.com",
         "ok": true,
-        "articles": 40
+        "articles": 3
       },
       {
-        "source": "cert.ssi.gouv.fr",
+        "source": "news.google.com",
         "ok": true,
-        "articles": 40
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -150,29 +180,9 @@
         "articles": 2
       },
       {
-        "source": "lembarque.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
         "source": "news.google.com",
         "ok": true,
         "articles": 4
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 45
       },
       {
         "source": "automation.com",
@@ -181,18 +191,8 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
+        "articles": 46
       },
       {
         "source": "news.google.com",
@@ -216,7 +216,17 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -236,7 +246,17 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 20
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -252,42 +272,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 20
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 8
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 8
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 7
       },
       {
         "source": "news.google.com",
@@ -297,27 +282,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
         "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
       },
       {
         "source": "plcopen.org",
@@ -327,6 +292,71 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 6
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 8
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
@@ -370,11 +400,6 @@
         "articles": 0
       },
       {
-        "source": "industrialcyber.co",
-        "ok": true,
-        "articles": 9
-      },
-      {
         "source": "news.google.com",
         "ok": true,
         "articles": 0
@@ -392,26 +417,6 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
         "articles": 0
       },
       {
@@ -463,11 +468,6 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -492,27 +492,27 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 2
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
+        "articles": 20
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 9
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 3
+        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -527,7 +527,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 3
       },
       {
         "source": "news.google.com",
@@ -541,12 +541,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
+        "ok": true,
         "articles": 0
       },
       {
@@ -580,14 +575,19 @@
         "articles": 50
       },
       {
+        "source": "industrialcyber.co",
+        "ok": true,
+        "articles": 9
+      },
+      {
         "source": "industrie-techno.com",
         "ok": false,
         "articles": 0
       }
     ]
   },
-  "updated_at": "2026-12-31T02:31:46.035759+00:00",
-  "successful_feeds": 96,
+  "updated_at": "2026-12-31T03:00:26.259238+00:00",
+  "successful_feeds": 105,
   "articles": [
     {
       "image": "",
@@ -663,12 +663,57 @@
     },
     {
       "image": "",
+      "title": "E 9F6 PV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5aDRseEM5Y2tVUlcwRHJWZ2xKQTUyRW1EZFBSeGpyeWo5MHFQTWVaRHlFcFRBUzNaVkxTRzEzcjVOVlRUUGZkaUxTN3dldDREb2VjQlEwalAwM2psZ3lZLWtZcklaeTQ?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-26T03:12:35+00:00",
+      "description": "E 9F6 PV ABB"
+    },
+    {
+      "image": "",
+      "title": "MCRC031ATWG",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DdkpKZDlZZFhyWHp1WHBmTGJYdVp2ODdPUEVraUxvY3dwT3lkdDFPOHJES2R0TEJkcEphQUVEZTVhb3BQRTJDdGp0LTRjQnRFWW9PSnU5d3RPR1JMclRlOHN2NDdqeUk?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-26T01:16:08+00:00",
+      "description": "MCRC031ATWG ABB"
+    },
+    {
+      "image": "",
+      "title": "FS401MK-B16/0.03",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mV2hZa0NlYldWX1o5TVFvdmFqQ0YzVmxsQTNYeHA2YU1rbEZJdEpXUUZSeV9MREFvRnRidEVER2hiZGV3VjhnNXdnM2NVOFNGZnNYTF9oTDBhMU82SzhNZEFEQUJGc2pKWmZB?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-26T00:10:56+00:00",
+      "description": "FS401MK-B16/0.03 ABB"
+    },
+    {
+      "image": "",
+      "title": "LS20P22B11-U01",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90UTZHdVV6eDJYSVZpLVZ1akEwQjNoRFNZZEw5RVgwRGp2U0JUTUFubXFxeHFhZG5pTlhmQkxUeG1WMjVGdS1RbUppZklvd3FxaFItX21VT01Zb1pRM1F2eDhpdUJhQjQ?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-25T22:14:26+00:00",
+      "description": "LS20P22B11-U01 ABB"
+    },
+    {
+      "image": "",
       "title": "OCP Maintenance Solutions recrute des ingénieurs en électronique, logiciel embarqué et intelligence artificielle",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa2dGcUFHeDZ1dFhOTzJWSWxNc0FNMUJNcTNGaEluY2hramtpR1lfSkZTMUFSdWVnX1k1M0FBZXJHMGdJV19wRkJNd2hKUkhkR3Vya1NRa0J4WkZ2bG80Y3FOSFk5aGNMWE5VZHlvM3pobWdKLTY1MHpfckV6Tl9fM1d4Z29SaVdPM2JnTVBqUjYzOUVLekExUEtFd0tkank5ZmppZlY2RmtBaWU5U1JwSkV3UGV5ZkxvY1NtS3JJSmJYamlGQkxUX3B2SWZzVWlndDlMTl9DbzNWbDg?oc=5",
       "category": "Automatisme",
       "source": "Dreamjob.ma",
       "date": "2026-12-25T08:00:00+00:00",
       "description": "OCP Maintenance Solutions recrute des ingénieurs en électronique, logiciel embarqué et intelligence artificielle Dreamjob.ma"
+    },
+    {
+      "image": "",
+      "title": "AF96-30-22-12",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4REd1VVExRFhEZ2twV1RRWTNQdFg3NXJWbXNIN1BLZUZHa0NkMnkwRmxpaUVQNTNQYjRKZ3B2Yk4xV2RLR1NJR0g2cDJjREp2dWdKUmZ2SlRoellGR1lqamhfTVY3dHc?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-25T07:48:26+00:00",
+      "description": "AF96-30-22-12 ABB"
     },
     {
       "image": "",
@@ -979,6 +1024,15 @@
     },
     {
       "image": "",
+      "title": "AS12-30-10-26",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUEdWOFBUbXRDbHZxWDFvdkpjNDBiT1ZRZFdwRnRidmNfZXE2d05wUWtVN1MzNkVXY1NBdzBSdUpJY09yTnlrUUFKQVFnYjZpTmNJOTlNVzFDaEgyU2lZY2k0N1B4X3c?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-16T18:43:45+00:00",
+      "description": "AS12-30-10-26 ABB"
+    },
+    {
+      "image": "",
       "title": "Aéronautique et Défense : la pénurie de compétences freinera-t-elle la montée en puissance industrielle ?",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZnNZSWRHQWRPcWtqaTN5N1lVSTEyeEROYXp4alB2eDYxZlRuaFdFTGJGUUc2a19jSHVkblhxWnNObDlESkxVTi1jejRLRjJLbzJLeFNsX0pZYW1PTVd1dWpCZ3FLd3FsSUd1UWJYdHduT2p5WlJ5Qk9La2hITmtKRVFXclgzeHRveVRqSE5qYmlSajVTSEs5X25JNE5tdDJDc2ltOWdtVWVuNDZ4OTg5WHVsVmlHLS00R0cydkJOUkFZcXYtdHNPdE15NHFYUjJaVUt3azY3MTd0UWRGN0Q3Y19teTlPZS1ISnMzZTViTE5oS01VRllKcnppQ1c?oc=5",
       "category": "Automatisme",
@@ -1060,6 +1114,15 @@
     },
     {
       "image": "",
+      "title": "LX CONNECT EDGE ou SaaS : quelle architecture pour la cybersécurité de vos réseaux d'eau et HVAC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQlNMNGFOckkxTndrempVSFBFd2N1UXFTcl83bWJPRk9Bb0w4WGpiMGpSMWo2a0JKYnMzZlJtR0R0TVZ6TkNISlVqSDFuU3ZJQ1ZIRkdoZXBMaDhmemVobDZvVGlUVzJ0VjkyYlhURmN1SmVzTU9GRlBHckI0ZGNqbTNKdi1qU3JQT3dVS0pkTGY4YkNkQUtFa3BHSm9jUEFfN2lXQw?oc=5",
+      "category": "Automatisme",
+      "source": "Lacroix Environment",
+      "date": "2026-12-12T03:58:09+00:00",
+      "description": "LX CONNECT EDGE ou SaaS : quelle architecture pour la cybersécurité de vos réseaux d'eau et HVAC Lacroix Environment"
+    },
+    {
+      "image": "",
       "title": "Drivers for SIMATIC IPC, SIMATIC Tablet PC and SIMATIC Field PG",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUFV3V1RHRUhON1BoZVdNMDNnbC1uUzkwZWVydHBGUWxXNjg4cDhqZmVwdF96V0QtZ3UxOEREQ1ZQX1g3dXVUOFptUmxYM2s1SVZqV0Y2dXB6ZW4xSWtweFF5dGFZeTdNMGpEUkZMYXJwOW9tNjJ2d0psTDRSaFNVZXFoOUxMb3pka0hIb05EV1lXcThQaHJrYU5mZFNhNGhod1RjZ1pCMlpWbjhidTFQRXRmb29ja01UN0FLa1NLVjNUUWtQVGdybHZSdFd4Z1hKMFlUSl8xY2VUUQ?oc=5",
       "category": "Automatisme",
@@ -1096,15 +1159,6 @@
     },
     {
       "image": "",
-      "title": "Image-Downloads for SIMATIC HMI Operator Panels: Unified Comfort Panels - ID: 109825605",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPejEtYlpVbmtoVmZIZXl6eE9nOEFOZFlGcGNRZGxFR2t3d25GVzFIWFk2aHlWa3E3QjhyLTBGaVFsZHpCUkluZ1BnOWdNNnRXdHhVXzR0TzNVWGZwMFRDWktvV2Q3aTFyMnVsRHBqTXlOSjRyQTU2R1dndS1pZUVHbk9UZ0poRW9LcEduVFZGOTZDeWFDZ2s4ME8wbXZJWUt3VGZHcVNfUHFBdGNpUHV2MGNzTE91SnNVSXRNY3Myek1tVGFwdlk4VEJiTldjNlY4QmFseHJ1eVBzankyQlVZX09ZNEw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens",
-      "date": "2026-12-11T08:00:00+00:00",
-      "description": "Image-Downloads for SIMATIC HMI Operator Panels: Unified Comfort Panels - ID: 109825605 Siemens"
-    },
-    {
-      "image": "",
       "title": "Et si vos instruments de mesure avaient plus à vous dire ?",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWk5sOWJSbHhuSkswbnpZb3ItUU5QM281eWdFQ0UweVhQeDlKVjZ6YnJQdUxrVzI4RkZMel9NRVlQSmlsNk9TSElCVVhOcVhxUHIxaFFRM0JHSkM2Uy1NaElBOXF0clEySEZ6RUpKdklDS2RkTUpLdUVmZl9Ua0VvVDJPVjZ0Z3hnQTZ4VmdkLWFBUTR0THZoQ2pUWUNBN3FRa0NZX19UWWpRYVAyQ1pBYXdPTzN3NVY5WGVMYlotRF9rQQ?oc=5",
       "category": "Automatisme",
@@ -1133,6 +1187,15 @@
     },
     {
       "image": "",
+      "title": "Un salarié de l'industrie sur cinq a plus de 55 ans : « Les entreprises doivent reprendre la main sur la formation des ingénieurs",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOU9NY0FDYWFCbUtSUzQ4SkVNWWRQcFBTYmxXQlRHcV9LR1V4TlQ1Mm9NX2hjMlQ4aWtjdmtUYnFvaE0wOGFkVEdDMDRLYnNTMUVvYTg0X3EtcmJYZFJtZzVFWW5HZ0FqQ2pJRTFpRXZjWW9XRlBKbXRKM09JdzBkaEhJWFBvQUk2bDFybTdCRFh1cTZPSEtta2xUTmYtOVhWMC05NllNek11T0Q2cVg1VGNvLVBQbHFpbTAtaUNvQ0JGeDVQR1p1VDBCV245NkJzd1dLVzc0bUo5VnRkbWZzWkdBdGRNaTBKQkM5QUtJVTFvdDBYUzIzZjk5VzZnTzhHdWdhU1ZjQQ?oc=5",
+      "category": "Automatisme",
+      "source": "Les Echos",
+      "date": "2026-12-10T08:00:00+00:00",
+      "description": "Un salarié de l'industrie sur cinq a plus de 55 ans : « Les entreprises doivent reprendre la main sur la formation des ingénieurs Les Echos"
+    },
+    {
+      "image": "",
       "title": "Boston Dynamics Atlas : les secrets technologiques des articulations électriques",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXNhTTFraDlEbHJ2ZXZocGJVVHVXZmpsc1lEZkRQY21ZUngya3N6bmRMMVpjSmVoYkVOWEtMYUVxcEVOQl9BUGEtMmhpZHI5djBZNzNXbDYtazBQTVZRTE44SkV6UE1SR2dBNG5HMzh3YktFeXRlSnJlTllHUTdTelJDOUpHWWRhTzh5aWhKV0IzVzdiMjJZYjVpcEUxdXZCcVg4?oc=5",
       "category": "Automatisme",
@@ -1148,15 +1211,6 @@
       "source": "Techniques de l'Ingénieur",
       "date": "2026-12-10T08:00:00+00:00",
       "description": "Les thèses du mois : « Les micro-usines : rupture industrielle ou levier de compétitivité ? » Techniques de l'Ingénieur"
-    },
-    {
-      "image": "",
-      "title": "Un salarié de l'industrie sur cinq a plus de 55 ans : « Les entreprises doivent reprendre la main sur la formation des ingénieurs",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOU9NY0FDYWFCbUtSUzQ4SkVNWWRQcFBTYmxXQlRHcV9LR1V4TlQ1Mm9NX2hjMlQ4aWtjdmtUYnFvaE0wOGFkVEdDMDRLYnNTMUVvYTg0X3EtcmJYZFJtZzVFWW5HZ0FqQ2pJRTFpRXZjWW9XRlBKbXRKM09JdzBkaEhJWFBvQUk2bDFybTdCRFh1cTZPSEtta2xUTmYtOVhWMC05NllNek11T0Q2cVg1VGNvLVBQbHFpbTAtaUNvQ0JGeDVQR1p1VDBCV245NkJzd1dLVzc0bUo5VnRkbWZzWkdBdGRNaTBKQkM5QUtJVTFvdDBYUzIzZjk5VzZnTzhHdWdhU1ZjQQ?oc=5",
-      "category": "Automatisme",
-      "source": "Les Echos",
-      "date": "2026-12-10T08:00:00+00:00",
-      "description": "Un salarié de l'industrie sur cinq a plus de 55 ans : « Les entreprises doivent reprendre la main sur la formation des ingénieurs Les Echos"
     },
     {
       "image": "",
@@ -1286,6 +1340,33 @@
     },
     {
       "image": "",
+      "title": "L’intelligence artificielle dans la taille du marché militaire, part, rapport, 2034",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmpuOTRnbzg1a0VXUU5ZR1o3MXotMk1QYWxueTJtR1FRZjJiZm9YTXpWLTBhZ2tsOXd2V2ItX2l0akFrekgwWmZ1RDNhNW14ajg3WHdORmtqRHJxUG45bmgtNkU2R1U5TE4zRFlTNFFRUVFYbVBQNjR2OFlIVTJoWjRWQnJ0Si1TWGU5S3ktNGkzZTItZldj?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "L’intelligence artificielle dans la taille du marché militaire, part, rapport, 2034 Fortune Business Insights"
+    },
+    {
+      "image": "",
+      "title": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01YWI0cEVfR3hzWE1SMmxXRVFzc05uN05CQUpLaW9zUnE3S0Z5Rl9LYUxfQWNGcTBpUTZ3WldqU2N3YnhrQkRod2wxVUROaXdzMnptbUY1eVBaMEhLOTB4UVNGSkY2WGpuaTZyNG9iRlBrcDlnaDY1ajhB?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034] Fortune Business Insights"
+    },
+    {
+      "image": "",
+      "title": "Rapport sur la taille et la part du marché de l’Internet des objets [2034]",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWxRN1ZWaEpLcnV5UkJPYWlvSWVTQTQ2bmE1MlNrRVJfbG55TDNTUDR0QUxMVS1CRG5WSS1vTVExVld3RjdHMXV5M0hUWmZvRWU4TnFkTjdxRWJ6d0p0em1sZ3I3dEN1bkdmMzgtOERXTVU0NHdzM0Zub1lpRWZySWF2NTg0NG8wQkl2eU4zVnhpWnoxOEwxYWxOM3U?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Rapport sur la taille et la part du marché de l’Internet des objets [2034] Fortune Business Insights"
+    },
+    {
+      "image": "",
       "title": "IA intégrée dans des robots industriels : « Produire en Europe pourrait redevenir plus compétitif qu'importer de Chine",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSGlrZ0JRUk5TMEpQNUtCUkRKY0N5Q281dGN6TG1mU0o2Q3BEalg0RzFUblBObWpTWlB4cHJyNTFIZ2c1WnhvS3EzVzU3eUw3TDlxZVlGMjFfMTlIbE5LTXJCU3BPRHRrNUZSdk5WWlJiYk5zQXlIVWprMFRqNGxPS2NDTFY4UU5HM0xzendxbDJsd0lrdENaMFpwZ0NZWEFyTHYzNHlpOUNnOHBveTNnUXlUR3NOMnIyMDNrTUlfWjF0T29EUUFhY21seFVRUGg0MVJqUXRqNDFmRTExd25MVXI3UWM1bHloZVFMV3RuNUwwQ2Nnd2VieA?oc=5",
       "category": "Automatisme",
@@ -1319,33 +1400,6 @@
       "source": "Fortune Business Insights",
       "date": "2026-12-07T08:00:00+00:00",
       "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "L’intelligence artificielle dans la taille du marché militaire, part, rapport, 2034",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZmpuOTRnbzg1a0VXUU5ZR1o3MXotMk1QYWxueTJtR1FRZjJiZm9YTXpWLTBhZ2tsOXd2V2ItX2l0akFrekgwWmZ1RDNhNW14ajg3WHdORmtqRHJxUG45bmgtNkU2R1U5TE4zRFlTNFFRUVFYbVBQNjR2OFlIVTJoWjRWQnJ0Si1TWGU5S3ktNGkzZTItZldj?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "L’intelligence artificielle dans la taille du marché militaire, part, rapport, 2034 Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01YWI0cEVfR3hzWE1SMmxXRVFzc05uN05CQUpLaW9zUnE3S0Z5Rl9LYUxfQWNGcTBpUTZ3WldqU2N3YnhrQkRod2wxVUROaXdzMnptbUY1eVBaMEhLOTB4UVNGSkY2WGpuaTZyNG9iRlBrcDlnaDY1ajhB?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034] Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Rapport sur la taille et la part du marché de l’Internet des objets [2034]",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWxRN1ZWaEpLcnV5UkJPYWlvSWVTQTQ2bmE1MlNrRVJfbG55TDNTUDR0QUxMVS1CRG5WSS1vTVExVld3RjdHMXV5M0hUWmZvRWU4TnFkTjdxRWJ6d0p0em1sZ3I3dEN1bkdmMzgtOERXTVU0NHdzM0Zub1lpRWZySWF2NTg0NG8wQkl2eU4zVnhpWnoxOEwxYWxOM3U?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Rapport sur la taille et la part du marché de l’Internet des objets [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1548,6 +1602,15 @@
     },
     {
       "image": "",
+      "title": "6AV2124-0JC01-0AX0",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDBYcHJxTURmbTg0S0JkbDk5NlF1Skx0bVdZby1feXZwQlU0eG03bWNMelRhVHV1WHotc0NlSFZZeU5ZYVdIWWk4TFlIUFJlZW1Cc2pQQUhOTzRHY01Rc3VmSDI1N3hJOTFIY3VCX1ZDdFF1RzVvU25zSVNwS2puQXV1UzlvQWk5ZWw1TFlBRW45NEtPWU13RDB6d0s?oc=5",
+      "category": "Automatisme",
+      "source": "Siemens SiePortal",
+      "date": "2026-09-02T08:05:19+00:00",
+      "description": "6AV2124-0JC01-0AX0 Siemens SiePortal"
+    },
+    {
+      "image": "",
       "title": "3RH2131-1BB40",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYnU2dGI5R3lJcl9nVElHNHRhSFA1OFJwM0N1d3FzeHptOEp3bE13anBMalFjX3JheVd5Q3Z4Wk5kTUkyY3Jzcjl5MlNRR3plYlVjQjg0dUloRFdkRzdsbzVLV2dUMEl0TzZmcTF4VzVtU2dpUHhpMDZfTHVJNTlOLUJrRzI3ZmJLbU5GcHRpQmRja0dYOXc?oc=5",
       "category": "Automatisme",
@@ -1596,9 +1659,9 @@
       "title": "6EP3436-8SB00-2AY0",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHBzTGNENF9qM0ljb3MwNmgwQlUwOVY1NTgxLWJZT2NjVms4SjdyVmZ2Z1d3enhRWHRLMk9IWENGMWIyeHZtMG9DTWVOWVNsV2ZjSTE2WEdibkk0SURab3ppRzZZem55VUZuSFUxX3NrM0JMTEdXUkpMaWEweEhNdi1nOA?oc=5",
       "category": "Automatisme",
-      "source": "Siemens SiePortal",
+      "source": "Siemens",
       "date": "2026-05-18T09:39:25+00:00",
-      "description": "6EP3436-8SB00-2AY0 Siemens SiePortal"
+      "description": "6EP3436-8SB00-2AY0 Siemens"
     },
     {
       "image": "",
@@ -1617,15 +1680,6 @@
       "source": "Siemens",
       "date": "2026-05-14T07:09:56+00:00",
       "description": "SIMATIC HMI TP1500 Comfort - 6AV2124-0QC02-0AX1 Siemens"
-    },
-    {
-      "image": "",
-      "title": "6AV2124-0GC01-0AX0",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLUtCd2VnYkliUmtlWFFsdzMzblQ0NDZHRTFnbk9qdWJ1czROMGRjT1lqd1dicHYzZXlmT2JIR3YzdjRxZTg0MzlSOWY0dy0zV1BGTW11QkQwZS1ibjRlbFJROGt1Sm9MYmh0c0V5bk1CaVV2Wm9zb2RTajVscUhodXRlaWV6SHJLXzYxNU9HMXY5Sm5kVWJwcDdQRmw?oc=5",
-      "category": "Automatisme",
-      "source": "Siemens SiePortal",
-      "date": "2026-05-03T18:41:50+00:00",
-      "description": "6AV2124-0GC01-0AX0 Siemens SiePortal"
     },
     {
       "image": "",
@@ -1715,7 +1769,8 @@
       "category": "Automatisme",
       "source": "Schneider Electric",
       "date": "2021-12-10T12:52:04+00:00",
-      "description": "Preventa XPS-MC - contrôleur sécu - 24Vcc - 32 entrées - signal. 46 DEL Schneider Electric"
+      "description": "Preventa XPS-MC - contrôleur sécu - 24Vcc - 32 entrées - signal. 46 DEL Schneider Electric",
+      "related_sources": []
     },
     {
       "image": "",
@@ -1734,6 +1789,15 @@
       "source": "areal-topkapi.com",
       "date": "2020-11-26T18:27:02+00:00",
       "description": "Module bilans du logiciel de supervision industrielle Topkapi areal-topkapi.com"
+    },
+    {
+      "image": "",
+      "title": "WAGO France",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9yNXNzTTgwUm5jbjhFNkRuWjM4b256NENGVzJqZFozSXhrMENuNC1nOHFnbEk1WDdFZ3BBVA?oc=5",
+      "category": "Automatisme",
+      "source": "WAGO",
+      "date": "2018-09-26T05:59:21+00:00",
+      "description": "WAGO France WAGO"
     },
     {
       "image": "",
@@ -2182,6 +2246,15 @@
       "full_summary": "Date de sortie, histoire, casting, images… Voici tout ce qu'il faut savoir sur The Legend of Zelda. L'histoire du film Adapté de la licence de jeu vidéo La Légende de Zelda, ce film va revenir aux origines des trois possesseurs de la Triforce (Link, Zelda et Ganondorf). C'est le réalisateur Wes Ball (La Planète des singes : Le Nouveau Royaume) qui est aux manettes de ce film dont le scénario est écrit par Derek Connolly (Pokémon : Détective Pikachu) et T.S. Voici le casting connu du film : - Benjamin Evan Ainsworth : Link - Bo Bragason : Zelda - Uli Latukefu : Ganondorf - Dichen Lachman : Impa - Simon Helberg : le marchand Terry - Yvonne Strahovski : la reine - Sam Neill : le roi Rhoam Les images de The Legend of Zelda - Regardez la bande-annonce du film : - L'affiche du film :"
     },
     {
+      "image": "",
+      "title": "Les premiers appareils Shelly passent à Thread, avec quelques compromis",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOWhSdUZRdVZZX3BUVmFWQXRQX3FmYjRfQmJrX1JTUVBqQ3Q4TFJoV3N1T3J3N19uSmM3ZVJDNmY3SmlHcmY0am1ZZXh6RmpkTEVsdzQ0SjBJWks1VkVmRThjaDdnTlhJZk5BUjVZUHk5MlgwSzVXUklpYk9UNWdVam9tQ1JqdXZOUkgtQWpsN1ZEUmlNc19LeFpGbkY5UGhUMkY5VnA4NnN4SXByTWY4blVVZw?oc=5",
+      "category": "Domotique",
+      "source": "iGeneration",
+      "date": "2026-12-30T14:56:00+00:00",
+      "description": "Les premiers appareils Shelly passent à Thread, avec quelques compromis iGeneration"
+    },
+    {
       "image": "https://www.01net.com/app/uploads/2026/12/France-1344x896.jpg",
       "title": "Cyberattaque de l’Assemblée nationale : des données sensibles potentiellement volées, le gouvernement prend la parole",
       "url": "https://www.01net.com/actualites/cyberattaque-de-lassemblee-nationale-des-donnees-sensibles-potentiellement-volees-le-gouvernement-prend-la-parole.html",
@@ -2443,6 +2516,15 @@
       "description": "Un fichier chiffré, une clé gardée au chaud sur les serveurs d’Anthropic et aucune ligne dans les notes de version. Forcément, quelqu’un a fini par l’ouvrir.",
       "full_summary": "Le fichier s’appelle umber-finch.bin, et il était livré avec Claude Desktop, l’application pour ordinateur d’Anthropic. En analysant le code du fichier, une équipe de développeurs à l’origine de plusieurs extensions non officielles pour Claude, a découvert qu’il contenait un module d’inspection de l’appareil jamais mentionné aux utilisateurs. Environ trente secondes après la connexion, l’application demandait une clé temporaire aux serveurs d’Anthropic. En juillet, Anthropic retirait de Claude Code un bout de programme discret qui vérifiait si l’utilisateur se trouvait en Chine.",
       "auto_summary": "Un fichier chiffré, une clé gardée au chaud sur les serveurs d’Anthropic et aucune ligne dans les notes de version. Forcément, quelqu’un a fini par l’ouvrir."
+    },
+    {
+      "image": "",
+      "title": "Black Friday 2026 : Nuki, serrures connectées et caméras IP déjà en promo",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MZ1BLcTA0b1R5a0NqLTJtQnQ3Mkl3bTkyT04zUUpJaVJtcnVDMEI3cUZReUgxMjZkTGQ2VC1aWXRNV2swQzFfNFliMlpJY0V5elVMLTV2aWdjNkxCcWltZmM1anV0cVQ0NW80bmJaNjRrXzDSAXhBVV95cUxObU5tRS1EUy1haHcwRVh0WTF1WjUyVHlXM0FqaGtaQWRndjJjN0JUdURHdzZ0NFBNWHFPM1ZfRmZETUw1d2dsVzZVUWpncFZjNXo2YzgzeTUwbzBCOXpTX2FYVEFTdmtaNHkySUVtMEQwNGJDZTQ0UzE?oc=5",
+      "category": "Domotique",
+      "source": "Domo-blog.fr",
+      "date": "2026-12-30T13:11:06+00:00",
+      "description": "Black Friday 2026 : Nuki, serrures connectées et caméras IP déjà en promo Domo-blog.fr"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128046-1344x896.jpg",
@@ -2993,6 +3075,15 @@
       "auto_summary": "La saison du piratage continue et cette fois, c'est Canal+ qui en a été victime ! Ce mardi 29 décembre, certains abonnés ont eu la joie de recevoir un mail les avertissant d'un \"incident de sécurité\"."
     },
     {
+      "image": "",
+      "title": "PSOC Control C1 : le microcontrôleur Infineon des moteurs",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU0hxd1NneUk0YjBZVFJudjBfTjhZRmNnaGowSUhWV09ORFgxcTdfSU5YelFvTlQ1TDRLV2EwYU5jTFpKS1NXNzRSNHloeTdvOVpZT0RBS055VWRmQ2JWN29iWGxVR3lXSFNJZ2kyREtEeTBiajVUUHRieW1qWk1YeDhiZUR6LVNLQ3JXNTFNVzZvV0x5bEE?oc=5",
+      "category": "Innovation",
+      "source": "Elektor",
+      "date": "2026-12-30T09:00:00+00:00",
+      "description": "PSOC Control C1 : le microcontrôleur Infineon des moteurs Elektor"
+    },
+    {
       "image": "https://pic.clubic.com/v1/images/2433292/raw",
       "title": "Intel Core Ultra 4970K et 4870K BFC : premiers prix révélés, 144 Mo de cache et moins cher que le Ryzen 9 9950X3D",
       "url": "https://www.clubic.com/actualite-646180-intel-core-ultra-4970k-et-4870k-bfc-premiers-prix-reveles-144-mo-de-cache-et-moins-cher-que-le-ryzen-9-9950x3d.html",
@@ -3426,6 +3517,15 @@
     },
     {
       "image": "",
+      "title": "VIEWE DeskNob, une molette domotique Wi-Fi 6 et Bluetooth 5.4 à moins de 50 dollars",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZFVuY05mTHJjN2o0Z1A4SnBuMlV6d2JnYk1lQXNURlhqeTZYUGY2ckdQcmg2UnA0N1VLVmlQaHVXZHJuZVBLUWg5aVdxWkRMdWxQcFB2QlpWQUgzbFZVczdaRHUzb2p5aVl2bDJ4ejJSWFlCQ3p1NktxQXdhSHpPb0Y3YzVHUjVQTXlyT1pBajBuSThn?oc=5",
+      "category": "Domotique",
+      "source": "Planet Sans Fil",
+      "date": "2026-12-29T18:05:09+00:00",
+      "description": "VIEWE DeskNob, une molette domotique Wi-Fi 6 et Bluetooth 5.4 à moins de 50 dollars Planet Sans Fil"
+    },
+    {
+      "image": "",
       "title": "Cette bague connectée vous répond en stimulant électriquement votre peau",
       "url": "https://www.neozone.org/innovation/cette-bague-connectee-vous-repond-en-stimulant-electriquement-votre-peau/",
       "category": "Actualités générales",
@@ -3642,6 +3742,15 @@
       "auto_summary": "BYD prend tout le monde de court en déployant son système de conduite autonome sur ses modèles les moins chers. À la surprise générale, le logiciel ne demande aucun supplément en étant gratuit à vie. De quoi donner des sueurs froides au FSD de Tesla."
     },
     {
+      "image": "",
+      "title": "Aurinkokarhu et Futureal Energy Partners visent 3 GW de stockage en Finlande",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdURRYWczQWN6V0lyZDRfMTJDNHQ4bXJuUkMyYUpGUlBTZlNlX24yR0NSRVBxSWx4SC1jUG1qWVhoTl9WME5PbmJwMDdfRWdvdzg5T1R2V3pSY3k4eGNUakl3WHR2RDVqUm5jZ3BXcWFMX3hXRHdjNXlDS1lZdW0zbWkyX2FneThvYmVkMU93ZkdjS1ZzV3dpZEs4UjBvMEtEakNFZw?oc=5",
+      "category": "Électricité",
+      "source": "energynews.pro",
+      "date": "2026-12-29T12:18:14+00:00",
+      "description": "Aurinkokarhu et Futureal Energy Partners visent 3 GW de stockage en Finlande energynews.pro"
+    },
+    {
       "image": "https://www.01net.com/app/uploads/2026/12/Hotel-1344x896.jpg",
       "title": "Un site de réservation d’hôtel victime d’une cyberattaque : les clients déjà ciblés par des arnaques",
       "url": "https://www.01net.com/actualites/un-site-de-reservation-dhotel-victime-dune-cyberattaque-les-clients-deja-cibles-par-des-arnaques.html",
@@ -3719,17 +3828,6 @@
       "auto_summary": "Comme bien d'autres sociétés, Sony assume plus ou moins d'utiliser les informations personnelles de ses joueurs PlayStation à des fins d'améliorations de services, y compris l'entraînement de l'IA."
     },
     {
-      "image": "https://pic.clubic.com/v1/images/2489791/raw",
-      "title": "Avec One UI 9.5, Samsung pourrait retracer l'historique complet de vos photos",
-      "url": "https://www.clubic.com/actualite-646039-avec-one-ui-9-5-samsung-pourrait-retracer-l-historique-complet-de-vos-photos.html",
-      "category": "Actualités générales",
-      "source": "clubic.com",
-      "date": "2026-12-29T10:26:00+00:00",
-      "description": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ?",
-      "full_summary": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ? Jusqu'ici centrés chez Samsung sur les retouches réalisées avec l'IA, les Content Credentials, des informations qui documentent l'origine d'un fichier et ses modifications, pourraient se voir élargis avec One UI 9.5. Sponsorisé Un historique qui débuterait à la prise de vue Avec One UI 9.5, chaque photo prise avec un appareil Samsung serait accompagnée d'une note indiquant le téléphone utilisé, la date et l'heure de la capture. La transformation d'une photo en vidéo avec Gen Video, un futur outil de Samsung, conserverait également l'historique et y notifierait le changement de format.",
-      "auto_summary": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ?"
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270125/eeb5bcdd-creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt__1200_678__711-184-5511-2890.jpg",
       "title": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT",
       "url": "https://www.lesnumeriques.com/intelligence-artificielle/creer-une-application-sur-iphone-devient-un-jeu-d-enfant-openai-deploie-les-apercus-d-apps-ios-dans-chatgpt-n270125.html",
@@ -3739,6 +3837,17 @@
       "description": "OpenAI vient de franchir une nouvelle étape en permettant à ses utilisateurs de prototyper et tester des apps iOS directement sur leur iPhone ou leur iPad grâce à ChatGPT.",
       "full_summary": "Créer une application sur iPhone devient un jeu d’enfant : OpenAI déploie les aperçus d’apps iOS dans ChatGPT Depuis le lancement de l’App Store en 2008, développer une application iOS impose presque toujours de posséder un Mac. OpenAI bouscule aujourd’hui cet équilibre avec une nouveauté intégrée à Codex Cloud dans ChatGPT. Des aperçus interactifs dans le cloud pour tester ses idées sans toucher à un Mac Réservée aux abonnés ChatGPT Plus, Pro et Business, cette nouveauté repose exclusivement sur Codex Cloud, la déclinaison en ligne de son outil dédié aux développeurs. En laissant tourner l’aperçu dans le cloud, OpenAI évite cet obstacle, même si l’intégration sur iPhone reste moins aboutie qu’avec une app exécutée nativement sur l’appareil.",
       "auto_summary": "OpenAI vient de franchir une nouvelle étape en permettant à ses utilisateurs de prototyper et tester des apps iOS directement sur leur iPhone ou leur iPad grâce à ChatGPT."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2489791/raw",
+      "title": "Avec One UI 9.5, Samsung pourrait retracer l'historique complet de vos photos",
+      "url": "https://www.clubic.com/actualite-646039-avec-one-ui-9-5-samsung-pourrait-retracer-l-historique-complet-de-vos-photos.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-29T10:26:00+00:00",
+      "description": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ?",
+      "full_summary": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ? Jusqu'ici centrés chez Samsung sur les retouches réalisées avec l'IA, les Content Credentials, des informations qui documentent l'origine d'un fichier et ses modifications, pourraient se voir élargis avec One UI 9.5. Sponsorisé Un historique qui débuterait à la prise de vue Avec One UI 9.5, chaque photo prise avec un appareil Samsung serait accompagnée d'une note indiquant le téléphone utilisé, la date et l'heure de la capture. La transformation d'une photo en vidéo avec Gen Video, un futur outil de Samsung, conserverait également l'historique et y notifierait le changement de format.",
+      "auto_summary": "Samsung veut retracer l'historique complet de vos photos, depuis leur prise initiale avec votre smartphone, jusqu'à la dernière modification, alors, ce traçage complet est-il une bonne idée ?"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128020-1344x896.jpg",
@@ -4261,6 +4370,15 @@
     },
     {
       "image": "",
+      "title": "Quelles sont les meilleures serrures connectées en 2026 ? Comparatif et sélection",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRXJfOTMxWXB4YmVjMWdjOGwwcS1ZbUNSNG8xY1NhME5EOTRfNThBSUdtUm5BRTRGYWFQRVVnRWZZeUJuU0Y0NVdjalc4Y0c3a3V4Q2FXYVB1UVF2UFFJYjBNNlQ0NnBKS05yODM1YzNjZlIxMDcwckxaeGluUVlLUy0yU25PeTg2WXZXb1JkYlNwZHp1WlJrcE4wc1NCc2VxNHVHbTJQNmp3MmQxMEkwY1JSUFQyQ25iSmtiSHdzN2xEaFh6VVJZTkh1bw?oc=5",
+      "category": "Domotique",
+      "source": "Frandroid",
+      "date": "2026-12-28T13:05:46+00:00",
+      "description": "Quelles sont les meilleures serrures connectées en 2026 ? Comparatif et sélection Frandroid"
+    },
+    {
+      "image": "",
       "title": "Minix dévoile un mini PC avec un écran intégré pour surveiller ses performances",
       "url": "https://www.neozone.org/innovation/minix-devoile-un-mini-pc-avec-un-ecran-integre-pour-surveiller-ses-performances/",
       "category": "Actualités générales",
@@ -4440,6 +4558,15 @@
       "auto_summary": "Certaines bonnes résolutions sont difficiles à tenir. Protéger vos données personnelles peut pourtant s’avérer simple, à condition d’adopter les bons réflexes. Utiliser un VPN, comme celui de CyberGhost, en fait partie."
     },
     {
+      "image": "",
+      "title": "Bilan 2026 : les protocoles domotique Matter, Zigbee, Z-Wave",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ObGdoM2N3NTVqRUVMT2NUQzlSQUlFVndUQ0FuaUlUb2dZeVV1TFIzOWlDRWU3OHFvOVRKdzFaT2VZTGJZRnQzWHY5ck1QTjV4Z28yVFhYbGNwVUk1R25IMTBTNEhJSlZl0gFuQVVfeXFMTjI1VS1DZE0tZ0hxcEhuMS0zRm5YLVhHV2R5MUE3UGhDZFhaTDdfUkJPVWFxOGNMNFg4SWN3Zkt2b0t5WnNqZUM5NXNRNTkxYTF0MTZNb051SHZIdVJvZlVicU15eDRBVTN1NXFtaHc?oc=5",
+      "category": "Domotique",
+      "source": "Domo-blog.fr",
+      "date": "2026-12-28T06:43:51+00:00",
+      "description": "Bilan 2026 : les protocoles domotique Matter, Zigbee, Z-Wave Domo-blog.fr"
+    },
+    {
       "image": "https://pic.clubic.com/v1/images/2489626/raw",
       "title": "Des pirates aidés par l'IA auraient accédé aux comptes de plus de 50 sociétés de paiement en Chine et volé des millions de yuans à une entreprise",
       "url": "https://www.clubic.com/actualite-645895-pirates-ia-societes-paiement-chine-virements-frauduleux.html",
@@ -4581,81 +4708,12 @@
     },
     {
       "image": "",
-      "title": "Cette tiny house de 32 m² cache une baignoire juste à côté de son lit king size",
-      "url": "https://www.neozone.org/lifestyle/cette-tiny-house-de-32-m%c2%b2-cache-une-baignoire-juste-a-cote-de-son-lit-king-size/",
-      "category": "Actualités générales",
-      "source": "neozone.org",
-      "date": "2026-12-27T07:00:12+00:00",
-      "description": "Le constructeur canadien Mint Tiny House Company a imaginé un petit chalet de plain-pied pour deux personnes, avec une baignoire dans la chambre ! L’article Cette tiny house de 32 m² cache une baignoire juste à côté de son lit king size , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
-      "full_summary": "Si je devais imaginer la maison idéale pour ma retraite, ce serait probablement une tiny house entourée d’un grand jardin. Alors, lorsque j’ai découvert le Nest, un petit chalet imaginé par le constructeur canadien Mint Tiny House Company, j’ai immédiatement apprécié son aménagement de plain-pied. Une petite maison de 32 m² sans escalier ni mezzanine Le problème que je rencontre souvent lorsque je découvre de nouvelles tiny houses, c’est que la chambre se trouve en mezzanine. Pour ma retraite, je conserverais volontiers le principe du plain-pied, les grandes ouvertures sur le jardin et la baignoire, mais je sacrifierais quelques mètres carrés de la pièce principale pour aménager une véritable chambre.",
-      "auto_summary": "Le constructeur canadien Mint Tiny House Company a imaginé un petit chalet de plain-pied pour deux personnes, avec une baignoire dans la chambre ! L’article Cette tiny house de 32 m² cache une baignoire juste à côté de son lit king size , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne ."
-    },
-    {
-      "image": "",
-      "title": "Agent immobilier : « Nous sommes engagés dans une véritable course à l’intelligence artificielle », Damien Oswald (ERA)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY3dmMGJTQnZfM2ttY1E4WGxJeWtsZzV0WExkVUpyUGZNTFZ0ajVYOF9zbUpOLXh6dkRWaHBjd1ljZTRyN2h3RHJPeVZSRHRHbzNXMFZSYng2eVoyM3U5bzFNZVN1M2xLcm1NbTM4X0JFTW5NZWc2alBQTW1XSUs0VTFJU3o1ZzItRkw0Vk1tcHBFOUVLRHZTamJCcXNjbG8zLUE?oc=5",
-      "category": "IA",
-      "source": "MySweetImmo",
-      "date": "2026-12-26T14:53:10+00:00",
-      "description": "Agent immobilier : « Nous sommes engagés dans une véritable course à l’intelligence artificielle », Damien Oswald (ERA) MySweetImmo"
-    },
-    {
-      "image": "https://cdn.lesnumeriques.com/optim/news/27/270049/e1211b0d-elon-musk-annonce-que-220-000-puces-nvidia-permettent-de-former-la-prochaine-generation-de-grok-en-20-jours-contre-plus-de-six-mois-auparavant__1200_678__955-0-7559-3724.jpg",
-      "title": "Elon Musk annonce que 220 000 puces Nvidia permettent de former la prochaine génération de Grok en 20 jours contre plus de six mois auparavant",
-      "url": "https://www.lesnumeriques.com/intelligence-artificielle/elon-musk-annonce-que-220-000-puces-nvidia-permettent-de-former-la-prochaine-generation-de-grok-en-20-jours-contre-plus-de-six-mois-auparavant-n270049.html",
-      "category": "Actualités générales",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-26T11:15:00+00:00",
-      "description": "SpaceX a lancé l'entraînement d'un modèle de Grok avec 3 600 milliards de paramètres. Elon Musk estime que les 220 000 puces Nvidia GB300 de SpaceX permettent de boucler le travail en 20 jours alors que la même opération aurait pris plus de six mois avec l'ancien logiciel.",
-      "auto_summary": "SpaceX a lancé l'entraînement d'un modèle de Grok avec 3 600 milliards de paramètres. Elon Musk estime que les 220 000 puces Nvidia GB300 de SpaceX permettent de boucler le travail en 20 jours alors que la même opération aurait pris plus de six mois avec l'ancien logiciel.",
-      "full_summary": "Elon Musk annonce que 220 000 puces Nvidia permettent de former la prochaine génération de Grok en 20 jours contre plus de six mois auparavant SpaceX compte traiter environ 130 000 milliards de tokens, de petits morceaux de texte ou d'autres données. Elon Musk a précisé sur X que SpaceX utilisait bien plus de données distinctes pour le nouveau Grok. With the clunky old JAX stack, which could not scale beyond ~45k GPUs and had… — Elon Musk (@elonmusk) December 25, 2026 Pour atteindre les 220 000 processeurs graphiques, les ingénieurs ont abandonné leur ancien environnement basé sur JAX, une bibliothèque Python qui sert notamment à répartir les calculs entre plusieurs machines. SpaceX a aussi retenu cette architecture pour Grok 4.8, puisque le modèle de 1 800 milliards de paramètres a largement surpassé celui de 1 700 milliards de…"
-    },
-    {
-      "image": "",
-      "title": "Sauvegarder Mealie, connecter Home Assistant et réparer OIDC",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF96ekhldV9FSnBseEZBZ01nNlN6Z3BxdFI5emxkRXNXNzg4NHhBVERLWnp1cHlaVXBQeEFQekRhY2tfVklzaWx0bWhfRm5wOWV3SUpLRjBXRTNkQmUtWEZVbV81LUlrZEV5S2c0dnBXYnk2enRjeC10X3U0cEZ6dUJyYw?oc=5",
+      "title": "Oubliez Google Nest : voici les vrais meilleurs thermostats de 2026",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXVaRFZqY0l6blRlZEYtWUhQenAzWC14NWw2UGhnWmxRMWRGaGp6a3VVY2QwVVljWnBBdzFldzJQMFJHSV9XcUp2X3FVZnI0Sk8zS3pwWjdvSW83TDAzSDFVNXloYzhJTlFPS2FQZzQ3T0NGLV9abEdpWVNrZGdyQVJFakt2ajJHNk9J?oc=5",
       "category": "Domotique",
-      "source": "Linformatique.org",
-      "date": "2026-12-25T21:02:02+00:00",
-      "description": "Sauvegarder Mealie, connecter Home Assistant et réparer OIDC Linformatique.org"
-    },
-    {
-      "image": "https://www.01net.com/app/uploads/2026/11/Canva1920_1280-30-1344x896.jpg",
-      "title": "Ils ont payé leur iPhone pliant jusqu’à 3 800 euros, Apple préparerait déjà mieux",
-      "url": "https://www.01net.com/actualites/ils-ont-paye-leur-iphone-pliant-jusqua-3-800-euros-apple-preparerait-deja-mieux.html",
-      "category": "Smartphones",
-      "source": "01net.com",
-      "date": "2026-12-25T11:08:54+00:00",
-      "description": "L'iPhone Duo n'est vendu que depuis deux mois, et une fuite décrit déjà son remplaçant. Son bloc photo, comparable à celui de l'iPhone 18 Pro, ne laisserait plus de place au dos pour le porte-cartes MagSafe d'Apple.",
-      "auto_summary": "L'iPhone Duo n'est vendu que depuis deux mois, et une fuite décrit déjà son remplaçant. Son bloc photo, comparable à celui de l'iPhone 18 Pro, ne laisserait plus de place au dos pour le porte-cartes MagSafe d'Apple.",
-      "full_summary": "Un informateur chinois affirme sur Weibo qu’Apple chercherait à améliorer la photographie sur son successeur, et que les iPhone 20 Pro les moins chers seraient plus fins et plus légers. Le Duo 2 miserait sur la photo, les iPhone 20 Pro sur la finesse Le prototype d’ingénierie du Duo 2 porterait un bloc photo « similaire à celui de l’iPhone 18 Pro », et Apple compterait mettre la photo en avant, écrit l’informateur. Il ne dit rien, en revanche, d’un capteur LiDAR ni d’un troisième appareil photo, alors que l’iPhone 18 Pro en a trois et le Duo actuel deux. Un bloc plus grand pourrait aussi accueillir un appareil photo principal à ouverture variable, comme sur l’iPhone 18 Pro, une hypothèse que la fuite ne confirme pas."
-    },
-    {
-      "image": "",
-      "title": "Lydian Energy et Infranity bouclent une facilité de crédit de 300 M$ pour le stockage",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZlR4dnZBQ016ajE0UkJMU3VYdWlpeDdYSmhuNmhHRFBqLUdYWVJOcjA0UFNWOWVwek1uSm5BamhLekhYTXc5OGFBS0F4TXVVSXVjTjlQRFl6c29CQjgxWWo5emFPQXZfamhQRjdicGRUSVpDSGoyaVZBdXUydDFmdnF1NEJlYVBQLW1pRGs2RnFNSnpWU2M0RW9CQXJyMFJweE5uaWV0MFBPWk9lamRF?oc=5",
-      "category": "Électricité",
-      "source": "Energynews.pro",
-      "date": "2026-12-25T10:19:57+00:00",
-      "description": "Lydian Energy et Infranity bouclent une facilité de crédit de 300 M$ pour le stockage Energynews.pro"
-    },
-    {
-      "image": "",
-      "title": "Tulip Innovation lance trois actions contre EVE Energy devant la justice allemande",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSDBlWnlmcXV1M0g0amNHVEx1SGI1d2RWTHBhVE9JUEZJbUhLMTRuVVhGM2oxRWF0T3piblZReG42MldiOXRSam1QbHpJV3JSZVJqNlg2a0JuUVVkam9NWUJjeFh3MmFnWUlQSy1lUXBNc2d2ZG8ySl9zdEFSTFdJQzE5MlN0TGNTX0MtRHYwZXJvamVzLWhmM3VBRDNMMXI3am1Hb0hBOUNCbjZn?oc=5",
-      "category": "Électricité",
-      "source": "Energynews.pro",
-      "date": "2026-12-25T10:19:57+00:00",
-      "description": "Tulip Innovation lance trois actions contre EVE Energy devant la justice allemande Energynews.pro"
-    },
-    {
-      "image": "",
-      "title": "Sunshare dévoile une batterie domestique capable de stocker jusqu’à 90 kWh d’électricité",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQN2ZnU0E3ck5sRllnZUctWU5uRkFza1pYWDFKZXNzamZESGZBXzJXZ194UnBxREFGV2VlaEgyV0ctMGNWUmRfLWZ1bEhWeFItNnFmaEd6a3pkQWVLdWRTTXQtUFlwNDBoXzVqOVM0d1lkYWNRc3owbnNJQkFobndmaC16SUI5aXpLb2dpR1U0ZGRSSnNiQUVUSFB2WUhPcElZVHY4V21tME5ma0N2bFZFVTNQRUpmSVZ2SzZleVQ2Zw?oc=5",
-      "category": "Électricité",
-      "source": "NeozOne",
-      "date": "2026-12-25T06:00:18+00:00",
-      "description": "Sunshare dévoile une batterie domestique capable de stocker jusqu’à 90 kWh d’électricité NeozOne"
+      "source": "Frandroid",
+      "date": "2026-12-27T09:08:59+00:00",
+      "description": "Oubliez Google Nest : voici les vrais meilleurs thermostats de 2026 Frandroid"
     }
   ]
 }
