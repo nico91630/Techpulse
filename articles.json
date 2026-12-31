@@ -1,8 +1,8 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 107,
-    "failed": 9,
+    "successful": 81,
+    "failed": 35,
     "sources": [
       {
         "source": "maddyness.com",
@@ -10,12 +10,22 @@
         "articles": 10
       },
       {
+        "source": "numerama.com",
+        "ok": true,
+        "articles": 15
+      },
+      {
         "source": "frandroid.com",
         "ok": true,
         "articles": 15
       },
       {
-        "source": "numerama.com",
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
+      },
+      {
+        "source": "frandroid.com",
         "ok": true,
         "articles": 15
       },
@@ -35,19 +45,9 @@
         "articles": 15
       },
       {
-        "source": "frandroid.com",
-        "ok": true,
-        "articles": 15
-      },
-      {
         "source": "lesnumeriques.com",
         "ok": true,
         "articles": 18
-      },
-      {
-        "source": "journaldugeek.com",
-        "ok": true,
-        "articles": 30
       },
       {
         "source": "clubic.com",
@@ -60,6 +60,21 @@
         "articles": 20
       },
       {
+        "source": "journaldugeek.com",
+        "ok": true,
+        "articles": 30
+      },
+      {
+        "source": "automationworld.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "lesnumeriques.com",
+        "ok": true,
+        "articles": 40
+      },
+      {
         "source": "01net.com",
         "ok": true,
         "articles": 30
@@ -70,14 +85,9 @@
         "articles": 30
       },
       {
-        "source": "neozone.org",
+        "source": "cert.ssi.gouv.fr",
         "ok": true,
-        "articles": 20
-      },
-      {
-        "source": "automationworld.com",
-        "ok": false,
-        "articles": 0
+        "articles": 40
       },
       {
         "source": "controleng.com",
@@ -85,14 +95,19 @@
         "articles": 0
       },
       {
-        "source": "lembarque.com",
-        "ok": false,
-        "articles": 0
+        "source": "neozone.org",
+        "ok": true,
+        "articles": 20
       },
       {
-        "source": "clubic.com",
+        "source": "cert.ssi.gouv.fr",
         "ok": true,
-        "articles": 50
+        "articles": 40
+      },
+      {
+        "source": "controlglobal.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "pv-magazine.fr",
@@ -100,17 +115,7 @@
         "articles": 10
       },
       {
-        "source": "lesnumeriques.com",
-        "ok": true,
-        "articles": 40
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "controlglobal.com",
+        "source": "lembarque.com",
         "ok": false,
         "articles": 0
       },
@@ -120,14 +125,9 @@
         "articles": 0
       },
       {
-        "source": "cert.ssi.gouv.fr",
+        "source": "news.google.com",
         "ok": true,
-        "articles": 40
-      },
-      {
-        "source": "cert.ssi.gouv.fr",
-        "ok": true,
-        "articles": 40
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -153,6 +153,21 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 3
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -167,12 +182,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 3
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
+        "articles": 4
       },
       {
         "source": "news.google.com",
@@ -182,7 +192,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 4
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -196,7 +206,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -206,17 +216,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -226,7 +226,12 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -236,13 +241,13 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 5
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -252,7 +257,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 5
       },
       {
         "source": "news.google.com",
@@ -262,12 +267,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 6
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 7
       },
       {
         "source": "news.google.com",
@@ -277,12 +277,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 12
+        "articles": 8
       },
       {
         "source": "plcopen.org",
@@ -291,17 +286,27 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 8
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -326,7 +331,32 @@
       },
       {
         "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -356,7 +386,22 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -371,7 +416,22 @@
       },
       {
         "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -383,111 +443,6 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "industrialcyber.co",
-        "ok": true,
-        "articles": 9
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 2
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 17
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 6
       },
       {
         "source": "news.google.com",
@@ -506,13 +461,63 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 18
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 17
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 6
+      },
+      {
+        "source": "industrialcyber.co",
+        "ok": true,
         "articles": 9
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 19
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 2
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -526,7 +531,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -537,12 +542,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 3
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 5
+        "articles": 76
       },
       {
         "source": "news.google.com",
@@ -556,28 +561,23 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 2
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 76
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 53
+        "articles": 10
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 10
+        "articles": 53
       },
       {
         "source": "industrie-techno.com",
@@ -586,8 +586,8 @@
       }
     ]
   },
-  "updated_at": "2026-12-31T10:37:13.196593+00:00",
-  "successful_feeds": 107,
+  "updated_at": "2026-12-31T11:01:24.581094+00:00",
+  "successful_feeds": 81,
   "articles": [
     {
       "image": "",
@@ -597,15 +597,6 @@
       "source": "www.horizons.dz",
       "date": "2026-12-31T05:15:48+00:00",
       "description": "Sinaa Expo 2026 : L’automatisation à l’épreuve de l’atelier www.horizons.dz"
-    },
-    {
-      "image": "",
-      "title": "Alors que les grands modèles généralistes commencent à prendre le contrôle des robots, que reste-t-il de l’avantage con…",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVlRabXdDQVRSZVdsTTBSQXBKZGlyOHZaYzlkcmZWa1phV1VoaW1QSjFvSU5qdFhibFBadEU1OWNUc3ZfTkI5X0h5M2N2QnNpams3Z245MVVoWk9iZUdhNjFsY3RPcTM2YUprR1BRTXVBXy1VbnFTSVNaS3N0bjdhcEFZaTZveU9sYkt2RWdlY2xzclVmYk1McEMxcUhCNWlxcGNv?oc=5",
-      "category": "Automatisme",
-      "source": "深潮TechFlow",
-      "date": "2026-12-31T01:45:21+00:00",
-      "description": "Alors que les grands modèles généralistes commencent à prendre le contrôle des robots, que reste-t-il de l’avantage con… 深潮TechFlow"
     },
     {
       "image": "",
@@ -669,6 +660,15 @@
       "source": "Presse Agence",
       "date": "2026-12-27T00:00:00+00:00",
       "description": "Industrial Futures : le nouveau visage de l'industrie à Lyon Presse Agence"
+    },
+    {
+      "image": "",
+      "title": "Les fuites d’eau sous surveillance numérique",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclVjbU03WXBQOWppMDlOYTBlck9XUXBPcUtzNGNwX1BYcEdYNGYxQ0hlemxVbnVrSE9GM3JsdzlfcFFmZTdnR0N2NUlXYndTTVptS3BvNTROazhZandia253Y0ZPb3BRZENCVHM3R192d08zUFZfMDBHZEwzekxjTXNB?oc=5",
+      "category": "Automatisme",
+      "source": "www.horizons.dz",
+      "date": "2026-12-26T18:49:07+00:00",
+      "description": "Les fuites d’eau sous surveillance numérique www.horizons.dz"
     },
     {
       "image": "",
@@ -762,15 +762,6 @@
     },
     {
       "image": "",
-      "title": "\"Un nouveau paradigme de robots travailleurs\": la Corée du Sud dévoile un robot humanoïde de près de trois mètres de haut et capable de soulever 600 kilos",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQcF83WVdWcjNMTEUtOTJtTlBub1dRZWZfVjlaWXhWMnRVTVl4TENIUHFIQ0JKYnFXRjBZOGJmX2hod29ab1EwbHRfU2NQTlg4WG9DVFVzMk5waHQxMXdzQjJ0dXM3T0FvQ2xfbkItRC0yODVlRkVFZkFQQXVVZjdRX2FDSFhsMDh2c2RMM2Z6NUdlb2laNHBCa2U5SEhlZS1DTGpNemotaXNzRFhxdmZuRlpWelNQaFpSYXF1S0J5cU4yeDZ2WlUyNEVXWTlvRXc2RlhsZXY1UnhnZzhtTWt4TXV5dG1PbGpXYmw4RzhibndWMW5wLS1ranM2MEh2NTFYOHdJS21BNC1BcnEtdHdvTUlWRDRKLS1yd1d2dlFVRHg3QzdrQzNxekpLdkV3Y29FdElFeQ?oc=5",
-      "category": "Automatisme",
-      "source": "BFM",
-      "date": "2026-12-23T08:00:00+00:00",
-      "description": "\"Un nouveau paradigme de robots travailleurs\": la Corée du Sud dévoile un robot humanoïde de près de trois mètres de haut et capable de soulever 600 kilos BFM"
-    },
-    {
-      "image": "",
       "title": "Mesure de pression : quand la donnée devient aussi importante que la mesure",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQejBpN19iWjg2TTFKaWFXcHpqcklCMW50d1JIa2U2aFNDSUV6aXlsRTdBWDhEaEZyRzVLY0lYYXNzU2VMM3JtOXVTYmRyT0tKWDVnWWFfWGtvR2JBQVdGNGRETDVHZXlmdUJraWFlUUlYVkxpT1RocXB1RlR0NWFUMWppWGllYzMzMjF3QTJqUzFuVlBqelR6LW1McVZPNS1KTUVTZFJ0UjkyMkhUT0YzVlBnTURRLUZyeERrUllIY0thRDJZeDFsd29PLWd3NjZwMWtr?oc=5",
       "category": "Automatisme",
@@ -851,15 +842,6 @@
       "date": "2026-12-21T08:15:52+00:00",
       "description": "Industrial cybersecurity firm Dragos warned that artificial intelligence is accelerating evolution of operational technology (OT) cyber threats, lowering... The post Dragos outlines four eras of OT cyber threats, as AI is lowering barriers for attackers raising critical infrastructure exposure appeared first on Industr",
       "full_summary": "Cela intervient alors que des logiciels malveillants présentant des signes évidents d'assistance par l'IA ont perturbé des centaines de contrôleurs exposés sur Internet au cours de l'année écoulée, dans le cadre d'attaques qui ont touché plus de 100 entreprises américaines. Lee a identifié quatre phases successives des cybermenaces OT, allant des opérations menées par les agences de renseignement à partir des années 1980 aux cadres d’attaque réutilisables développés par les armées en 2021, aux acteurs non étatiques soutenus par des États en 2024 et aux attaques assistées par l’IA en 2026. Sous-commission de la sécurité intérieure du Congrès américain chargée de la cybersécurité et de la protection des infrastructures sur ces époques du paysage des menaces de cybersécurité OT, chacune arrivant plus vite que la précédente, ce qui explique pourquoi l'IA a désormais un impact ; réponse à l'évolution du paysage des risques au cours de ces époques et conséquences pour les États-Unis. Le paysage des cybermenaces OT a évolué au cours de quatre époques successives, chaque phase introduisant de nouveaux adversaires et de nouvelles attaques…"
-    },
-    {
-      "image": "",
-      "title": "De pionnier à marque mondiale, le pari européen d’ECOVACS",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGlRckVYUnpJaGtta3FOb3FjbVZaNDdHcl9EZWhhSVk4N2tQS2FsdDhOWXVUdGxMenBNOVhFM3c2X2hvOVpzbjdVNldlMlJ4TXEydlRwNk5fcFI0ZnlYR0NJTzhVc1NKR3VJbTVTYnhpZE9IMW54WUJ3UnJrMmZ4SzV6Ny14SzVKX1FLYlJZQkhLUnlzVk5UZFg5NDZGeUJMYVRXdVdranBXcTg?oc=5",
-      "category": "Automatisme",
-      "source": "Les Echos",
-      "date": "2026-12-21T08:00:00+00:00",
-      "description": "De pionnier à marque mondiale, le pari européen d’ECOVACS Les Echos"
     },
     {
       "image": "",
@@ -950,12 +932,12 @@
     },
     {
       "image": "",
-      "title": "Gen 7 d’Universal Robots : intégrer l’IA physique au cœur des lignes de production",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT08ycHdiR2lnQXNBTEs5QzhVeWtxcGxXRFlMdnBNZUNJeFI5UTN4TzgweURkVm50RFNQTmZNdGljSzE3a0FnREtmcjYyQ3FjdTlLSmh4akJOZXZkRmg4MVZFQUtnUW1YdzBTOUFDdmw3MFh0ZFdVXzJOcndKcTRZV0lDV1pyX3NLQzFWYlMwZ2xIUEdnMmtmZ1ZFYjBnTXctZzB0NW10UEdEYWFwd3V6ZW9QblN0N0x4OXVfajlIZ0tpTmp0cTZody1neWY5c2kzTTJxR002TUMtM2JvVkFpN2padHZQUjhZVHl3YlNPaw?oc=5",
+      "title": "Groupe Castel : Gregory Clerc dévoile ses ambitions pour 2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3FidkNPRWNvajZNTkVJRzVqMkhqdFNwWTBaRUdQNGtXMzJCT3VEMzdEckZJSThWd2djRG0wV0dRU0ZpR1Ayd1U3NW5Cc2xCNmtOOE9idGF6dXN4ZWt4OFIwbHdORklvblkzWEY0cmpKTnBvR3dyRC1EM0ZzT09TMUtad3JQTXM?oc=5",
       "category": "Automatisme",
-      "source": "Mesures",
+      "source": "EcoMatin",
       "date": "2026-12-18T08:00:00+00:00",
-      "description": "Gen 7 d’Universal Robots : intégrer l’IA physique au cœur des lignes de production Mesures"
+      "description": "Groupe Castel : Gregory Clerc dévoile ses ambitions pour 2027 EcoMatin"
     },
     {
       "image": "",
@@ -965,15 +947,6 @@
       "source": "L'Usine Digitale",
       "date": "2026-12-18T06:00:00+00:00",
       "description": "« L’IA est le plus gros investissement technologique que nous ayons réalisé depuis nos origines », confie Mike Haley, SVP Research chez Autodesk L'Usine Digitale"
-    },
-    {
-      "image": "",
-      "title": "Groupe Castel : Gregory Clerc dévoile ses ambitions pour 2027",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb3FidkNPRWNvajZNTkVJRzVqMkhqdFNwWTBaRUdQNGtXMzJCT3VEMzdEckZJSThWd2djRG0wV0dRU0ZpR1Ayd1U3NW5Cc2xCNmtOOE9idGF6dXN4ZWt4OFIwbHdORklvblkzWEY0cmpKTnBvR3dyRC1EM0ZzT09TMUtad3JQTXM?oc=5",
-      "category": "Automatisme",
-      "source": "EcoMatin",
-      "date": "2026-12-18T05:39:08+00:00",
-      "description": "Groupe Castel : Gregory Clerc dévoile ses ambitions pour 2027 EcoMatin"
     },
     {
       "image": "https://industrialcyber.co/wp-content/uploads/2025/09/CISA-Advisory-left-DHS.webp",
@@ -1141,33 +1114,6 @@
     },
     {
       "image": "",
-      "title": "Robots humanoïdes, employés modèles ou apprentis maladroits ?",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVdBak40NEtVdzdQQngzYVpLU29aaGp4cm5EeExJampkLXZHX3dqMnJjc0FPbGtKN1pkUnpzcEZuWnFkVG5ISHZ3ZVhnRkwxSVR1UXQ4WGhFQnNVcHotdnJVWHZBc2w0djY1b2VvaExkdXZjRXB1Tm0xNVlMMHZ1QTRGTTV2QVE0Y1Q2eFRKS1hQM3ptUEJGVVNrLWhKSXF2MGZabQ?oc=5",
-      "category": "Automatisme",
-      "source": "20 Minutes",
-      "date": "2026-12-11T08:00:00+00:00",
-      "description": "Robots humanoïdes, employés modèles ou apprentis maladroits ? 20 Minutes"
-    },
-    {
-      "image": "",
-      "title": "Ubtech Walker S2 : une avancée robotique dans l’autonomie énergétique",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUFyeExqMFl5NjNPVTBLdFlSeGFUWUpXVXhsM2RqNDFCR2hyV3A2Y1ZqS2FhMU1xcGNfOE9BMzB5M3VFRE80NXh2NmVncXlOUUNBUGtnR2RZUHZDbnA5bjZqSWFsVTdJSUM2dHFEaGVCUEJpQmJEdEVRckVwaExGSTl0czFidzRQY2Q2NW5ua21Jblcw?oc=5",
-      "category": "Automatisme",
-      "source": "Wazatech",
-      "date": "2026-12-11T08:00:00+00:00",
-      "description": "Ubtech Walker S2 : une avancée robotique dans l’autonomie énergétique Wazatech"
-    },
-    {
-      "image": "",
-      "title": "Et si vos instruments de mesure avaient plus à vous dire ?",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWk5sOWJSbHhuSkswbnpZb3ItUU5QM281eWdFQ0UweVhQeDlKVjZ6YnJQdUxrVzI4RkZMel9NRVlQSmlsNk9TSElCVVhOcVhxUHIxaFFRM0JHSkM2Uy1NaElBOXF0clEySEZ6RUpKdklDS2RkTUpLdUVmZl9Ua0VvVDJPVjZ0Z3hnQTZ4VmdkLWFBUTR0THZoQ2pUWUNBN3FRa0NZX19UWWpRYVAyQ1pBYXdPTzN3NVY5WGVMYlotRF9rQQ?oc=5",
-      "category": "Automatisme",
-      "source": "Mesures",
-      "date": "2026-12-11T08:00:00+00:00",
-      "description": "Et si vos instruments de mesure avaient plus à vous dire ? Mesures"
-    },
-    {
-      "image": "",
       "title": "undefined - Espace Client Codra",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50RzNjRHpaem1DT1pTdVhjMERzZmlYeXQ5TUsxa1UtYWpJa2oxSWY4MVZuWlJvWDYwRC1UZ3ctdjlGQ2FoLUZ5eG9QUEc2c204Ym16RDlIY0J1TTZkWVBRcUFRc0tIWDdRVlhhamZmejczZw?oc=5",
       "category": "Automatisme",
@@ -1195,6 +1141,15 @@
     },
     {
       "image": "",
+      "title": "Les thèses du mois : « Les micro-usines : rupture industrielle ou levier de compétitivité ? »",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3c1Q0Qzd2pzNDRhc0xxZ29jcGltbjc1SU9LYkN0RG9qTkc0VVFZOURFbDBzd0tZd2FCd0RNY0lXc294aWtvanRkRHNzMEt2WVhUamhNbkdpZm1idm11ckR0N183Ymo3MWxfLU9WTGd0elpwbHdOY1poeGdIdndHaWs1TDVlQmJ5ckg1bTNyWFhULWh3dnA2b1B1S2FIckU2ZkdsUVR1Um5IelFMdy1hd0J2OGZYRDNDU3NyamQzc0c1NU1SM2VaVmluWTlCSzVZaC1jeDJpVmM0TUZpNjVN?oc=5",
+      "category": "Automatisme",
+      "source": "Techniques de l'Ingénieur",
+      "date": "2026-12-10T08:00:00+00:00",
+      "description": "Les thèses du mois : « Les micro-usines : rupture industrielle ou levier de compétitivité ? » Techniques de l'Ingénieur"
+    },
+    {
+      "image": "",
       "title": "Image Downloads for HMI Operator Panels - ID: 109746530",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmFrbENncVM3UjBtdnFtUDVmNzRWVUlWZVJmOUFJbVV6R1hHdFBHc2lrcXJNdmZLTm4zQWVBQmhzakdud3I2X3dDWUpwY1dtZWdSY2pScVBieG82RWNkZTFaUGh0dE8wWEFVcVc0ZExiUjlDaXhzZHVtQ0J1aEw2TVAyMV81dkV6N3JtaFhTY2UwdFBDZzEtX1NIMGkxMGlQSVU0NHBjX1VoY2M?oc=5",
       "category": "Automatisme",
@@ -1210,15 +1165,6 @@
       "source": "Siemens",
       "date": "2026-12-10T08:00:00+00:00",
       "description": "E555942_Vol1_Sec1_Report_202612101401549721.pdf - Homologation produit générale/c... - ID: 109998978 Siemens"
-    },
-    {
-      "image": "",
-      "title": "Boston Dynamics Atlas : les secrets technologiques des articulations électriques",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUXNhTTFraDlEbHJ2ZXZocGJVVHVXZmpsc1lEZkRQY21ZUngya3N6bmRMMVpjSmVoYkVOWEtMYUVxcEVOQl9BUGEtMmhpZHI5djBZNzNXbDYtazBQTVZRTE44SkV6UE1SR2dBNG5HMzh3YktFeXRlSnJlTllHUTdTelJDOUpHWWRhTzh5aWhKV0IzVzdiMjJZYjVpcEUxdXZCcVg4?oc=5",
-      "category": "Automatisme",
-      "source": "Wazatech",
-      "date": "2026-12-10T08:00:00+00:00",
-      "description": "Boston Dynamics Atlas : les secrets technologiques des articulations électriques Wazatech"
     },
     {
       "image": "",
@@ -1240,12 +1186,12 @@
     },
     {
       "image": "",
-      "title": "Le robot Atlas déplace un frigo de 23 kg : vers une révolution dans les usines ?",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlhXUE5zajRKalZlQWxaYzA2U3c4VFI2RnNvWUt3U1pUbzA2VENnZDBJX3g4NFdrdVlMOWRRU3NJczZQRDltWFU0YWcza3R5T2dXV1o4ckdNOTVHRnRNWG0wcmVKS1FiVURiV1FSclhsRmQ0MHR2blRpYldIRWtQY2QxekxuZEkxNnkxODVRU3ZYMWJmTGJmWVBBUXF0elVNZzZobFJOVU4xWjdiQllfa2wzT25BS1pR?oc=5",
+      "title": "“Aider les clients à commercialiser plus rapidement des systèmes autonomes” : AMD s’empare de la start-up polonaise de simulation robotique Robotec.ai",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQS2FyY0RVQTQ2N2drQXg1YmdWYjlLLVpmNmxDSUN3Zlg1WVVlSTBVMVVDTTF4dDMtbHBrRmJUX05kNGZoMlFVQkpyaFZIVzB3UUM1aTJGZndfWDF2bEZRMF84ZGFvT0I3c3RBVWY1TFFIdE91X0tHS1IxYWlLUGhTN0NQeHdQQXhfU3d5NWpJYXVIQ0F2MFhrMnNDTHdPcE8zU2JidkRmeTNPRVZGYjh5U3puNjRvVHNxTjlPSk93MzVLNDUwYml2UlVQZGFyQVp0djZXYlExSHN3bk9TWEUxSHZ6WHBsaXREVklEZ190LTJGZW42Y1o1dTFUbGxPQ0M4Rm5kTzJoc1p2R0N1ZS10N3ZpLVFwUkJQUHdCS3E2bjFPQzdQTUxNaDZDUWpmQXJFRXFWU1piMzdKSDVjcGNhZlhXUWRYR3BiVFp6clh6RE9yUks5YzdEZVNVUFE1Skk?oc=5",
       "category": "Automatisme",
-      "source": "ZDNET",
+      "source": "L'Usine Digitale",
       "date": "2026-12-09T08:00:00+00:00",
-      "description": "Le robot Atlas déplace un frigo de 23 kg : vers une révolution dans les usines ? ZDNET"
+      "description": "“Aider les clients à commercialiser plus rapidement des systèmes autonomes” : AMD s’empare de la start-up polonaise de simulation robotique Robotec.ai L'Usine Digitale"
     },
     {
       "image": "",
@@ -1264,15 +1210,6 @@
       "source": "ZDNET",
       "date": "2026-12-09T08:00:00+00:00",
       "description": "Le constructeur automobile chinois BYD utilise des robots humanoïdes dans ses usines ZDNET"
-    },
-    {
-      "image": "",
-      "title": "“Aider les clients à commercialiser plus rapidement des systèmes autonomes” : AMD s’empare de la start-up polonaise de simulation robotique Robotec.ai",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQS2FyY0RVQTQ2N2drQXg1YmdWYjlLLVpmNmxDSUN3Zlg1WVVlSTBVMVVDTTF4dDMtbHBrRmJUX05kNGZoMlFVQkpyaFZIVzB3UUM1aTJGZndfWDF2bEZRMF84ZGFvT0I3c3RBVWY1TFFIdE91X0tHS1IxYWlLUGhTN0NQeHdQQXhfU3d5NWpJYXVIQ0F2MFhrMnNDTHdPcE8zU2JidkRmeTNPRVZGYjh5U3puNjRvVHNxTjlPSk93MzVLNDUwYml2UlVQZGFyQVp0djZXYlExSHN3bk9TWEUxSHZ6WHBsaXREVklEZ190LTJGZW42Y1o1dTFUbGxPQ0M4Rm5kTzJoc1p2R0N1ZS10N3ZpLVFwUkJQUHdCS3E2bjFPQzdQTUxNaDZDUWpmQXJFRXFWU1piMzdKSDVjcGNhZlhXUWRYR3BiVFp6clh6RE9yUks5YzdEZVNVUFE1Skk?oc=5",
-      "category": "Automatisme",
-      "source": "L'Usine Digitale",
-      "date": "2026-12-09T08:00:00+00:00",
-      "description": "“Aider les clients à commercialiser plus rapidement des systèmes autonomes” : AMD s’empare de la start-up polonaise de simulation robotique Robotec.ai L'Usine Digitale"
     },
     {
       "image": "",
@@ -1321,48 +1258,12 @@
     },
     {
       "image": "",
-      "title": "How can I setup Java to access webpage of STB under Win10/7 OS ?",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oYjk4Smp0aFowQnBPRk9mZlBReGxoM0Y3RE1kX084TXN0clE0aEpxRjl1dURaaDRIM0MtMjJ6WDFxV2VuMjQ0OXlVdEpmdEdv?oc=5",
-      "category": "Automatisme",
-      "source": "Schneider Electric",
-      "date": "2026-12-08T08:00:00+00:00",
-      "description": "How can I setup Java to access webpage of STB under Win10/7 OS ? Schneider Electric"
-    },
-    {
-      "image": "",
-      "title": "La Chine présente le « plus grand robot humanoïde du monde » et sa puissance donne une idée de ses ambitions",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQU41TnJScXZJYWxJOGYwbEVuQzM5QjFfZXpCZmJyaEkxSVB3Q3ZtWWFqS0RBXzFMd3ExR1V5ZUxTX2w5SDBIVHNRdHFKMU1pdExCUzNjSDlCVENJRTZESjlHMzFIMVR0R2RyMXk3UGt1OEM5Q1VIbkVuaU56WExxelFIMkFKU2M2R3RZbXFaLTNHNE5keDJXdzNWaHBUZjFHT2huQkV3akxwVDlWM2pxYk5VdnJJYU1JT1UyN3p6LUZ5c1BWNTRHLVZjYm5HU3BFd0hSYkJ0TlE4UnRuQUJDWXJEWTI?oc=5",
-      "category": "Automatisme",
-      "source": "Futura, le média qui explore le monde",
-      "date": "2026-12-08T08:00:00+00:00",
-      "description": "La Chine présente le « plus grand robot humanoïde du monde » et sa puissance donne une idée de ses ambitions Futura, le média qui explore le monde"
-    },
-    {
-      "image": "",
       "title": "Les processeurs M340 sont-ils fournis avec une carte mémoire ?",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12VXhQUmVCbXdBLWJnNnZ4Y3hMS3N2VG83ZjE4Mmw1bFJaZTdQT1l1RVllV0Z0clozU3hjejliNnN3NjdEUGRFazFFalNwQm8?oc=5",
       "category": "Automatisme",
       "source": "Schneider Electric",
       "date": "2026-12-07T08:00:00+00:00",
       "description": "Les processeurs M340 sont-ils fournis avec une carte mémoire ? Schneider Electric"
-    },
-    {
-      "image": "",
-      "title": "Rapport sur la taille, la part et la croissance du marché des jumeaux numériques [2026-2034]",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yamgyaUpLUXQxUkoyaXZJNmpnNHZkRGNQcUJJU0VoUHJSaW1XQzRQTEFLdkNRR1o2em9kdEVialJ5anJaX0ItcjRNSmlhRUw1ZVI3Qk9vTWJCTFhCdUpyRks4aTVuSkZyQS0tQmRQckU3QzNocW11Yw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Rapport sur la taille, la part et la croissance du marché des jumeaux numériques [2026-2034] Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1393,30 +1294,12 @@
     },
     {
       "image": "",
-      "title": "IA intégrée dans des robots industriels : « Produire en Europe pourrait redevenir plus compétitif qu'importer de Chine",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSGlrZ0JRUk5TMEpQNUtCUkRKY0N5Q281dGN6TG1mU0o2Q3BEalg0RzFUblBObWpTWlB4cHJyNTFIZ2c1WnhvS3EzVzU3eUw3TDlxZVlGMjFfMTlIbE5LTXJCU3BPRHRrNUZSdk5WWlJiYk5zQXlIVWprMFRqNGxPS2NDTFY4UU5HM0xzendxbDJsd0lrdENaMFpwZ0NZWEFyTHYzNHlpOUNnOHBveTNnUXlUR3NOMnIyMDNrTUlfWjF0T29EUUFhY21seFVRUGg0MVJqUXRqNDFmRTExd25MVXI3UWM1bHloZVFMV3RuNUwwQ2Nnd2VieA?oc=5",
-      "category": "Automatisme",
-      "source": "Les Echos",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "IA intégrée dans des robots industriels : « Produire en Europe pourrait redevenir plus compétitif qu'importer de Chine Les Echos"
-    },
-    {
-      "image": "",
-      "title": "La minute insolite : un robot bat une fois de plus le record de résolution d’un Rubik’s cube",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa2hWeEJROWFpSkNUT3pyUURpN0ZEWWFraVB5SEZ3WkowMTZrVEhfSy1oWWxlUE01b3EyeFRwdzRyUmFFbXY2Tld0LVItMUF5TlZnMkliNTFlQTRCdjkzZDVDUVYzM25oalphMW1vZHlQYmJIc0ZXNHhsVGpQanF5aEVnMXloMmNSZ2ZlcDBsU3g5dklYR1NKaWNQdExqcVVyb0NfZEl3N3dUQXJPTEloNzUyWGZmRlk3OTZuTk9KSzBrNUdkUnc?oc=5",
-      "category": "Automatisme",
-      "source": "RTBF",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "La minute insolite : un robot bat une fois de plus le record de résolution d’un Rubik’s cube RTBF"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché des joints industriels, part | Rapport de croissance [2026-2034]",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzgxcC1kQnZZUGhQSmczb2hld3B3TjY4dkRMd3E1YWJHdEtscGRWejRQUHpLRmM0ZEdhZENYNzN6eG11SGJidDhmX0U4N2MyaDJzTWN1OU5lNXk5Zm9LUWRab2ZrQ2VtcFRKQWRRNlA1SUdCNmRvbVFCVEhSNHlRTXJkUkZvOFI2SjRqWkMyNnFJZkJV?oc=5",
+      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
       "category": "Automatisme",
       "source": "Fortune Business Insights",
       "date": "2026-12-07T08:00:00+00:00",
-      "description": "Taille du marché des joints industriels, part | Rapport de croissance [2026-2034] Fortune Business Insights"
+      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1438,12 +1321,12 @@
     },
     {
       "image": "",
-      "title": "« Un taux de réussite de 99 % n'est pas suffisant » : comment Samsung veut créer des robots fiables pour les usines du monde entier",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPU1ByTTNjOU5fMlZWeEtaU1lINHR5NVY0TE0zelN1dndEVGZkcXZVMURDNTBlajZ2dTB5bkxLNG9jbEFHdjZlczdfRHN6UEhtOG1EblpBSzVzR09POW5lSU5KNjVHTnZYNFdfY3AweDQxOERlNDB5ZGhsazN0dTVOUnlOZXJhNmc4Z3ZqMDJQQXRxM3VseHJGYUFfZ0VxVE13QlJidXF1YTNGUHIycmt2MEZMUWFNQnZaXzE2VHVZMDk0a25KSkxyQjhBUnlkVVl0TjJjZ3RHR29ST1d6UUI3bGNKbTFTUjRVdEJWcWV5NlRlSURncC0xMDN0cnA1MVpxdllwRGRpdzZDbGFOZGtV?oc=5",
+      "title": "Taille du marché des joints industriels, part | Rapport de croissance [2026-2034]",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbzgxcC1kQnZZUGhQSmczb2hld3B3TjY4dkRMd3E1YWJHdEtscGRWejRQUHpLRmM0ZEdhZENYNzN6eG11SGJidDhmX0U4N2MyaDJzTWN1OU5lNXk5Zm9LUWRab2ZrQ2VtcFRKQWRRNlA1SUdCNmRvbVFCVEhSNHlRTXJkUkZvOFI2SjRqWkMyNnFJZkJV?oc=5",
       "category": "Automatisme",
-      "source": "Science et vie",
-      "date": "2026-12-06T08:00:00+00:00",
-      "description": "« Un taux de réussite de 99 % n'est pas suffisant » : comment Samsung veut créer des robots fiables pour les usines du monde entier Science et vie"
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Taille du marché des joints industriels, part | Rapport de croissance [2026-2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1489,15 +1372,6 @@
       "source": "Codra",
       "date": "2026-12-04T17:59:41+00:00",
       "description": "Mon activité - Codra Classroom - Espace Client Codra Codra"
-    },
-    {
-      "image": "",
-      "title": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHZaZWpiTlhtQnVuM0RYV0FmQV9HSnE0X3BPTGx5RmFxVnE1ZGlqTWVLU01JUHZjQUZDdlJvV2RleHpSekdUUUMwdjR4Zld6MDRYeWo0LUNydWc0MU5TWmxSTVlwbjA1cXZiTWdFZkdoc3h3dzJjZVBZdjU2S2k1UEJaZ2thTDdvNVdWcnJvUTBBbEFuNS00?oc=5",
-      "category": "Automatisme",
-      "source": "Cyberattaque.org",
-      "date": "2026-12-04T08:00:00+00:00",
-      "description": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde Cyberattaque.org"
     },
     {
       "image": "",
@@ -1555,6 +1429,15 @@
     },
     {
       "image": "",
+      "title": "L’équipe AREAL vous donne rendez-vous au CGLE 2027",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFlSa2k3c0xBbmxXc3lBY1ZuRFgyQ0VCWElGUTBIZzVONEdNRGc0N2NwSDV6dnhIX0dPMDJRUU1uWXlVLUwwdEkydGZXb1dqTXA1NGhJVXNTNUxicEdOMHZQRkxRQWtuLW4xZ3djZGg1RE9WNlZKdXJOaTVPSEh1RFlvNWtXRjdJU3dySFpJa2xKNXQw?oc=5",
+      "category": "Automatisme",
+      "source": "areal-topkapi.com",
+      "date": "2026-12-02T08:00:00+00:00",
+      "description": "L’équipe AREAL vous donne rendez-vous au CGLE 2027 areal-topkapi.com"
+    },
+    {
+      "image": "",
       "title": "SIMATIC S7-1500/1200 Library for IO-Link (LIOLink) - ID: 82981502",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTmR5SEtneVZMd0NyMS1UZmpLUTlMOTFlR0lFbmZ4eVBBd0VlQjlKZGtyZzdXY0N5YTVZRGxCV3RvOG9pZnpNeWRIUjJmUkhjdlFqUFItSFpFaWl6RElFTVc5RTdWQWVLSUVPanlRQmQ5TUFQU1Q4UnNuaUlXVU5OWlZQQS1nc3pqUVpJZjhQcFVYT0pzajZzQkJhWXdPeUNEOUpJU2xPc25XZG1aSF9SY1hCNllZcUFOcFcwWDZON1dxdXczaW1kOA?oc=5",
       "category": "Automatisme",
@@ -1571,15 +1454,6 @@
       "source": "Siemens",
       "date": "2026-12-02T08:00:00+00:00",
       "description": "Updates for STEP 7 V19, S7-PLCSIM V19 and WinCC V19 Siemens"
-    },
-    {
-      "image": "",
-      "title": "L’équipe AREAL vous donne rendez-vous au CGLE 2027",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFlSa2k3c0xBbmxXc3lBY1ZuRFgyQ0VCWElGUTBIZzVONEdNRGc0N2NwSDV6dnhIX0dPMDJRUU1uWXlVLUwwdEkydGZXb1dqTXA1NGhJVXNTNUxicEdOMHZQRkxRQWtuLW4xZ3djZGg1RE9WNlZKdXJOaTVPSEh1RFlvNWtXRjdJU3dySFpJa2xKNXQw?oc=5",
-      "category": "Automatisme",
-      "source": "areal-topkapi.com",
-      "date": "2026-12-02T08:00:00+00:00",
-      "description": "L’équipe AREAL vous donne rendez-vous au CGLE 2027 areal-topkapi.com"
     },
     {
       "image": "",
@@ -1664,6 +1538,103 @@
       "description": "WAGO France WAGO"
     },
     {
+      "image": "https://cdn.lesnumeriques.com/optim/news/27/270218/186993c0-le-ssd-interne-fanxiang-s101-de-1-to-passe-sous-les-100-12__1200_678__0-256-3000-1947.jpg",
+      "title": "Le SSD interne fanxiang S101 de 1 To passe sous les 100 € (-12 %)",
+      "url": "https://www.lesnumeriques.com/ssd/le-ssd-interne-fanxiang-s101-de-1-to-passe-sous-les-100-12-n270218.html",
+      "category": "Actualités générales",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-31T11:01:00+00:00",
+      "description": "Le SSD interne fanxiang S101 de 1 To, au format 2,5 pouces, est proposé à 99,27 € sur Amazon.",
+      "full_summary": "1 To pour remplacer un disque dur vieillissant Avec 1 To, ce SSD offre assez d'espace pour installer le système, les logiciels et une bonne partie de vos fichiers sur un seul disque. Son format 2,5 pouces et son interface SATA III lui permettent de prendre place dans de nombreux ordinateurs portables et fixes un peu anciens. Ses débits sont par ailleurs limités par l'interface SATA : si votre ordinateur dispose d'un emplacement M.2 NVMe, un SSD à ce format sera nettement plus rapide. Les acheteurs lui attribuent une note moyenne de 4,5 sur 5, mais certains signalent des pannes après quelques mois ou un disque non reconnu par Windows."
+    },
+    {
+      "image": "",
+      "title": "Yozma IN 11 Pro, la moto cross électrique qui lève sa roue avant d’un simple bouton",
+      "url": "https://www.neozone.org/auto-moto/yozma-in-11-pro-la-moto-cross-electrique-qui-leve-sa-roue-avant-dun-simple-bouton/",
+      "category": "Actualités générales",
+      "source": "neozone.org",
+      "date": "2026-12-31T11:00:36+00:00",
+      "description": "Yozma dévoile une moto électrique tout-terrain de 8 000 W en pointe, capable d'atteindre 85 km/h et dotée d'une assistance au wheelie. L’article Yozma IN 11 Pro, la moto cross électrique qui lève sa roue avant d’un simple bouton , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
+      "auto_summary": "Yozma dévoile une moto électrique tout-terrain de 8 000 W en pointe, capable d'atteindre 85 km/h et dotée d'une assistance au wheelie. L’article Yozma IN 11 Pro, la moto cross électrique qui lève sa roue avant d’un simple bouton , rédigé par Nathalie Kleczinski , est apparu en premier sur NeozOne .",
+      "full_summary": "Aujourd’hui, le fabricant Yozma propose une moto électrique baptisée IN 11 Pro, équipée d’une assistance électronique pour réaliser cette figure. Une batterie plus imposante et un moteur qui gagne en puissance Yozma n’en est pas à son coup d’essai puisque cette IN 11 Pro vient se placer au-dessus de l’IN 11, une moto qui développait déjà 4 800 W en pointe. Yozma a conservé l’une des particularités de son précédent modèle, à savoir une assistance électronique au wheelie. Une moto électrique tout-terrain qui grandit aussi en dimensions La hauteur de selle passe de 75 à 82 cm sur cette nouvelle version, destinée, selon Yozma, aux pilotes âgés de 14 ans et plus, mesurant entre 1,55 m et 1,90 m."
+    },
+    {
+      "image": "",
+      "title": "Insta360 prépare un hybride d’entrée de gamme stabilisé pour relancer la photo abordable",
+      "url": "https://www.frandroid.com/marques/insta360/3381837_insta360-prepare-un-hybride-dentree-de-gamme-stabilise-pour-relancer-la-photo-abordable",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-31T10:56:25+00:00",
+      "description": "Insta360 consacre 105,47 millions de yuans, soit environ 15 millions d'euros, au développement de son premier appareil photo hybride, d'après un document boursier publié ce lundi 28 décembre. Le projet court jusqu'en juillet 2028.",
+      "full_summary": "En août, JK Liu, CEO et fondateur d’Insta360, avait confirmé qu’Insta360 préparait deux appareils photo hybrides, dont un à la forme jamais vue. Pour aller plus loin Meilleur appareil photo hybride 2026 : notre comparatif complet des Plein Format et APS-C Elle y chiffre à environ 15 millions d’euros un projet qui couvre ce premier hybride et une nouvelle caméra sur nacelle motorisée, dans la lignée de la Luna Ultra. Une monture maison, loin du Micro 4/3 attendu Sur le papier, le boîtier aura une monture à verrouillage rapide développée en interne, avec sa propre gamme d’objectifs, et une stabilisation du capteur conçue par Insta360. Or une monture maison ne peut pas être du Micro 4/3, souligne PetaPixel, même si Insta360 pourrait mener deux systèmes en parallèle."
+    },
+    {
+      "image": "",
+      "title": "Amazon retire 130 € à l’Oura Ring 5 : la référence des bagues connectées devient enfin plus accessible",
+      "url": "https://www.frandroid.com/bons-plans/3336645_amazon-retire-130-a-loura-ring-5-la-reference-des-bagues-connectees-devient-enfin-plus-accessible",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-31T10:55:39+00:00",
+      "description": "Si vous souhaitez suivre votre santé sans porter de montre ni de bracelet connecté, l’Oura Ring 5 est une excellente alternative. Plus compacte, plus endurante et plus précise que la génération précédente, cette bague connectée passe à 299 euros au lieu de 429 euros sur Amazon.",
+      "auto_summary": "Si vous souhaitez suivre votre santé sans porter de montre ni de bracelet connecté, l’Oura Ring 5 est une excellente alternative. Plus compacte, plus endurante et plus précise que la génération précédente, cette bague connectée passe à 299 euros au lieu de 429 euros sur Amazon.",
+      "full_summary": "Si vous cherchez une alternative plus discrète qu’une montre ou qu’un bracelet connecté, les bagues connectées se sont imposées comme la solution idéale — et l’Oura Ring 5 figure tout simplement parmi les références du genre. Ce qu’il faut retenir de l’Oura Ring 5 - Un anneau en titane de 2,28 mm d’épaisseur et 6,09 mm de large - Une autonomie annoncée de 6 à 9 jours selon la taille - Plus de 50 métriques de santé et une étanchéité jusqu’à 100 mètres Vendue à 429 euro, l’Oura Ring 5 s’affiche aujourd’hui en promotion à 299 euros sur Amazon. Si, par la suite, l’offre mentionnée dans cet article n’est plus disponible, merci de jeter un coup d’œil ci-dessous afin de dénicher d’autres offres concernant l’Oura Ring 5. Une bague qui se fait oublier au doigt La principale nouveauté de l’Oura Ring 5 saute immédiatement aux yeux (ou plutôt au…"
+    },
+    {
+      "image": "",
+      "title": "Le site des permis de conduire est fermé temporairement : France Titres fait le ménage après une intrusion",
+      "url": "https://www.frandroid.com/culture-tech/securite-applications/3381807_le-site-des-permis-de-conduire-est-ferme-temporairement-france-titres-fait-le-menage-apres-une-intrusion",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-31T10:52:57+00:00",
+      "description": "Le site qui traite les demandes de permis de conduire est suspendu depuis ce mercredi 30 décembre au soir, après la détection d'une intrusion dans le système de France Titres, a annoncé ce jeudi le ministre de l'Intérieur. Aucune date de réouverture n'a été donnée.",
+      "auto_summary": "Le site qui traite les demandes de permis de conduire est suspendu depuis ce mercredi 30 décembre au soir, après la détection d'une intrusion dans le système de France Titres, a annoncé ce jeudi le ministre de l'Intérieur. Aucune date de réouverture n'a été donnée.",
+      "full_summary": "Invité de BFMTV ce jeudi 31 décembre, Laurent Nuñez, ministre de l’Intérieur, a annoncé une intrusion dans le système qui traite les demandes de permis de conduire, coupé depuis mercredi soir. France Titres s’ajoute à une liste qui s’allonge depuis Noël, après le service de consultation du cadastre, coupé le 24 décembre, et le site de l’Assemblée nationale, piraté dans la nuit du 29 au 30 décembre. Le certificat d’examen du permis de conduire (CEPC), avec une pièce d’identité, vous permet de conduire pendant quatre mois à partir de la date de l’examen, en France uniquement. La déclaration de perte et la demande de nouveau permis se font en même temps, en ligne, sur le site de France Titres."
+    },
+    {
+      "image": "",
+      "title": "Transformer une RTX 2060 en RTX 2070 Super : ce logiciel libère la puissance cachée des cartes Nvidia GTX et RTX",
+      "url": "https://www.frandroid.com/marques/nvidia/3381561_transformer-une-rtx-2060-en-rtx-2070-super-ce-logiciel-libere-la-puissance-cachee-des-cartes-nvidia-gtx-et-rtx",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-31T10:45:05+00:00",
+      "description": "Transformer une GTX 1660 SUPER en GTX 1660 Ti ou donner à une RTX 4050 mobile autant de cœurs CUDA qu'une RTX 4060 mobile est maintenant possible, sans flash ni soudure, et sans incantation non plus. Seulement au travers d'une manipulation logicielle permettant de réactiver des cœurs CUDA inertes, mais déjà présents su",
+      "auto_summary": "Transformer une GTX 1660 SUPER en GTX 1660 Ti ou donner à une RTX 4050 mobile autant de cœurs CUDA qu'une RTX 4060 mobile est maintenant possible, sans flash ni soudure, et sans incantation non plus. Seulement au travers d'une manipulation logicielle permettant de réactiver des cœurs CUDA inertes, mais déjà présents su",
+      "full_summary": "Réactiver des cœurs CUDA présents sur une carte graphique GeForce, mais désactivés par Nvidia en usine, sans passer par une quelconque soudure, ni par un flash VBIOS, c’est la nouvelle tendance chez les joueurs adeptes de bidouillages sur leur GPU… Et cette tendance prend de l’ampleur. Nous vous parlions il y a quelques jours de l’utilisateur de Reddit qui a réussi à rallumer 256 cœurs CUDA désactivés en usine sur une GeForce RTX 4080. Des GeForce transfigurées, sans toucher au matériel Toujours sur Reddit, l’utilisateur Wellzd rapporte ainsi avoir réussi à augmenter le nombre de cœurs CUDA d’une GeForce GTX 1660 SUPER, le faisant passer de 1 408 à 1 536 (+9,1 %). La carte dispose donc désormais de 2 816 cœurs CUDA au lieu de 1 920 (+47 %), rapporte VideoCardz, soit plus que les 2 560 cœurs de la RTX 2070 SUPER."
+    },
+    {
+      "image": "",
+      "title": "Les effets spéciaux d’Avengers: Doomsday sont tellement ratés que mêmes les vrais décors ressemblent à de fonds verts",
+      "url": "https://www.numerama.com/pop-culture/2410877-les-effets-speciaux-davengers-doomsday-sont-tellement-rates-que-memes-les-vrais-decors-ressemblent-a-de-fonds-verts.html",
+      "category": "Actualités générales",
+      "source": "numerama.com",
+      "date": "2026-12-31T10:42:00+00:00",
+      "description": "Les faiblesses d'Avengers: Doomsday, pointées par la presse et par de nombreux spectateurs, ne sont pas que narratives. Visuellement, le film ressemble à un assemblage de fonds verts. Le making-of publié par Marvel Studios ce mardi 29 décembre raconte pourtant une autre histoire…",
+      "auto_summary": "Les faiblesses d'Avengers: Doomsday, pointées par la presse et par de nombreux spectateurs, ne sont pas que narratives. Visuellement, le film ressemble à un assemblage de fonds verts. Le making-of publié par Marvel Studios ce mardi 29 décembre raconte pourtant une autre histoire…",
+      "full_summary": "Quand on regarde le film Avengers: Doomsday, on croit assister à un assemblage de scènes tournées uniquement sous fond vert. Dans un message publié sur X ce mardi 29 décembre, Marvel Studios a dévoilé un court making-of, qui montre quelques coulisses du tournage d’Avengers: Doomsday. Oui, beaucoup de décors d’Avengers: Doomsday sont réels Le making-of confirme ce qu’avait annoncé Gavin Bocquet, chef décorateur du film. Avec ce making-of, Marvel Studios prouve au moins qu’Avengers: Doomsday ne repose pas uniquement sur des fonds verts."
+    },
+    {
+      "image": "",
+      "title": "Gmail adopte Material 3 Expressive jusque dans ses paramètres : ce qui change",
+      "url": "https://www.frandroid.com/marques/google/3381711_gmail-adopte-material-3-expressive-jusque-dans-ses-parametres-ce-qui-change",
+      "category": "Actualités générales",
+      "source": "frandroid.com",
+      "date": "2026-12-31T10:41:24+00:00",
+      "description": "Après avoir revu l'interface de Gmail sur Android, Google s'attaque maintenant à ses paramètres. L’application profite du nouveau design Material 3 Expressive qui voit s’afficher six catégories distinctes pour rendre les réglages plus faciles à trouver.",
+      "auto_summary": "Après avoir revu l'interface de Gmail sur Android, Google s'attaque maintenant à ses paramètres. L’application profite du nouveau design Material 3 Expressive qui voit s’afficher six catégories distinctes pour rendre les réglages plus faciles à trouver.",
+      "full_summary": "Avec une nouvelle mise à jour sur Android, c’est désormais au tour de ses paramètres de profiter de cette refonte, avec la promesse d’une expérience « plus fluide et conviviale », souligne 9to5Google. Une navigation facilitée La nouvelle interface regroupe désormais les paramètres en six catégories distinctes, chacune présentée dans un bloc aux coins arrondis, un élément graphique caractéristique de Material 3 Expressive. On y trouve aussi les réglages de la boîte de réception IA (AI Inbox), une fonction réservée aux abonnés payants Google AI Plus, Pro et Ultra. Jusqu’ici, la page des paramètres de Gmail s’ouvrait sur les préférences générales, suivies de la liste des comptes."
+    },
+    {
+      "image": "https://www.01net.com/app/uploads/2025/05/meilleur-smartphone-xiaomi-poco-redmi-1-1344x896.jpg",
+      "title": "Marché du smartphone : en 2027, les ventes tomberaient sous le milliard d’unités… pendant que le prix moyen atteint un record",
+      "url": "https://www.01net.com/actualites/marche-du-smartphone-en-2027-les-ventes-tomberaient-sous-le-milliard-dunites-pendant-que-le-prix-moyen-atteint-un-record.html",
+      "category": "Smartphones",
+      "source": "01net.com",
+      "date": "2026-12-31T10:36:58+00:00",
+      "description": "Le coup de massue sur le portefeuille des consommateurs ne fait que commencer. Selon une nouvelle étude du cabinet Omdia, la flambée du coût des composants s’apprête à faire chuter les livraisons mondiales de smartphones sous la barre symbolique du milliard d’unités en 2027, une première depuis 2013, alors que le prix ",
+      "auto_summary": "Le coup de massue sur le portefeuille des consommateurs ne fait que commencer. Selon une nouvelle étude du cabinet Omdia, la flambée du coût des composants s’apprête à faire chuter les livraisons mondiales de smartphones sous la barre symbolique du milliard d’unités en 2027, une première depuis 2013, alors que le prix",
+      "full_summary": "En parallèle, l’addition continue de s’alourdir : le prix de vente moyen d’un smartphone devrait encore progresser de 6,7 % pour atteindre un record absolu de 636 dollars (après 596 dollars en 2026). À l’autre bout du spectre, le très haut de gamme (800 dollars et plus) affiche une santé insolente, pesant près de 30 % des volumes, mais 64,8 % de la valeur totale du marché, avec un prix moyen propulsé à 1 390 dollars. Leurs livraisons devraient bondir de 37 % en 2027 pour atteindre 26,1 millions d’unités, portées par un prix moyen tutoyant les 2 000 dollars, et un iPhone Duo qui fait exploser le marché. Surtout, même si les volumes devraient timidement repartir à la hausse en 2028 (+2 à 3 % par an pour atteindre 1,06 milliard d’unités en 2030, loin du sommet de 2017), Omdia estime que le prix moyen mondial restera figé entre 633 et 639…"
+    },
+    {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/top-flop-doomsday-7-1280x853.jpg",
       "title": "Avengers Doomsday : le “Doom Mode” arrive au cinéma mais il risque de vous faire regretter d’avoir payé uneplace",
       "url": "https://www.journaldugeek.com/2026/12/31/avengers-doomsday-le-doom-mode-arrive-au-cinema-mais-il-risque-de-vous-faire-regretter-davoir-paye-uneplace/",
@@ -1671,8 +1642,8 @@
       "source": "journaldugeek.com",
       "date": "2026-12-31T10:32:49+00:00",
       "description": "Avengers Doomsday ressort au cinéma dans une version baptisée \"Doom Mode\" qui fait autant peur qu'elle donne envie.",
-      "auto_summary": "Avengers Doomsday ressort au cinéma dans une version baptisée \"Doom Mode\" qui fait autant peur qu'elle donne envie.",
-      "full_summary": "Cela fait déjà deux bonnes semaines que Avengers Doomsday est sorti au cinéma, avec toutes les péripéties que cet évènement a créées. Si après son fiasco critique on pensait avoir tout vu et tout entendu de la part de Marvel et des frères Russo pour tenter de défendre le film, la dernière chose à laquelle on s’attendait était un “Doom Mode”. Les frères Russo ont même dû prendre la parole pour défendre leur film, notamment en expliquant sur X certains de leurs choix narratifs, plutôt que de mettre dans le montage final les scènes coupées qui auraient peut-être permis de mieux comprendre leurs intentions. Mais si le Doom Mode peut attirer quelques curieux supplémentaires, alors c’est déjà ça de pris pour la firme."
+      "full_summary": "Cela fait déjà deux bonnes semaines que Avengers Doomsday est sorti au cinéma, avec toutes les péripéties que cet évènement a créées. Si après son fiasco critique on pensait avoir tout vu et tout entendu de la part de Marvel et des frères Russo pour tenter de défendre le film, la dernière chose à laquelle on s’attendait était un “Doom Mode”. Les frères Russo ont même dû prendre la parole pour défendre leur film, notamment en expliquant sur X certains de leurs choix narratifs, plutôt que de mettre dans le montage final les scènes coupées qui auraient peut-être permis de mieux comprendre leurs intentions. Mais si le Doom Mode peut attirer quelques curieux supplémentaires, alors c’est déjà ça de pris pour la firme.",
+      "auto_summary": "Avengers Doomsday ressort au cinéma dans une version baptisée \"Doom Mode\" qui fait autant peur qu'elle donne envie."
     },
     {
       "image": "",
@@ -1682,8 +1653,8 @@
       "source": "numerama.com",
       "date": "2026-12-31T10:31:10+00:00",
       "description": "Firefox a gagné plus de 8 millions d'utilisateurs grâce aux écrans de choix du navigateur imposés par le Digital Markets Act, affirme Anthony Enzor-DeMeo, CEO de Mozilla, dans une interview publiée ce mardi 29 décembre. Aux États-Unis, où aucune règle de ce type n'existe, Firefox plafonne à 3 % de parts de marché.",
-      "auto_summary": "Firefox a gagné plus de 8 millions d'utilisateurs grâce aux écrans de choix du navigateur imposés par le Digital Markets Act, affirme Anthony Enzor-DeMeo, CEO de Mozilla, dans une interview publiée ce mardi 29 décembre. Aux États-Unis, où aucune règle de ce type n'existe, Firefox plafonne à 3 % de parts de marché.",
-      "full_summary": "Or, en cette fin d’année 2026, Anthony Enzor-DeMeo, patron de Mozilla depuis un an, a indiqué que le navigateur que sa société édite en a bien profité. Un texte de loi, et tout est repeuplé Dans un entretien accordé à Fortune et publié le 29 décembre, il affirme que Firefox a gagné « plus de 8 millions d’utilisateurs rien qu’avec le DMA ». Sur iOS, dans les quinze mois qui ont suivi l’arrivée des écrans de choix, Firefox y comptait 113 % d’usagers quotidiens de plus qu’il n’en aurait eu sans le DMA, contre 12 % sur Android, où le navigateur partait d’une base bien plus élevée. Selon Mozilla, quelque 310 millions d’ordinateurs de bureau et portables dans l’UE restent ainsi privés d’un vrai choix de navigateur, et les petits navigateurs n’y sont pas mis en avant."
+      "full_summary": "Or, en cette fin d’année 2026, Anthony Enzor-DeMeo, patron de Mozilla depuis un an, a indiqué que le navigateur que sa société édite en a bien profité. Un texte de loi, et tout est repeuplé Dans un entretien accordé à Fortune et publié le 29 décembre, il affirme que Firefox a gagné « plus de 8 millions d’utilisateurs rien qu’avec le DMA ». Sur iOS, dans les quinze mois qui ont suivi l’arrivée des écrans de choix, Firefox y comptait 113 % d’usagers quotidiens de plus qu’il n’en aurait eu sans le DMA, contre 12 % sur Android, où le navigateur partait d’une base bien plus élevée. Selon Mozilla, quelque 310 millions d’ordinateurs de bureau et portables dans l’UE restent ainsi privés d’un vrai choix de navigateur, et les petits navigateurs n’y sont pas mis en avant.",
+      "auto_summary": "Firefox a gagné plus de 8 millions d'utilisateurs grâce aux écrans de choix du navigateur imposés par le Digital Markets Act, affirme Anthony Enzor-DeMeo, CEO de Mozilla, dans une interview publiée ce mardi 29 décembre. Aux États-Unis, où aucune règle de ce type n'existe, Firefox plafonne à 3 % de parts de marché."
     },
     {
       "image": "",
@@ -1693,8 +1664,8 @@
       "source": "frandroid.com",
       "date": "2026-12-31T10:31:07+00:00",
       "description": "La NSA et quatre autres agences fédérales américaines ont publié ce mercredi 30 décembre la liste des algorithmes de chiffrement qu'elles jugent fragilisés par des découvertes faites avec l'IA. On y trouve P-256, une courbe qui protège une bonne partie du trafic web.",
-      "auto_summary": "La NSA et quatre autres agences fédérales américaines ont publié ce mercredi 30 décembre la liste des algorithmes de chiffrement qu'elles jugent fragilisés par des découvertes faites avec l'IA. On y trouve P-256, une courbe qui protège une bonne partie du trafic web.",
-      "full_summary": "Ce jour-là, la NSA avait parlé d’une « menace significative » pour le chiffrement, mise au jour par des entreprises d’IA, sans dire quels algorithmes étaient visés, comme nous l’expliquions lors de l’annonce. Ce mercredi 30 décembre, l’agence a publié un communiqué commun avec la CISA, le NIST et deux autres services fédéraux, qui nomme enfin les algorithmes concernés. Google et Mozilla avaient d’ailleurs annoncé dès la semaine du 2 décembre qu’ils abandonnaient les algorithmes qui en dérivent. Washington assure que la menace n’a pas grandi Un haut responsable de l’administration, interrogé sous couvert d’anonymat par Reuters, affirme que ce communiqué ne traduit aucune aggravation depuis le 2 décembre et sert à « amplifier » le premier message."
+      "full_summary": "Ce jour-là, la NSA avait parlé d’une « menace significative » pour le chiffrement, mise au jour par des entreprises d’IA, sans dire quels algorithmes étaient visés, comme nous l’expliquions lors de l’annonce. Ce mercredi 30 décembre, l’agence a publié un communiqué commun avec la CISA, le NIST et deux autres services fédéraux, qui nomme enfin les algorithmes concernés. Google et Mozilla avaient d’ailleurs annoncé dès la semaine du 2 décembre qu’ils abandonnaient les algorithmes qui en dérivent. Washington assure que la menace n’a pas grandi Un haut responsable de l’administration, interrogé sous couvert d’anonymat par Reuters, affirme que ce communiqué ne traduit aucune aggravation depuis le 2 décembre et sert à « amplifier » le premier message.",
+      "auto_summary": "La NSA et quatre autres agences fédérales américaines ont publié ce mercredi 30 décembre la liste des algorithmes de chiffrement qu'elles jugent fragilisés par des découvertes faites avec l'IA. On y trouve P-256, une courbe qui protège une bonne partie du trafic web."
     },
     {
       "image": "",
@@ -1978,15 +1949,6 @@
       "auto_summary": "Samsung aurait dans ses cartons un concurrent des AirPods Max 2 et du WH-1000XM6 de Sony. Les premières images du Galaxy Studio laissent entrevoir une fonction dont Apple a toujours privé les utilisateurs de son casque audio, pour des raisons qui restent assez mystérieuses."
     },
     {
-      "image": "",
-      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
-      "category": "Électricité",
-      "source": "Boursorama",
-      "date": "2026-12-31T08:54:52+00:00",
-      "description": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris Boursorama"
-    },
-    {
       "image": "https://pic.clubic.com/v1/images/2490394/raw",
       "title": "Le malus automobile s'appliquera dès 103 g/km de CO2 au 1ᵉʳ janvier 2027, et des voitures hybrides perdront leur abattement de 100 kg",
       "url": "https://www.clubic.com/actualite-646318-malus-automobile-2027-103-g-km-hybrides-abattement-100-kg.html",
@@ -1996,17 +1958,6 @@
       "description": "Pour une voiture neuve immatriculée à partir du 1er janvier, vous paierez un malus dès 103 g/km de CO2, contre 108 g/km en 2026. Avec le budget 2027, validé mercredi par le Conseil constitutionnel, certaines voitures hybrides perdent aussi un avantage sur le malus au poids.",
       "full_summary": "Avec le budget 2027, validé mercredi par le Conseil constitutionnel, certaines voitures hybrides perdent aussi un avantage sur le malus au poids. Sponsorisé À partir de 125 g/km, une hybride non rechargeable perd ses 100 kg d'abattement Le malus au poids s'ajoute au malus CO2 dès que la voiture pèse 1 500 kg. Pour une hybride non rechargeable de 1 650 kg à 130 g/km, vous auriez payé 983 euros de malus CO2 et 510 euros de malus au poids en 2026, soit 1 493 euros. Si vous choisissez une voiture 100 % électrique, vous ne paierez aucun des deux malus, peu importe son poids.",
       "auto_summary": "Pour une voiture neuve immatriculée à partir du 1er janvier, vous paierez un malus dès 103 g/km de CO2, contre 108 g/km en 2026. Avec le budget 2027, validé mercredi par le Conseil constitutionnel, certaines voitures hybrides perdent aussi un avantage sur le malus au poids."
-    },
-    {
-      "image": "",
-      "title": "Ce TV 4K Mini LED Samsung de 55 pouces boosté à l’IA chute sous les 400 € pour la fin d’année",
-      "url": "https://www.frandroid.com/bons-plans/3317395_ce-tv-4k-mini-led-samsung-de-55-pouces-booste-a-lia-chute-sous-les-400-euros-pour-la-fin-dannee",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-31T08:47:34+00:00",
-      "description": "Avec cette réduction de plus de 100 euros sur Joybuy, le Samsung 55M70H se place parmi les téléviseurs les plus abordables du moment. À ce prix, ce TV Mini LED veut plaire à toute la famille, joueurs compris.",
-      "full_summary": "Pour ce prix, on a droit à une dalle Mini LED 4K, à la compatibilité HDR10+ pour les contrastes et à des réglages de l’image et du son gérés par l’IA. Franchement, c’est presque l’installation à privilégier, car ses deux pieds assez longs peuvent gêner si vous souhaitez ajouter une barre de son. Justement, ajouter une barre de son pourrait être intéressant puisque cet appareil possède une puissance sonore de 20 watts, ce qui peut être insuffisant selon la taille de votre salon. Avec une barre de son Samsung compatible, les haut-parleurs du TV et ceux de la barre jouent ensemble pour élargir la scène sonore.",
-      "auto_summary": "Avec cette réduction de plus de 100 euros sur Joybuy, le Samsung 55M70H se place parmi les téléviseurs les plus abordables du moment. À ce prix, ce TV Mini LED veut plaire à toute la famille, joueurs compris."
     },
     {
       "image": "",
@@ -2051,28 +2002,6 @@
       "description": "Les moins de 18 ans pourront encore discuter sans limite sur Snapchat, mais plus regarder de vidéos à volonté dans une grande partie des États-Unis. La maison mère de l'application a accepté ces restrictions pour clore un litige avec 39 procureurs généraux.",
       "full_summary": "Les moins de 18 ans pourront encore discuter sans limite sur Snapchat, mais plus regarder de vidéos à volonté dans une grande partie des États-Unis. Fin août, Meta acceptait de limiter Instagram et Facebook à deux heures par jour pour les mineurs américains. La maison mère de Snapchat a signé mardi un accord avec 38 procureurs généraux, auquel s'ajoute un accord séparé avec le Nevada. En France, vous pouvez limiter Snapchat depuis Family Link ou les réglages de l'iPhone Snap n'a pris ces engagements que dans les États signataires.",
       "auto_summary": "Les moins de 18 ans pourront encore discuter sans limite sur Snapchat, mais plus regarder de vidéos à volonté dans une grande partie des États-Unis. La maison mère de l'application a accepté ces restrictions pour clore un litige avec 39 procureurs généraux."
-    },
-    {
-      "image": "",
-      "title": "Raison sociale et IBAN exposés : pourquoi la fuite chez la Caisse d’Épargne intéresse les escrocs",
-      "url": "https://www.frandroid.com/culture-tech/securite-applications/3381543_raison-sociale-et-iban-exposes-pourquoi-la-fuite-chez-la-caisse-depargne-interesse-les-escrocs",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-31T08:17:32+00:00",
-      "description": "La Caisse d'Épargne prévient ses clients professionnels que leur raison sociale et leur IBAN ont pu être exposés lors d'un incident de sécurité survenu le 25 décembre 2026 chez iPaidThat, son prestataire de facturation électronique.",
-      "full_summary": "Or la banque explique qu’un incident de sécurité a touché cette plateforme le jour de Noël, dans une notification envoyée à ses clients et transmise au site spécialisé FrenchBreaches, qui l’a publiée ce mercredi 30 décembre. Elle exclut les identifiants et mots de passe, les données de carte bancaire, les soldes, les factures et les documents comptables. Faux RIB et prélèvements : ce que les entreprises doivent surveiller Un IBAN semble anodin, puisqu’il figure déjà sur les factures qu’une entreprise envoie à ses clients. Il peut envoyer un faux RIB « mis à jour » aux clients de l’entreprise pour détourner leurs paiements, ou se faire passer pour la banque en citant le vrai numéro de compte.",
-      "auto_summary": "La Caisse d'Épargne prévient ses clients professionnels que leur raison sociale et leur IBAN ont pu être exposés lors d'un incident de sécurité survenu le 25 décembre 2026 chez iPaidThat, son prestataire de facturation électronique."
-    },
-    {
-      "image": "",
-      "title": "iOS 28 : Siri pourrait enfin agir à votre place, mais pas forcément en France",
-      "url": "https://www.frandroid.com/os/ios/3381549_ios-28-siri-pourrait-enfin-agir-a-votre-place-mais-pas-forcement-en-france",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-31T08:11:58+00:00",
-      "description": "Apple travaillerait à un Siri capable de mener des tâches de bout en bout, avec iOS 28 en ligne de mire. En France, la nouvelle version de l’assistant manque pourtant toujours à l’appel sur iPhone.",
-      "full_summary": "Aujourd’hui, Siri attend encore une nouvelle demande à chaque étape, et Apple voudrait passer à autre chose. Selon Mark Gurman, de Bloomberg, la firme développe son propre agent d’IA, chargé d’accomplir des tâches pour vous. En novembre, Bloomberg a déniché une offre d’Apple pour un responsable chargé de piloter un agent capable de se servir d’un ordinateur : naviguer sur le web, manipuler des applications, lancer des commandes, écrire du code et le corriger. Sans accord d’ici là, Siri pourrait devenir un agent partout, sauf sur les iPhone vendus dans l’Union européenne.",
-      "auto_summary": "Apple travaillerait à un Siri capable de mener des tâches de bout en bout, avec iOS 28 en ligne de mire. En France, la nouvelle version de l’assistant manque pourtant toujours à l’appel sur iPhone."
     },
     {
       "image": "",
@@ -2138,17 +2067,6 @@
       "description": "De L'Odyssée à Jim Queen, quels ont été les meilleurs films de l'année 2026 selon Les Numériques ? Découvrez notre sélection.",
       "full_summary": "Comme chaque année, la rédaction des Numériques vous propose son récapitulatifs des longs-métrages - sortis en salles ou sur un service de streaming dans l'année en France - qui ont reçu nos meilleurs notes au cours des douze derniers mois, le tout agrémenté de nos coups de cœur. - Regardez la bande-annonce du film : #3 / Marty Supreme Marty Mauser, un jeune homme à l’ambition démesurée, est prêt à tout pour réaliser son rêve et prouver au monde entier que rien ne lui est impossible. - Regardez la bande-annonce du film : #6 / Disclosure Day Pendant que les autorités cherchent à étouffer l’affaire, Daniel Kellner, expert en cybersécurité lié à une organisation secrète, tente de révéler au monde l’existence d’une présence extraterrestre. - Regardez la bande-annonce du film : #8 / Projet dernière chance Ryland Grace, professeur de sciences,…",
       "auto_summary": "De L'Odyssée à Jim Queen, quels ont été les meilleurs films de l'année 2026 selon Les Numériques ? Découvrez notre sélection."
-    },
-    {
-      "image": "",
-      "title": "Cet écran PC 27 pouces à 180 Hz finit l’année avec un prix inférieur à 100 euros",
-      "url": "https://www.frandroid.com/bons-plans/3380417_cet-ecran-pc-27-pouces-a-180-hz-finit-lannee-avec-un-prix-inferieur-a-100-euros",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-31T07:34:00+00:00",
-      "description": "Sur le site de PC Componentes, le Gigabyte GS27FA passe sous la barre des 100 euros. Cet écran Full HD de 27 pouces grimpe à 180 Hz, est compatible avec l'AMD FreeSync et dispose d'un traitement pour limiter l'émission de la lumière bleue.",
-      "full_summary": "Les points forts du Gigabyte GS27FA : - La dalle Full HD de 27 pouces, équipée d’un antireflet - Le taux de rafraîchissement de 180 Hz et l’AMD FreeSync - La prise en charge du HDR (HDR Ready, sans certification) Grâce à cette offre de PC Componentes, le Gigabyte GS27FA passe de 135,99 euros à 99,16 euros. 180 Hz, dalle IPS et filtre anti-lumière bleue Le Gigabyte GS27FA possède une dalle IPS Full HD de 27 pouces. Pour les longues sessions de jeu, le Gigabyte GS27FA embarque la technologie Low Blue Light, qui réduit l’émission de lumière bleue, ainsi qu’une dalle sans scintillement (Flicker-free). Côté Nvidia, l’écran n’est pas certifié G-Sync Compatible, mais d’après le test de Display Ninja, la synchronisation adaptative fonctionne sans souci avec une carte GeForce en DisplayPort.",
-      "auto_summary": "Sur le site de PC Componentes, le Gigabyte GS27FA passe sous la barre des 100 euros. Cet écran Full HD de 27 pouces grimpe à 180 Hz, est compatible avec l'AMD FreeSync et dispose d'un traitement pour limiter l'émission de la lumière bleue."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/ultrahuman-1280x853.jpg",
@@ -2248,17 +2166,6 @@
       "description": "Que faire lorsqu’une faille de sécurité est découverte dans le pilote du pavé tactile d’un ordinateur portable qui a encore de beaux restes ? Chez Asus, la réponse a de quoi surprendre : le constructeur a tout bonnement recommandé de ne plus se servir de l’ordinateur.",
       "full_summary": "Si vous possédez un Zenbook UX305 ou un PC portable de jeu ROG G752 qui vous donne toujours entière satisfaction, Asus aurait bien aimé vous convaincre de passer à autre chose. Le constructeur taïwanais a publié une alerte de sécurité concernant une vulnérabilité dans Smart Gesture, le pilote du pavé tactile de plusieurs générations de ses ordinateurs portables. Dans une fiche d’assistance mise à jour cette semaine, Asus recommandait aux propriétaires des machines concernées de… cesser de les utiliser, comme l’a relevé VideoCardz ! Le constructeur a depuis manifestement revu sa copie, puisque la fiche en question recommande désormais de « cesser d’utiliser les pilotes concernés ».",
       "auto_summary": "Que faire lorsqu’une faille de sécurité est découverte dans le pilote du pavé tactile d’un ordinateur portable qui a encore de beaux restes ? Chez Asus, la réponse a de quoi surprendre : le constructeur a tout bonnement recommandé de ne plus se servir de l’ordinateur."
-    },
-    {
-      "image": "",
-      "title": "Vidéo toujours sans rival et ouverture ƒ/1,48 : l’iPhone 18 Pro revient en promotion pour la fin d’année",
-      "url": "https://www.frandroid.com/bons-plans/3380575_video-toujours-sans-rival-et-ouverture-%c6%92-148-liphone-18-pro-revient-en-promotion-pour-la-fin-dannee",
-      "category": "Smartphones",
-      "source": "frandroid.com",
-      "date": "2026-12-31T06:27:00+00:00",
-      "description": "L'iPhone 18 Pro, le nouveau haut de gamme compact d'Apple, est actuellement affiché à 1 419 euros au lieu de 1 479 euros sur Amazon. Une petite remise sur un modèle encore tout frais qui permet de démarrer 2027 avec le dernier iPhone en date sans payer le prix fort.",
-      "full_summary": "Pas d’iPhone 18 classique à ses côtés pour l’instant (il est attendu au printemps 2027) : sous le grand iPhone 18 Pro Max de 6,9 pouces, c’est lui qui ouvre la nouvelle génération. En échange, il évite les compromis de l’iPhone Air, que notre testeur rechargeait presque deux fois par jour. Si, par la suite, l’offre mentionnée dans cet article n’est plus disponible, merci de jeter un coup d’œil ci-dessous afin de dénicher d’autres offres concernant l’Apple iPhone 18 Pro. Un appareil photo taillé pour la nuit et la vidéo Le capteur principal ouvre à ƒ/1,48, et ça se voit dès que la lumière baisse.",
-      "auto_summary": "L'iPhone 18 Pro, le nouveau haut de gamme compact d'Apple, est actuellement affiché à 1 419 euros au lieu de 1 479 euros sur Amazon. Une petite remise sur un modèle encore tout frais qui permet de démarrer 2027 avec le dernier iPhone en date sans payer le prix fort."
     },
     {
       "image": "https://www.01net.com/app/uploads/2025/09/justice-illustration-1344x896.jpg",
@@ -2771,17 +2678,6 @@
       "description": "Il reste une journée à Elon Musk pour poser des humains sur Mars dans les temps. Ce rendez-vous, il l'avait fixé lui-même en 2020, sur une scène berlinoise ; six ans plus tard, aucun Starship n'a pris la route de la planète rouge, et le patron de SpaceX vient de redemander cinq ou six ans.",
       "full_summary": "Adieu les humains sur Mars en 2026 : Elon Musk rate son propre rendez-vous et promet une fusée sans équipage dans cinq ou six ans Le 1er décembre 2020, Elon Musk reçoit à Berlin le prix du groupe de presse Axel Springer, dont le patron, Mathias Döpfner, lui demande quand des humains se poseront sur Mars, en étant réaliste. Mars : dix ans de dates repoussées par Elon Musk Le pronostic berlinois avait déjà un aîné, puisque l'entrepreneur dévoilait dès 2016 un plan pour conquérir Mars en 2024. Onze mois plus tard, SpaceX faisait passer la Lune avant Mars, au motif qu'une ville lunaire pourrait voir le jour en moins de dix ans, contre plus de vingt pour sa cousine martienne. The mission of SpaceX remains the same: extend consciousness and life as we know it to… — Elon Musk (@elonmusk) February 8, 2026 Starship revient en entier, mais vise…",
       "auto_summary": "Il reste une journée à Elon Musk pour poser des humains sur Mars dans les temps. Ce rendez-vous, il l'avait fixé lui-même en 2020, sur une scène berlinoise ; six ans plus tard, aucun Starship n'a pris la route de la planète rouge, et le patron de SpaceX vient de redemander cinq ou six ans."
-    },
-    {
-      "image": "",
-      "title": "L’Autriche a voté pour le Tesla FSD en Europe, mais l’interdit quand même sur ses routes",
-      "url": "https://www.numerama.com/vroom/2410349-lautriche-a-vote-pour-le-tesla-fsd-en-europe-mais-linterdit-quand-meme-sur-ses-routes.html",
-      "category": "Mobilité",
-      "source": "numerama.com",
-      "date": "2026-12-30T14:08:45+00:00",
-      "description": "Le ministère autrichien des Transports a prévenu que le FSD de Tesla restera interdit sur les routes du pays, même après le feu vert européen attendu entre mi-janvier et fin janvier 2027. La réglementation autrichienne n'autorise aujourd'hui que deux aides à la conduite.",
-      "full_summary": "Depuis le vote des États membres de l’Union européenne du 15 décembre (22 pays pour, aucun contre), les propriétaires de Tesla attendent le FSD supervisé, rebaptisé Tesla Conduite Assistée (TCA) en français. Dans une page explicative mise à jour ce mardi 29 décembre, le ministère de l’Innovation, de la Mobilité et des Infrastructures (BMIMI) explique que l’usage du TAD sur les routes autrichiennes « reste pour l’instant interdit ». Avant le vote, Tesla a modifié son système, notamment en limitant à 10 % le dépassement autorisé de la vitesse maximale, contre 50 % auparavant, afin de rassurer les pays européens et de pousser en faveur d’une homologation. Même autorisé, le TAD demandera une démarche aux propriétaires Même avec un décret adapté, les Tesla déjà en circulation devront passer par une étape administrative.",
-      "auto_summary": "Le ministère autrichien des Transports a prévenu que le FSD de Tesla restera interdit sur les routes du pays, même après le feu vert européen attendu entre mi-janvier et fin janvier 2027. La réglementation autrichienne n'autorise aujourd'hui que deux aides à la conduite."
     },
     {
       "image": "https://www.journaldugeek.com/app/uploads/2026/12/gta-6-liste-357-vehicules-1280x853.jpg",
@@ -3508,15 +3404,6 @@
       "auto_summary": "OpenAI fait évoluer son agent de programmation Codex Cloud. Il est désormais possible de concevoir et de prévisualiser des applications iOS directement depuis un iPhone ou un iPad, sans avoir besoin d'un Mac. Une nouveauté qui comporte toutefois quelques restrictions."
     },
     {
-      "image": "",
-      "title": "Restaurer la capacité perdue : de nouvelles stratégies pour des batteries à flux plus durables",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORm9xcFluRjcxOHVkLTAtclIzbnRuakw5NjFMbFAyYzFVd1ZObFhrYm5pbVc4R25UY01PU3JDWXBCeWpGd0E4bVMydXRRRklDWW9pck1XZDloSHVWODFFalMtMjhsYkQxQV9SdzBVblk4dnA2TlRuRmxnX2tKRVBUYzRIWU02Tm95TFMwQ2hXLUY0Q2VZYTA0aDhZMkY5MlNXRFJ1dmV2QTB3NG1meWsybTBRcUp6WGxQV3dKZ0tkdmNUQmljckd2eVhQUUo?oc=5",
-      "category": "Électricité",
-      "source": "Enerzine",
-      "date": "2026-12-30T05:10:00+00:00",
-      "description": "Restaurer la capacité perdue : de nouvelles stratégies pour des batteries à flux plus durables Enerzine"
-    },
-    {
       "image": "https://www.01net.com/app/uploads/2026/07/Test-Honor-Magic-V6-01net-20-1344x896.jpg",
       "title": "Pliant format « passeport » : Honor préparerait une batterie de 7 000 mAh pour écraser l’iPhone Duo et le Galaxy Z Fold 8",
       "url": "https://www.01net.com/actualites/pliant-format-passeport-honor-preparerait-une-batterie-de-7-000-mah-pour-ecraser-liphone-duo-et-le-galaxy-z-fold-8.html",
@@ -3883,6 +3770,15 @@
       "auto_summary": "BYD prend tout le monde de court en déployant son système de conduite autonome sur ses modèles les moins chers. À la surprise générale, le logiciel ne demande aucun supplément en étant gratuit à vie. De quoi donner des sueurs froides au FSD de Tesla."
     },
     {
+      "image": "",
+      "title": "Aurinkokarhu et Futureal Energy Partners visent 3 GW de stockage en Finlande",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdURRYWczQWN6V0lyZDRfMTJDNHQ4bXJuUkMyYUpGUlBTZlNlX24yR0NSRVBxSWx4SC1jUG1qWVhoTl9WME5PbmJwMDdfRWdvdzg5T1R2V3pSY3k4eGNUakl3WHR2RDVqUm5jZ3BXcWFMX3hXRHdjNXlDS1lZdW0zbWkyX2FneThvYmVkMU93ZkdjS1ZzV3dpZEs4UjBvMEtEakNFZw?oc=5",
+      "category": "Électricité",
+      "source": "energynews.pro",
+      "date": "2026-12-29T12:18:14+00:00",
+      "description": "Aurinkokarhu et Futureal Energy Partners visent 3 GW de stockage en Finlande energynews.pro"
+    },
+    {
       "image": "https://www.01net.com/app/uploads/2026/12/Hotel-1344x896.jpg",
       "title": "Un site de réservation d’hôtel victime d’une cyberattaque : les clients déjà ciblés par des arnaques",
       "url": "https://www.01net.com/actualites/un-site-de-reservation-dhotel-victime-dune-cyberattaque-les-clients-deja-cibles-par-des-arnaques.html",
@@ -3936,17 +3832,6 @@
       "description": "Des chercheurs américains ont réussi à fabriquer du clinker en quelques secondes, avec un procédé qui pourrait réduire de 90 % les émissions de CO₂. L’article Du ciment fabriqué en 20 secondes au micro-ondes, l’étonnante découverte des chercheurs de Berkeley , rédigé par Nathalie Kleczinski , est apparu en premier sur ",
       "full_summary": "Je savais que la fabrication du ciment était particulièrement polluante, mais j’étais loin d’imaginer qu’un jour, des chercheurs utiliseraient des micro-ondes pour en fabriquer. Et pourtant, c’est bien ce que viennent de faire des chercheurs de Berkeley, de Stanford et du laboratoire national Lawrence Berkeley. Du vieux béton pour fabriquer du ciment neuf Lorsque nous avons réalisé notre terrasse, nous avions utilisé des gravats pour combler le trou avant de couler notre dalle. Pour vous donner une petite idée du chemin qu’il reste à parcourir, les chercheurs en sont encore à fabriquer quelques grammes de clinker, là où une cimenterie en produit des milliers de tonnes chaque jour.",
       "auto_summary": "Des chercheurs américains ont réussi à fabriquer du clinker en quelques secondes, avec un procédé qui pourrait réduire de 90 % les émissions de CO₂. L’article Du ciment fabriqué en 20 secondes au micro-ondes, l’étonnante découverte des chercheurs de Berkeley , rédigé par Nathalie Kleczinski , est apparu en premier sur"
-    },
-    {
-      "image": "https://www.01net.com/app/uploads/2026/12/bmw-i3-2-1344x896.jpg",
-      "title": "1 600 km à 0 °C avec 1 h de charge : la BMW i3 bouscule le match face au thermique",
-      "url": "https://www.01net.com/actualites/1-600-km-0-c-avec-1-h-charge-bmw-i3-bouscule-match-face-thermique.html",
-      "category": "Actualités générales",
-      "source": "01net.com",
-      "date": "2026-12-29T10:59:30+00:00",
-      "description": "On pense souvent qu’un long trajet en voiture électrique en hiver sera une pure galère. En choisissant le bon modèle, l’affirmation ne tient plus vraiment. C’est ce qu’a prouvé BMW avec la dernière i3 lancée dans un road-trip hivernal à travers la Roumanie.",
-      "full_summary": "Alors, quand certains entreprennent un voyage de plus de 1 600 km par temps froid, il y a de quoi les prendre pour de vrais farfelus. Meilleur cheval de la gamme à ce jour, la berline électrique revendique pour rappel 912 km d’autonomie sur le cycle WLTP en version 50 xDrive. Cette valeur époustouflante est rendue possible par une batterie de 108,7 kWh, la plus grosse proposée à ce niveau de gamme. Cinq arrêts et 60 minutes de charge cumulées Deux BMW i3 ont ainsi traversé la Roumanie en plein hiver durant deux jours.",
-      "auto_summary": "On pense souvent qu’un long trajet en voiture électrique en hiver sera une pure galère. En choisissant le bon modèle, l’affirmation ne tient plus vraiment. C’est ce qu’a prouvé BMW avec la dernière i3 lancée dans un road-trip hivernal à travers la Roumanie."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270124/c8454be2-sony-utilise-les-donnees-des-joueurs-playstation-pour-entrainer-l-ia__1200_678__700-557-7007-4113.jpg",
@@ -4013,17 +3898,6 @@
       "description": "À partir du 18 février 2027, l’Union européenne imposera des batteries remplaçables par tout un chacun dans la plupart des appareils portables. Les smartphones, eux, suivent leurs propres règles depuis juin 2025. Voici ce qu’elles garantissent à l’acheteur.",
       "full_summary": "C'est officiel : l'UE change les normes et à partir de février les appareils mobiles devront incorporer une fonction pour allonger leur vie utile Il y a 15 ans, il suffisait souvent d’un ongle pour changer la batterie d’un téléphone. Pourquoi les smartphones échappent à la règle générale de 2027 La règle qui arrive en février vise les produits équipés d’une batterie portable, de l’ordinateur à la console de jeu. Il laisse le choix au fabricant : soit le client peut changer la batterie lui-même avec des outils simples ou sans outil, soit l’opération est réservée aux professionnels et la batterie doit alors durer plus longtemps. Ce qu’un fabricant doit prouver pour garder la main L’usure d’une batterie se compte en cycles.",
       "auto_summary": "À partir du 18 février 2027, l’Union européenne imposera des batteries remplaçables par tout un chacun dans la plupart des appareils portables. Les smartphones, eux, suivent leurs propres règles depuis juin 2025. Voici ce qu’elles garantissent à l’acheteur."
-    },
-    {
-      "image": "https://cdn.lesnumeriques.com/optim/news/27/270121/38a92749-sa-voiture-electrique-de-moins-d-un-an-ne-recharge-plus-un-rongeur-est-accuse-6-960-de-reparation-et-personne-ne-veut-payer__1200_678__267-147-2132-1198.jpg",
-      "title": "Sa voiture électrique de moins d'un an ne recharge plus : un rongeur est accusé, 6960 € de réparation et personne ne veut payer",
-      "url": "https://www.lesnumeriques.com/voiture-electrique/sa-voiture-electrique-de-moins-d-un-an-ne-recharge-plus-un-rongeur-est-accuse-6960-de-reparation-et-personne-ne-veut-payer-n270121.html",
-      "category": "Mobilité",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-29T09:15:00+00:00",
-      "description": "Elle adorait sa première voiture électrique, jusqu'à ce dimanche d'octobre où un voyant rouge s'est allumé sur la route. Près de trois semaines plus tard, on désigne à cette avocate des Yvelines un coupable qu'elle n'a jamais vu : un rongeur, qui aurait attaqué un câble sous haute tension. La réparation est estimée à 6",
-      "full_summary": "Le SUV électrique affichait environ 19 000 km quand il est tombé en panne, un rongeur ayant, selon le diagnostic transmis par le loueur, endommagé un câble. Dans un témoignage publié le 11 décembre par Bevolt, elle raconte comment une réparation estimée à 6 960 € lui est restée sur les bras. L'assistance fait remorquer la voiture jusqu'à Dreux, en Eure-et-Loir, où il faut patienter jusqu'au 13 novembre pour connaître le verdict : le câblage haute tension serait à remplacer entièrement. Seulement, Banna est assurée au tiers, une formule qui laisse à sa charge les dégâts subis par son propre véhicule.",
-      "auto_summary": "Elle adorait sa première voiture électrique, jusqu'à ce dimanche d'octobre où un voyant rouge s'est allumé sur la route. Près de trois semaines plus tard, on désigne à cette avocate des Yvelines un coupable qu'elle n'a jamais vu : un rongeur, qui aurait attaqué un câble sous haute tension. La réparation est estimée à 6"
     },
     {
       "image": "",
