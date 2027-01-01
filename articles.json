@@ -1,14 +1,9 @@
 {
   "feed_health": {
     "checked": 116,
-    "successful": 80,
-    "failed": 36,
+    "successful": 81,
+    "failed": 35,
     "sources": [
-      {
-        "source": "maddyness.com",
-        "ok": true,
-        "articles": 10
-      },
       {
         "source": "numerama.com",
         "ok": true,
@@ -20,14 +15,19 @@
         "articles": 15
       },
       {
-        "source": "01net.com",
+        "source": "journaldugeek.com",
         "ok": true,
         "articles": 30
       },
       {
-        "source": "clubic.com",
+        "source": "maddyness.com",
         "ok": true,
-        "articles": 50
+        "articles": 10
+      },
+      {
+        "source": "01net.com",
+        "ok": true,
+        "articles": 30
       },
       {
         "source": "usinenouvelle.com",
@@ -40,9 +40,9 @@
         "articles": 15
       },
       {
-        "source": "lesnumeriques.com",
+        "source": "clubic.com",
         "ok": true,
-        "articles": 18
+        "articles": 50
       },
       {
         "source": "actuia.com",
@@ -50,9 +50,24 @@
         "articles": 15
       },
       {
-        "source": "journaldugeek.com",
+        "source": "01net.com",
         "ok": true,
         "articles": 30
+      },
+      {
+        "source": "lesnumeriques.com",
+        "ok": true,
+        "articles": 18
+      },
+      {
+        "source": "clubic.com",
+        "ok": true,
+        "articles": 50
+      },
+      {
+        "source": "automationworld.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "home-assistant.io",
@@ -65,34 +80,9 @@
         "articles": 40
       },
       {
-        "source": "automationworld.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "01net.com",
-        "ok": true,
-        "articles": 30
-      },
-      {
         "source": "blogdumoderateur.com",
         "ok": true,
         "articles": 30
-      },
-      {
-        "source": "clubic.com",
-        "ok": true,
-        "articles": 50
-      },
-      {
-        "source": "pv-magazine.fr",
-        "ok": true,
-        "articles": 10
-      },
-      {
-        "source": "controleng.com",
-        "ok": false,
-        "articles": 0
       },
       {
         "source": "neozone.org",
@@ -100,7 +90,12 @@
         "articles": 20
       },
       {
-        "source": "lembarque.com",
+        "source": "controleng.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "waterworld.com",
         "ok": false,
         "articles": 0
       },
@@ -110,9 +105,9 @@
         "articles": 0
       },
       {
-        "source": "cert.ssi.gouv.fr",
+        "source": "news.google.com",
         "ok": true,
-        "articles": 40
+        "articles": 0
       },
       {
         "source": "cert.ssi.gouv.fr",
@@ -120,33 +115,38 @@
         "articles": 40
       },
       {
-        "source": "waterworld.com",
+        "source": "lembarque.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "cert.ssi.gouv.fr",
+        "ok": true,
+        "articles": 40
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "pv-magazine.fr",
+        "ok": true,
+        "articles": 10
+      },
+      {
+        "source": "news.google.com",
         "ok": false,
         "articles": 0
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -157,7 +157,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 2
       },
       {
         "source": "news.google.com",
@@ -172,7 +177,7 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 0
       },
       {
         "source": "automation.com",
@@ -182,11 +187,6 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 3
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
         "articles": 0
       },
       {
@@ -197,26 +197,11 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
+        "articles": 1
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
         "articles": 0
       },
       {
@@ -232,7 +217,22 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 11
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "plcopen.org",
@@ -242,27 +242,12 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
+        "articles": 4
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 21
+        "articles": 11
       },
       {
         "source": "news.google.com",
@@ -272,12 +257,17 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 22
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -291,28 +281,8 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
+        "articles": 10
       },
       {
         "source": "news.google.com",
@@ -327,6 +297,16 @@
       {
         "source": "news.google.com",
         "ok": true,
+        "articles": 2
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 1
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
         "articles": 0
       },
       {
@@ -336,32 +316,7 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -391,11 +346,6 @@
       },
       {
         "source": "news.google.com",
-        "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": false,
         "articles": 0
       },
@@ -412,16 +362,6 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
         "articles": 0
       },
       {
@@ -436,16 +376,6 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
         "articles": 0
       },
@@ -462,7 +392,77 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 2
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
       },
       {
         "source": "news.google.com",
@@ -476,16 +476,6 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
         "articles": 0
       },
@@ -493,16 +483,6 @@
         "source": "news.google.com",
         "ok": true,
         "articles": 4
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 1
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 19
       },
       {
         "source": "news.google.com",
@@ -517,11 +497,11 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 1
+        "articles": 19
       },
       {
         "source": "news.google.com",
-        "ok": true,
+        "ok": false,
         "articles": 0
       },
       {
@@ -532,22 +512,57 @@
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 8
+        "articles": 9
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": false,
+        "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": true,
-        "articles": 63
+        "articles": 76
       },
       {
         "source": "news.google.com",
-        "ok": false,
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 3
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
         "articles": 0
       },
       {
         "source": "news.google.com",
         "ok": false,
         "articles": 0
+      },
+      {
+        "source": "news.google.com",
+        "ok": true,
+        "articles": 5
       },
       {
         "source": "news.google.com",
@@ -556,23 +571,8 @@
       },
       {
         "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
-        "ok": false,
-        "articles": 0
-      },
-      {
-        "source": "news.google.com",
         "ok": true,
         "articles": 51
-      },
-      {
-        "source": "news.google.com",
-        "ok": true,
-        "articles": 3
       },
       {
         "source": "news.google.com",
@@ -586,8 +586,8 @@
       }
     ]
   },
-  "updated_at": "2027-01-01T10:01:29.187721+00:00",
-  "successful_feeds": 80,
+  "updated_at": "2027-01-01T10:31:24.916699+00:00",
+  "successful_feeds": 81,
   "articles": [
     {
       "image": "",
@@ -645,15 +645,6 @@
     },
     {
       "image": "",
-      "title": "Les fuites d’eau sous surveillance numérique",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclVjbU03WXBQOWppMDlOYTBlck9XUXBPcUtzNGNwX1BYcEdYNGYxQ0hlemxVbnVrSE9GM3JsdzlfcFFmZTdnR0N2NUlXYndTTVptS3BvNTROazhZandia253Y0ZPb3BRZENCVHM3R192d08zUFZfMDBHZEwzekxjTXNB?oc=5",
-      "category": "Automatisme",
-      "source": "www.horizons.dz",
-      "date": "2026-12-26T18:49:07+00:00",
-      "description": "Les fuites d’eau sous surveillance numérique www.horizons.dz"
-    },
-    {
-      "image": "",
       "title": "Sapiologie défie les leaders de la PLM avec sa plateforme conçue pour réduire l’impact environnemental sur l’ensemble du cycle de vie des produits",
       "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdUVyOVRoZW84b04zZ1hoYWpVQXZ0NUk3Q25Dd0lPTW5hcUJrZ2lqSGRNTmNVb2VQZHVYYjZpbnhHUDg2SF9ubHlzVGR1ZmN6Vk1Qc0k2YXZFM1JuWk14SFBxZVBFMklWTXExOVVESVFWMGFQMkRVNWd1RXRTWG5lQmdxNl9HYmh0dVhEMjBqOTBVd2JicGRCYnFWMVdNTHBwcjZoWWFacll3UnphcF9VSGVhRnc2UThIQ2VPLXJQT0Vxak93Wi1yUC1uNWRGQU9Pc0p3aXgwUXJ0bl9McjdRVl9EX2ttaXRRTWVvZVFLczM5cGpLdV9qTzVsaHdrR1FsOGY0aDgxczBtLV8xbDlZYUxxSDQxWm9ZMHRvQm9HcF9tR3pQRXhTWTZQZ2FFZWpJUjVURnNQUHdjQzlsNDR5anNyZnQtcVdXTWt3YjlaSXhwd09VaVJqVjMteGcxX055NlE?oc=5",
       "category": "Automatisme",
@@ -669,6 +660,15 @@
       "source": "Dreamjob.ma",
       "date": "2026-12-25T08:00:00+00:00",
       "description": "OCP Maintenance Solutions recrute des ingénieurs en électronique, logiciel embarqué et intelligence artificielle Dreamjob.ma"
+    },
+    {
+      "image": "",
+      "title": "Accueil - Espace Client Codra",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9oWUVlTlJFV2JXcVZEMjZfTHZzMHljNW5SbVJMV0pqZW5Ea2Fha3AzT1Q1TXI0T0p5dHpBdnE2ckU?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-24T15:30:00+00:00",
+      "description": "Accueil - Espace Client Codra Codra"
     },
     {
       "image": "",
@@ -916,6 +916,15 @@
     },
     {
       "image": "",
+      "title": "AS12-30-10-26",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUEdWOFBUbXRDbHZxWDFvdkpjNDBiT1ZRZFdwRnRidmNfZXE2d05wUWtVN1MzNkVXY1NBdzBSdUpJY09yTnlrUUFKQVFnYjZpTmNJOTlNVzFDaEgyU2lZY2k0N1B4X3c?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-16T18:43:45+00:00",
+      "description": "AS12-30-10-26 ABB"
+    },
+    {
+      "image": "",
       "title": "Central User Management with \"User Management Component (UMC)\" - ID: 109780337",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbDRLV3NyU19CVFFLVWF3WDcxdXMxclVhVC0wVnB3dy1hSDhNU2Fpa0Vxanl6NUJQdFdNMk40aDVBWTNvVGhmSE55eFk4cS1ZdWVORm14TjI4ZmFleFVHemgxYXhHZTRKNkRwTlhIdDhYMV9yM1NRRHB3X2ZmakJHRTlVMFlwOHpWU2l0bWctdUI2TDVTSjk2Y2daaHgxSHRRRno2V2hTZnY4aEZtYlpYUzFsZnNxYkNlbEVCM3RlNzdJWU1vN0ZCQVZWVGhJa29ZUWM4UFB1LVQ?oc=5",
       "category": "Automatisme",
@@ -1060,6 +1069,24 @@
     },
     {
       "image": "",
+      "title": "undefined - Espace Client Codra",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50RzNjRHpaem1DT1pTdVhjMERzZmlYeXQ5TUsxa1UtYWpJa2oxSWY4MVZuWlJvWDYwRC1UZ3ctdjlGQ2FoLUZ5eG9QUEc2c204Ym16RDlIY0J1TTZkWVBRcUFRc0tIWDdRVlhhamZmejczZw?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-10T20:01:25+00:00",
+      "description": "undefined - Espace Client Codra Codra"
+    },
+    {
+      "image": "",
+      "title": "Traces de l'application",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjk5Y1RKOUFHaVl5THZ3YUdQZEtNWFRYNWxmRkZpX3Y1Mkp5TzlFa3BhZWVNamkzQVRJLXdvamxQZG9kUTJSOXcxQnVIOF9UeklvcVlNM2loTHpZeVA5alBlcmhVZGpqWVM2LTNXaHI4N3ZPVWhMdjhhNGJjMThqTnhnZ0dwQnlYMzV6OHBVT0hRMEd0emc?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-10T16:08:46+00:00",
+      "description": "Traces de l'application Codra"
+    },
+    {
+      "image": "",
       "title": "S7-PCT V3.5 SP4 upd4 for IO-Link Master - ID: 32469496",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQTk0STFBd192N1FEaFJFUWs1eWZwaTlZT2lhWlFpVGpZX0J4T3UtellDNHhQWF81Mm13clA4VDlQcnVKa3pyVUNFdmdyZXN2QWZNX2NSQUstUHNZUDd2dGRxVUZRZWt1SlZFVDZxNGFWWndkdXFWYzg3V0NEbjFyc0tOemwtT0lYTzNIRDBZaFJOOEZuWmtGRnlyTnlqWEZHVlJv?oc=5",
       "category": "Automatisme",
@@ -1096,6 +1123,15 @@
     },
     {
       "image": "",
+      "title": "Utilisateurs et annuaires",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHQxYVlULVIxd05BRFNvNE1nbzF4aHNCNGRpcEdVbExGdTA5M2hLUlVQckZzNWwtdF9PaUpmMVJLd01jNXlRTUFYQVlkcWNHR3F3eGhZTUpBRUstSkFTd0FlRkhyeW5hNGZBdFJpWmNiV25FN2NmM3pJVGZOd0xHYnN0SktOZnFqZk5FS3ZRQVNKSWU2bWFUMnVERkJiVmoyUnVr?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-09T11:16:05+00:00",
+      "description": "Utilisateurs et annuaires Codra"
+    },
+    {
+      "image": "",
       "title": "Le robot Atlas déplace un frigo de 23 kg : vers une révolution dans les usines ?",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNlhXUE5zajRKalZlQWxaYzA2U3c4VFI2RnNvWUt3U1pUbzA2VENnZDBJX3g4NFdrdVlMOWRRU3NJczZQRDltWFU0YWcza3R5T2dXV1o4ckdNOTVHRnRNWG0wcmVKS1FiVURiV1FSclhsRmQ0MHR2blRpYldIRWtQY2QxekxuZEkxNnkxODVRU3ZYMWJmTGJmWVBBUXF0elVNZzZobFJOVU4xWjdiQllfa2wzT25BS1pR?oc=5",
       "category": "Automatisme",
@@ -1120,6 +1156,15 @@
       "source": "ZDNET",
       "date": "2026-12-09T08:00:00+00:00",
       "description": "Le constructeur automobile chinois BYD utilise des robots humanoïdes dans ses usines ZDNET"
+    },
+    {
+      "image": "",
+      "title": "Vos contacts Panorama & COOX",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12eHFRbzBtNTJWV21mWXhIT3hYMXJYSjZON25yamR1SmVNcDlWeUdydFl2UjZwNnE5ak5ZNFFRZ3I5SG5WNGtCdENSRQ?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-09T05:52:16+00:00",
+      "description": "Vos contacts Panorama & COOX Codra"
     },
     {
       "image": "",
@@ -1159,12 +1204,21 @@
     },
     {
       "image": "",
-      "title": "How can I setup Java to access webpage of STB under Win10/7 OS ?",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oYjk4Smp0aFowQnBPRk9mZlBReGxoM0Y3RE1kX084TXN0clE0aEpxRjl1dURaaDRIM0MtMjJ6WDFxV2VuMjQ0OXlVdEpmdEdv?oc=5",
+      "title": "Les processeurs M340 sont-ils fournis avec une carte mémoire ?",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE12VXhQUmVCbXdBLWJnNnZ4Y3hMS3N2VG83ZjE4Mmw1bFJaZTdQT1l1RVllV0Z0clozU3hjejliNnN3NjdEUGRFazFFalNwQm8?oc=5",
       "category": "Automatisme",
       "source": "Schneider Electric",
-      "date": "2026-12-08T08:00:00+00:00",
-      "description": "How can I setup Java to access webpage of STB under Win10/7 OS ? Schneider Electric"
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Les processeurs M340 sont-ils fournis avec une carte mémoire ? Schneider Electric"
+    },
+    {
+      "image": "",
+      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1195,6 +1249,15 @@
     },
     {
       "image": "",
+      "title": "Taille du marché de la connectivité IoT, part, rapport sur la croissance, 2034",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HMGpPb3M4Z0xtT0FNc1ByVl9yZzRiblBZbjl2Qkw5NXIzelZQOG0zbVhPVzFaTEROcEYycHRVUG5UQ3JvNEJ0SDA2cy1wQmhQTnFpQkh2UDlzUEhYNnZNTmNjV1BPdFhXTkg5M0ZZNGJkVTVfSUhyZ3hrSmtLQQ?oc=5",
+      "category": "Automatisme",
+      "source": "Fortune Business Insights",
+      "date": "2026-12-07T08:00:00+00:00",
+      "description": "Taille du marché de la connectivité IoT, part, rapport sur la croissance, 2034 Fortune Business Insights"
+    },
+    {
+      "image": "",
       "title": "Taille du marché de l’IA générative, part | Analyse de la croissance [2034]",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE01YWI0cEVfR3hzWE1SMmxXRVFzc05uN05CQUpLaW9zUnE3S0Z5Rl9LYUxfQWNGcTBpUTZ3WldqU2N3YnhrQkRod2wxVUROaXdzMnptbUY1eVBaMEhLOTB4UVNGSkY2WGpuaTZyNG9iRlBrcDlnaDY1ajhB?oc=5",
       "category": "Automatisme",
@@ -1210,15 +1273,6 @@
       "source": "Fortune Business Insights",
       "date": "2026-12-07T08:00:00+00:00",
       "description": "Rapport sur la taille et la part du marché de l’Internet des objets [2034] Fortune Business Insights"
-    },
-    {
-      "image": "",
-      "title": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034]",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVVsR00tTlJWNGN6Y3p4Szc1ZEhJbzE4ekF5X2JlMXZEbTd1ajAzQjVRVWNKR3ZYdWgyeHowcHR0b1k3MFJIWEduTUNQa05UaUxaU2dfZG9XSXBydjJjWXU2YlJwOU1iVTFjRVU2Vm5WQm0wSmRkQVBldjhjZHhQaGtuQU1UWGpnQ1pwa3Q1MUk0TWVuMUJTOXd1aw?oc=5",
-      "category": "Automatisme",
-      "source": "Fortune Business Insights",
-      "date": "2026-12-07T08:00:00+00:00",
-      "description": "Taille du marché de l’automatisation industrielle, part | Rapport de croissance [2034] Fortune Business Insights"
     },
     {
       "image": "",
@@ -1249,12 +1303,75 @@
     },
     {
       "image": "",
+      "title": "Panorama Suite : supervision, acquisition, Historian et MES",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83Y1NOU0N5Ny14bV9Yc0tqY0FSQ21tYTNkYnJCZDBHcDMyUXFZWlY4MUdmZ3hTdDc4TE1BRmwwZTZjUkdqMEktRHlEaGVnYzN1Um94anN5eXdELXA5dGg2NjVPWC1ER1pXRmYyN1c4ZXhIeDVHbzBBT0g3SGs?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-06T08:00:00+00:00",
+      "description": "Panorama Suite : supervision, acquisition, Historian et MES Codra"
+    },
+    {
+      "image": "",
+      "title": "IHM Desktop et Web : affichage, navigation et commandes",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUExsQUw3S1FDRHFkS0Z5MzY2REFCYzY1SVRiQ0FRa3BqQ2tTMmxiVUtfRWlKa0NIdThISE1QQndwNk9uOS0zN1pFOVhQYVRvclVwZURhYnBvNFlRRmgtcGFYYmoyUnlaT29hdjlnUTJGaWRwV21DNmxNcjNJSVFOR0FLOHk4a3k4VG5qOV9JUjhhaFZvR2VDVA?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-06T08:00:00+00:00",
+      "description": "IHM Desktop et Web : affichage, navigation et commandes Codra"
+    },
+    {
+      "image": "",
+      "title": "Installer Panorama et démarrer un premier projet",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdkFQekMtWnFwb29OQUNxTXJSa0Y2WDFhSEdYUXdQYWc2enhxbVF3NVc4UGlKTC1veEFNeW15bmhsOGVlWUlBcngxaklzLTlmTnVvNS16UVAxLUN0eVBrUnFZUVZyVzNlOTNyLVBSYjFGX09wdlhneVFUcFJJVEM2Tw?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-06T08:00:00+00:00",
+      "description": "Installer Panorama et démarrer un premier projet Codra"
+    },
+    {
+      "image": "",
       "title": "« Trois mondes qui avaient du mal à se parler » : entre la Mayenne et la Sarthe, élus et industriels avancent désormais ensemble | Le Maine Libre",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNYVVCOXJkNnE4SEM5V052YV80RVc3MTNCUHFUWnZha0xBcmpJTXhBYWVtTlpyd3pTRjlGZ3YxazMxSlk3MnhPTkdaVGFGSWo3azdYQ3FLNVFiODhzRUphLXRzcWNEaGdVSEpGTVRWc0xoeE4zbkcwQ3hVUDQ4bzM2dS14NDZlamZNS3RyTVNpTWkwMlZ4dlFGYnJYOW9ZYy1mLTRraV81OVdTZnNxQ1hQajRsRG1YLVNMZkUwM2pzYmVnNnhhY2xZYkNWNTRydVRfZ0VVS0F5TnYwOFE1ZUJzYWZDRlRsY1REV2Z2RGhZRmU3SXBXMmVzbU5KVXkwM2o2b1lLR2hFcC1NcXpXeU9ldmNoRzI4Ti1ZYkxyLWhwWE5IdVM5VkFwQXB3?oc=5",
       "category": "Automatisme",
       "source": "Ouest-France",
       "date": "2026-12-05T08:00:00+00:00",
       "description": "« Trois mondes qui avaient du mal à se parler » : entre la Mayenne et la Sarthe, élus et industriels avancent désormais ensemble | Le Maine Libre Ouest-France"
+    },
+    {
+      "image": "",
+      "title": "Supervision & CC/Programmation horaire",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oaUFodWNXLWI4Uzg5UHFpa1JwWXdRYkdBcVRSR0xxVUhWNjBsYkE3bmRWb2NkcGE2U0JtWS1Ra1lMNVlkQmdKeWlIMEZvd053OVVONWlPUFF3a2I4aFJQWDlHNkp1RFZZOVVTaGNadlpKOGZMX1g1RklTSGU?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-04T19:16:01+00:00",
+      "description": "Supervision & CC/Programmation horaire Codra"
+    },
+    {
+      "image": "",
+      "title": "XT1B 160 TMD 125-1250 4p F F InN=50%",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0ZRZmlZMnR1VlNQM2VfR1V3WDNYcW1GT3k3eTVDUkMxV0FyMWh5Vmh4SFlISWsySnVCb2NRTlpDeVRWX3lYdllmSFNIUTVTN2k0dEpRWTBiSFhjeHdzd2NoZU9UcnpOcGtZUVFWQXZtU1prYVNfWHAxQk45UFoxVjJqTlFqanhLb2VF?oc=5",
+      "category": "Automatisme",
+      "source": "ABB",
+      "date": "2026-12-04T19:00:03+00:00",
+      "description": "XT1B 160 TMD 125-1250 4p F F InN=50% ABB"
+    },
+    {
+      "image": "",
+      "title": "Mon activité - Codra Classroom - Espace Client Codra",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nTE1jTG9nLVVaak1uZDh4MG5xVlRmRi1NWFozbUZXMUVWQXg3cDBvZGxHTE1DUDZaVW5rRVNDVFQ0X2Nxdy1pNENvOTdWSWRwUzA4bm45TVY?oc=5",
+      "category": "Automatisme",
+      "source": "Codra",
+      "date": "2026-12-04T17:59:41+00:00",
+      "description": "Mon activité - Codra Classroom - Espace Client Codra Codra"
+    },
+    {
+      "image": "",
+      "title": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHZaZWpiTlhtQnVuM0RYV0FmQV9HSnE0X3BPTGx5RmFxVnE1ZGlqTWVLU01JUHZjQUZDdlJvV2RleHpSekdUUUMwdjR4Zld6MDRYeWo0LUNydWc0MU5TWmxSTVlwbjA1cXZiTWdFZkdoc3h3dzJjZVBZdjU2S2k1UEJaZ2thTDdvNVdWcnJvUTBBbEFuNS00?oc=5",
+      "category": "Automatisme",
+      "source": "Cyberattaque.org",
+      "date": "2026-12-04T08:00:00+00:00",
+      "description": "PLC2SHELL : une faille critique menace les automates industriels à travers le monde Cyberattaque.org"
     },
     {
       "image": "",
@@ -1330,21 +1447,12 @@
     },
     {
       "image": "",
-      "title": "Rejoindre l’équipe AREAL : nos offres d’emploi",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80Z2pnWlhoVE9nUlZoVFAxRndrZDhkRFYzV0NydUFRa2p3bXRQTEFvSjlJRmdid21IN1ZOTk04NFdIY3lpUnFocDMwS3l4Vk1YTkctdHlWUQ?oc=5",
+      "title": "Preventa XPS-MC - contrôleur sécu - 24Vcc - 32 entrées - signal. 46 DEL",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY3FYNHB5T21velo1b1VRRWxlQ0lneDc3SHRvNWpFWHFBVDlHUk5zdDJFLTRVZUVxUUpHcEY2bFZOanBkWmVQZDcwMVRxX3hSUW5NREJsbWZFYndDZkNNRjc5S29hYzMzV3MtZDZmN3E4REdBMXplY2ludTcxbHRrMEt5NFFqVFdhMVR3d0V2Qml3RVFhYkJGRFk2RDRhWFd0UXd1Q1N4M1c3YXhKMnVwRi1BZUp4TlF3d0R3?oc=5",
       "category": "Automatisme",
-      "source": "areal-topkapi.com",
-      "date": "2020-11-30T19:52:14+00:00",
-      "description": "Rejoindre l’équipe AREAL : nos offres d’emploi areal-topkapi.com"
-    },
-    {
-      "image": "",
-      "title": "Module bilans du logiciel de supervision industrielle Topkapi",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xWHZzMmtfZ1hpcFFsUVRDR2hfRlpLTURxVGNyLWJhdENtbTNxMmVpT1htLVVCZldxb1JELWZJdmY5Rml4Z2lVWkc4dEFVSFJiNjdPUGJNakI0Z3pRcnA4?oc=5",
-      "category": "Automatisme",
-      "source": "areal-topkapi.com",
-      "date": "2020-11-26T18:27:02+00:00",
-      "description": "Module bilans du logiciel de supervision industrielle Topkapi areal-topkapi.com"
+      "source": "Schneider Electric",
+      "date": "2021-12-10T12:52:04+00:00",
+      "description": "Preventa XPS-MC - contrôleur sécu - 24Vcc - 32 entrées - signal. 46 DEL Schneider Electric"
     },
     {
       "image": "",
@@ -1357,14 +1465,90 @@
     },
     {
       "image": "",
+      "title": "« Jusqu’à ce que tous les problèmes de maths soient résolus » : un tableau de bord recense les copies rendues par l’IA en 2026, les humains ont une montagne de corrections pour 2027",
+      "url": "https://www.numerama.com/tech/2409627-jusqua-ce-que-tous-les-problemes-de-maths-soient-resolus-un-tableau-de-bord-recense-les-copies-rendues-par-lia-en-2026-les-humains-ont-une-montagne-de-corrections-pour-2027.html",
+      "category": "Actualités générales",
+      "source": "numerama.com",
+      "date": "2027-01-01T10:30:00+00:00",
+      "description": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématiciens doivent maintenant comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours.",
+      "auto_summary": "Un site recense chaque semaine les grands problèmes de maths qui tombent, presque toujours avec l'aide de l'IA. Après une année 2026 hors norme, les mathématiciens doivent maintenant comprendre des preuves que leurs propres auteurs ne maîtrisent pas toujours.",
+      "full_summary": "À 48 heures du passage à la nouvelle année, la page d’accueil du Mathocalypse Tracker affiche le nombre 47, sur une grille de cent cases qui se colorie à mesure que les grandes énigmes des mathématiques trouvent une solution. Le compteur est signé Damon Binder, un physicien de formation devenu chercheur chez Coefficient Giving, où il travaille sur les risques liés à l’IA et à la biologie. Actualiser chaque semaine le tableau de bord « jusqu’à ce que tous les problèmes de maths soient résolus » ou que survienne la singularité, ce moment hypothétique où l’IA dépasserait l’intelligence humaine et échapperait à notre compréhension. Le site suit cent problèmes encore ouverts en janvier 2026, classés selon le nombre d’articles de maths qui les mentionnent entre 1996 et 2025."
+    },
+    {
+      "image": "",
+      "title": "Amateurs de cloud gaming, Nvidia baisse de 30 % les prix des abonnements GeForce Now Performance et Ultime",
+      "url": "https://www.frandroid.com/bons-plans/3379915_amateurs-de-cloud-gaming-nvidia-baisse-de-30-les-prix-des-abonnements-geforce-now-performance-et-ultime",
+      "category": "Gaming",
+      "source": "frandroid.com",
+      "date": "2027-01-01T10:25:00+00:00",
+      "description": "Les abonnements à GeForce Now, le service de cloud gaming de Nvidia, voient leurs prix baisser à l'occasion des fêtes de fin d'année. L'offre Performance passe à 38,49 euros pour 6 mois au lieu de 54,99 euros, tandis que l'offre Ultime est proposée à 76,99 euros pour 6 mois au lieu de 109,99 euros.",
+      "auto_summary": "Les abonnements à GeForce Now, le service de cloud gaming de Nvidia, voient leurs prix baisser à l'occasion des fêtes de fin d'année. L'offre Performance passe à 38,49 euros pour 6 mois au lieu de 54,99 euros, tandis que l'offre Ultime est proposée à 76,99 euros pour 6 mois au lieu de 109,99 euros.",
+      "full_summary": "Le cloud gaming, qui permet de jouer en streaming à des jeux exécutés sur des serveurs distants sans avoir besoin d’investir dans une carte graphique adaptée, rend les titres les plus gourmands accessibles depuis des appareils modestes : un PC peu puissant, un smartphone ou une Smart TV suffisent. Nvidia GeForce Now est aujourd’hui le service de cloud gaming le plus performant, comme on l’a constaté en le testant. Pour la nouvelle année, la marque baisse le prix de ses abonnements Performance et Ultime de 30 % sur les six premiers mois. Les atouts de Nvidia GeForce Now - Des jeux gourmands accessibles depuis des appareils peu puissants - Plus de 4 500 jeux disponibles - Jusqu’à 360 FPS avec l’offre Ultime Actuellement, l’abonnement GeForce Now Performance est proposé à 38,49 euros pour 6 mois, puis à 54,99 euros pour 6 mois après le…"
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2360011/raw",
+      "title": "Plaud, le roi de la prise de notes assisté par IA, s'est pirater de nombreuses données",
+      "url": "https://www.clubic.com/actualite-646411-plaud-le-roi-de-la-prise-de-notes-assiste-par-ia-s-est-pirater-de-nombreuses-donnees.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2027-01-01T10:25:00+00:00",
+      "description": "Encore, ça fait beaucoup là, non ? Le mois de décembre 2026 aura été sévère niveau piratages. Après IKEA, la franc-maçonnerie ou encore Canal+, c'est un autre acteur un peu moins connu qui a été victime d'une fuite de données.",
+      "auto_summary": "Encore, ça fait beaucoup là, non ? Le mois de décembre 2026 aura été sévère niveau piratages. Après IKEA, la franc-maçonnerie ou encore Canal+, c'est un autre acteur un peu moins connu qui a été victime d'une fuite de données.",
+      "full_summary": "Après IKEA, la franc-maçonnerie ou encore Canal+, c'est un autre acteur un peu moins connu qui a été victime d'une fuite de données. En effet, une activité potentiellement non autorisée a été repérée dans une zone limitée de son stockage Cloud AWS (Amazon Web Services). La faille s'est cantonnée, selon Plaud, à une petite portion de l'infrastructure AWS utilisée par le service. Après une telle alerte, en effet, le risque de phishing dans votre boite mail est maximal, surtout que l'entreprise annonce une compensation pour ses utilisateurs."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2491030/raw",
+      "title": "Les démarches en ligne pour le permis, la carte grise et le passeport sont suspendues pendant trois jours après le piratage de France Titres",
+      "url": "https://www.clubic.com/actualite-646414-france-titres-ants-piratage-permis-carte-grise-passeport-sites-fermes-trois-jours.html",
+      "category": "Cybersécurité",
+      "source": "clubic.com",
+      "date": "2027-01-01T10:18:00+00:00",
+      "description": "Plusieurs sites du ministère de l'Intérieur sont fermés depuis jeudi et pour trois jours, dont ceux du paiement des amendes et des demandes de permis. Vous pouvez encore vous adresser à une mairie ou à un commissariat, mais méfiez-vous des messages envoyés au nom de l'ANTS.",
+      "auto_summary": "Plusieurs sites du ministère de l'Intérieur sont fermés depuis jeudi et pour trois jours, dont ceux du paiement des amendes et des demandes de permis. Vous pouvez encore vous adresser à une mairie ou à un commissariat, mais méfiez-vous des messages envoyés au nom de l'ANTS.",
+      "full_summary": "Plusieurs sites du ministère de l'Intérieur sont fermés depuis jeudi et pour trois jours, dont ceux du paiement des amendes et des demandes de permis. Admettons que vous avez vendu votre voiture le 19 décembre dernier, vous devez l'avoir déclarée au plus tard ce dimanche 3 janvier, puisque vous avez quinze jours pour signaler la cession. La suspension, d'abord limitée aux demandes de permis de conduire, a été étendue aux cartes grises, aux cartes d'identité et aux passeports. Sponsorisé Le paiement des amendes et la plainte en ligne sont aussi indisponibles Hier, devant la presse, le ministre de l'Intérieur, Laurent Nuñez, a annoncé la fermeture pendant trois jours de « tous les sites internet ouverts au public du ministère de l'Intérieur »."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2417401/raw",
+      "title": "IA et mathématiques : OpenAI invente une théorie inédite qui déroute les experts",
+      "url": "https://www.clubic.com/actualite-646405-ia-et-mathematiques-openai-invente-une-theorie-inedite-qui-deroute-les-experts.html",
+      "category": "IA",
+      "source": "clubic.com",
+      "date": "2027-01-01T10:17:00+00:00",
+      "description": "L’IA d’OpenAI a élaboré sa propre méthode pour s’attaquer à l’une des plus célèbres énigmes de maths. Le problème ? Les experts peinent à suivre.",
+      "auto_summary": "L’IA d’OpenAI a élaboré sa propre méthode pour s’attaquer à l’une des plus célèbres énigmes de maths. Le problème ? Les experts peinent à suivre.",
+      "full_summary": "En octobre dernier, OpenAI affirmait que ses modèles avaient trouvé les réponses à 3 problèmes scientifiques, qui résistaient aux chercheurs depuis de longues années. Sponsorisé L’IA d’OpenAI invente une théorie pour résoudre une énigme centenaire La méthode appelée « géométrie tensorielle arithmétique » est issue des travaux de l’IA sur les circuits logiques des puces. La preuve d'Alpöge s’appuie sur des outils mathématiques déjà existants, là où OpenAI revendique une théorie totalement nouvelle. Une nouvelle approche qui interroge La nouvelle théorie d’OpenAI est loin de faire l’unanimité chez les experts."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/26/269313/d10fb263-les-20-films-les-plus-attendus-en-2027_png__1200_678__0-0-2000-1127.jpg",
+      "title": "Zelda, Spider-Verse, Gollum, Starfighter… Les 20 films les plus attendus en 2027",
+      "url": "https://www.lesnumeriques.com/cine-svod/zelda-spider-verse-gollum-starfighter-les-20-films-les-plus-attendus-en-2027-424-n269313.html",
+      "category": "Actualités générales",
+      "source": "lesnumeriques.com",
+      "date": "2027-01-01T10:15:00+00:00",
+      "description": "The Legend of Zelda, Star Wars: Starfighter, La Traque de Gollum, Spider-Man: Beyond the Spider-Verse, Narnia… Voici les 20 films que nous attendons avec le plus d'impatience en 2027.",
+      "full_summary": "Zelda, Spider-Verse, Gollum, Starfighter… Les 20 films les plus attendus en 2027 1 L'année cinéma qui s'achève a été un millésime exceptionnel avec les grands spectacles qu'ont été L'Odyssée, Dune : troisième partie et Projet dernière chance, ainsi que de belles propositions comme Backrooms, Jim Queen ou encore Fjord. - Regardez la bande-annonce du film : The Legend of Zelda (28 avril) Après les cartons mondiaux des films d'animation Mario, Nintendo continue de mettre son empreinte sur grand écran avec ce film en prises de vue réelles (ou live action) et non en animation. - Regardez la bande-annonce du film : Préquelle de Ocean's Eleven (23 juin) L'histoire de ce film suit les parents du jeune Danny Ocean alors qu'ils procèdent à un cambriolage minutieux lors du Grand Prix de Monaco en 1962. Voilà ce qui s'annonce comme un grand film…"
+    },
+    {
+      "image": "https://www.journaldugeek.com/app/uploads/2026/08/Disney-Lorcana-1-1280x853.jpg",
+      "title": "TCG Disney Lorcana : à 35 €, ce booster est votre unique chance d’avoir l’une des cartes les plus rares du jeu",
+      "url": "https://www.journaldugeek.com/2027/01/01/tcg-disney-lorcana-a-35-e-ce-booster-est-votre-unique-chance-davoir-lune-des-cartes-les-plus-rares-du-jeu/",
+      "category": "Actualités générales",
+      "source": "journaldugeek.com",
+      "date": "2027-01-01T10:00:07+00:00",
+      "description": "Lorcana lance ses boosters de luxe le 12 février. Ravensburger a tout prévu, mais se garde bien de nous donner les probabilités.",
+      "auto_summary": "Lorcana lance ses boosters de luxe le 12 février. Ravensburger a tout prévu, mais se garde bien de nous donner les probabilités.",
+      "full_summary": "Le 12 février sort Entrez en Encresombre, quinzième chapitre de Disney Lorcana, avec Hadès dans le rôle du méchant. Dedans, il sera possible de retrouver douze cartes, toutes brillantes, et la possibilité d’y trouver une « Illustre ». Les boosters Collector seront réservés à certaines boutiques partenaires de Ravensburger, à son site officiel et à des points de vente Disney. Un live consacré à ce nouveau chapitre sera diffusée sur Twitch le 12 janvier, avec de nouvelles cartes à la clé."
+    },
+    {
+      "image": "",
       "title": "Test du VZMore iX9 Max : ce mini PC Intel brille en serveur multimédia, beaucoup moins en IA locale",
       "url": "https://www.frandroid.com/produits-android/ordinateurs/pc-fixes/mini-pc/3378747_test-du-vzmore-ix9-max-ce-mini-pc-intel-brille-en-serveur-multimedia-beaucoup-moins-en-ia-locale",
       "category": "Informatique",
       "source": "frandroid.com",
       "date": "2027-01-01T10:00:00+00:00",
       "description": "La marque VZMore, cousine du constructeur chinois Geekom, propose sa solution mini PC Intel. Nous l’avons testée pendant plusieurs semaines. La chambre à vapeur, spécialité de la marque, est toujours là.",
-      "auto_summary": "La marque VZMore, cousine du constructeur chinois Geekom, propose sa solution mini PC Intel. Nous l’avons testée pendant plusieurs semaines. La chambre à vapeur, spécialité de la marque, est toujours là.",
-      "full_summary": "Les changements En regardant les détails, on note tout de même plusieurs changements, même si VZMore reprend la même carte mère que le Geekom. Côté réseau, on trouve deux ports RJ-45 2,5 GbE (puce Intel dans les deux cas), ainsi que du Wi-Fi 7 et du Bluetooth 5.4. On peut aussi alimenter la machine par l’un des deux ports USB4 (un seul accepte l’alimentation), mais la puissance est alors limitée à 100 watts, contre 120 watts avec le bloc externe. IA locale : les petits modèles passent Avec Ollama, entièrement sur la puce graphique : - Llama 3.2 3B écrit à 16,1 tokens par seconde ; - Qwen 2.5 7B écrit à 12,1 tokens par seconde."
+      "full_summary": "Les changements En regardant les détails, on note tout de même plusieurs changements, même si VZMore reprend la même carte mère que le Geekom. Côté réseau, on trouve deux ports RJ-45 2,5 GbE (puce Intel dans les deux cas), ainsi que du Wi-Fi 7 et du Bluetooth 5.4. On peut aussi alimenter la machine par l’un des deux ports USB4 (un seul accepte l’alimentation), mais la puissance est alors limitée à 100 watts, contre 120 watts avec le bloc externe. IA locale : les petits modèles passent Avec Ollama, entièrement sur la puce graphique : - Llama 3.2 3B écrit à 16,1 tokens par seconde ; - Qwen 2.5 7B écrit à 12,1 tokens par seconde.",
+      "auto_summary": "La marque VZMore, cousine du constructeur chinois Geekom, propose sa solution mini PC Intel. Nous l’avons testée pendant plusieurs semaines. La chambre à vapeur, spécialité de la marque, est toujours là."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270139/3975c925-one-ui-9-5-les-3-principales-nouveautes-a-surveiller-sur-votre-appareil-samsung__1200_678__4-0-4261-2400_wtmk.jpg",
@@ -1374,8 +1558,17 @@
       "source": "lesnumeriques.com",
       "date": "2027-01-01T09:45:00+00:00",
       "description": "Dans les prochains mois, Samsung déploiera sur de nombreux smartphones et tablettes Galaxy sa surcouche Android One UI 9.5. Grâce à sa bêta il est déjà possible de connaitre une partie des principales améliorations dont il sera question en 2027.",
-      "auto_summary": "Dans les prochains mois, Samsung déploiera sur de nombreux smartphones et tablettes Galaxy sa surcouche Android One UI 9.5. Grâce à sa bêta il est déjà possible de connaitre une partie des principales améliorations dont il sera question en 2027.",
-      "full_summary": "One UI 9.5 : les 3 principales nouveautés à surveiller sur votre appareil Samsung Depuis novembre dernier, les plus aventureux des propriétaires de smartphones de la gamme Galaxy S26 peuvent tester la bêta de One UI 9.5. Un vrai verrouillage natif des applications Réclamé depuis des années par les utilisateurs Samsung, un verrouillage natif des applications va enfin arriver avec One UI 9.5. Plus pratique à utiliser que le Dossier Sécurisé qui crée un double d'une application, ce verrouillage permettra de bloquer l'accès à une application via la méthode de son choix (empreinte digitale, visage, PIN, schéma ou mot de passe). Une application Appareil photo plus simple à utiliser S'il y a bien une application utilisée par tous les utilisateurs de smartphones Samsung, c'est bien celle de l'appareil photo."
+      "full_summary": "One UI 9.5 : les 3 principales nouveautés à surveiller sur votre appareil Samsung Depuis novembre dernier, les plus aventureux des propriétaires de smartphones de la gamme Galaxy S26 peuvent tester la bêta de One UI 9.5. Un vrai verrouillage natif des applications Réclamé depuis des années par les utilisateurs Samsung, un verrouillage natif des applications va enfin arriver avec One UI 9.5. Plus pratique à utiliser que le Dossier Sécurisé qui crée un double d'une application, ce verrouillage permettra de bloquer l'accès à une application via la méthode de son choix (empreinte digitale, visage, PIN, schéma ou mot de passe). Une application Appareil photo plus simple à utiliser S'il y a bien une application utilisée par tous les utilisateurs de smartphones Samsung, c'est bien celle de l'appareil photo.",
+      "auto_summary": "Dans les prochains mois, Samsung déploiera sur de nombreux smartphones et tablettes Galaxy sa surcouche Android One UI 9.5. Grâce à sa bêta il est déjà possible de connaitre une partie des principales améliorations dont il sera question en 2027."
+    },
+    {
+      "image": "",
+      "title": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uMnA4aWJ6Vlh4ZXFKMm1lYnZPRU9xcTlyclEydUNDZXgwSUlKN190UFBoTk5XYnlNWXh5WmU0OUZFTVZyaFM0eW5PRHB2MGlv?oc=5",
+      "category": "Électricité",
+      "source": "Boursorama",
+      "date": "2027-01-01T09:11:47+00:00",
+      "description": "SCHNEIDER ELECTRIC Cours Action SU, Cotation Bourse Euronext Paris Boursorama"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2490946/raw",
@@ -1889,6 +2082,15 @@
       "auto_summary": "Un peu plus d'un mois après son alpha sur macOS et Linux, le navigateur Ladybird arrive sur Windows, avec l'ambition de se poser en alternative à Chrome et aux autres."
     },
     {
+      "image": "",
+      "title": "Migration d’agents IA : un expert explique quoi réutiliser",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPakdsY3NybnNUZ1ZGOV84bEdZaEJIRkZIY01ickNaRi1VV2w3M0ZVUWVFZmZwemNFSXBsSW9xLU1ZNnZGQzhTMzdkUVhJNGtxLTFOdXdrd3NYTXBhQTVHNjlzSDdMblg5OEFjdXlvMWZzb0xRRXN0bG9zWWUyVnhxWDVqa1R1U1RadDBKbmxvN1dsa24zYWtxY1ZnalI2azUzT2ln?oc=5",
+      "category": "IA",
+      "source": "eWeek",
+      "date": "2026-12-31T15:28:17+00:00",
+      "description": "Migration d’agents IA : un expert explique quoi réutiliser eWeek"
+    },
+    {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270230/19a7b907-le-blender-portable-ninja-blast-chute-a-34-99-42__1200_678__0-256-3000-1947.jpg",
       "title": "Le blender portable Ninja Blast chute à 34,99 € (-42 %)",
       "url": "https://www.lesnumeriques.com/blender/le-blender-portable-ninja-blast-chute-a-34-99-42-n270230.html",
@@ -1951,16 +2153,6 @@
       "description": "Alors que le lancement de la série Harry Potter sur HBO fait vibrer la communauté, un personnage s’impose déjà comme le grand phénomène des réseaux sociaux : Drago Malefoy. Plébiscité par les fans pour son charisme et sa justesse, le jeune acteur derrière le rival de Harry fait l’unanimité.",
       "full_summary": "Sur Reddit et ailleurs, les discussions s’enchaînent autour de cette nouvelle incarnation du célèbre élève de Serpentard de la série Harry Potter. Malgré la comparaison avec Tom Felton, qui a joué Drago dans les huit films de 2001 à 2011, le jeune acteur Lox Pratt y récolte surtout des éloges. Une interprétation qui tape dans le mille dans la série Harry Potter Les fans saluent avant tout la précision du jeu et l’assurance du comédien Lox Pratt. De nombreux spectateurs soulignent une véritable présence d’antagoniste à l’écran, certains allant jusqu’à le comparer à Joffrey Baratheon dans Game of Thrones pour sa capacité à capter immédiatement l’attention.",
       "auto_summary": "Alors que le lancement de la série Harry Potter sur HBO fait vibrer la communauté, un personnage s’impose déjà comme le grand phénomène des réseaux sociaux : Drago Malefoy. Plébiscité par les fans pour son charisme et sa justesse, le jeune acteur derrière le rival de Harry fait l’unanimité."
-    },
-    {
-      "image": "",
-      "title": "Le guide ultime du cycliste 2.0 : bien équiper son vélo électrique en 2026",
-      "url": "https://www.frandroid.com/guide-dachat/731977_guide-dachat-accessoires-securite-velo",
-      "category": "Mobilité",
-      "source": "frandroid.com",
-      "date": "2026-12-31T14:36:27+00:00",
-      "description": "Antivol, casque, éclairage et feux de signalisation... certains accessoires peuvent grandement renforcer votre sécurité à vélo, ou bien simplifier vos trajets. Découvrez notre sélection d'accessoires malins dédiée aux vélos électriques.",
-      "full_summary": "Vous cherchez les meilleurs accessoires pour accompagner vos trajets en vélo, qu’il soit électrique ou musculaire ? Vous pouvez par ailleurs ajouter l’éclairage LED Elops CL 100, qui se clipse tout simplement à l’arrière du casque et vous permet d’être mieux repérés de nuit. Une petite boussole reliée à votre smartphone Si vous n’avez pas envie que votre téléphone soit installé sur votre vélo, et préférez qu’il reste au chaud dans votre poche, il existe une alternative pour pouvoir vous orienter facilement : un petit écran de navigation à installer sur le cadre. Voir et être vu à vélo : les meilleurs accessoires Knog PWR Rider : lumière et batterie Si vous roulez dans des zones mal éclairées de nuit, une lampe avant puissante est un véritable avantage, à la fois pour être vu des automobilistes et pour repérer les obstacles."
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/12/Xiaomi-microphone-sans-fil-Lavalier-1344x896.jpg",
@@ -2410,17 +2602,6 @@
       "auto_summary": "Donald Trump a signé un texte qui interdit les voitures chinoises aux États-Unis jusqu'en 2042 au moins. Le texte grave dans la loi un blocus que les droits de douane et la réglementation imposaient déjà."
     },
     {
-      "image": "",
-      "title": "Tempête Éric : les cartes pour suivre les rafales heure par heure en France",
-      "url": "https://www.numerama.com/sciences/2410969-tempete-eric-ces-cartes-montrent-lintensite-des-vents-attendus-en-france.html",
-      "category": "Actualités générales",
-      "source": "numerama.com",
-      "date": "2026-12-31T10:15:00+00:00",
-      "description": "La France métropolitaine s'apprête à être touchée par de fortes rafales causées par la tempête Éric, en particulier sur les côtes bretonnes et normandes. Météo-France fournit une carte pour montrer les départements les plus exposés aux vents violents. Ailleurs, des sites proposent des vues dynamiques des effets attendu",
-      "full_summary": "C’est la mise en garde faite par Météo-France dans son bulletin de vigilance du jeudi 31 décembre. Selon les prévisions actuelles, les premières rafales sont attendues au lever du jour dans l’ouest du pays, avant de gagner les frontières de l’est au fil de la journée. Météo-France cite une « cyclogénèse de type explosif » : en clair, elle se creuse très rapidement. Pour une tempête, mieux vaut choisir la couche « Rafales » que celle du vent, qui représente une vitesse moyenne, donc plus faible que les pointes.",
-      "auto_summary": "La France métropolitaine s'apprête à être touchée par de fortes rafales causées par la tempête Éric, en particulier sur les côtes bretonnes et normandes. Météo-France fournit une carte pour montrer les départements les plus exposés aux vents violents. Ailleurs, des sites proposent des vues dynamiques des effets attendu"
-    },
-    {
       "image": "https://pic.clubic.com/v1/images/2490481/raw",
       "title": "Firefox a gagné plus de 8 millions d'utilisateurs grâce au DMA selon son patron, mais Mozilla dépend toujours de l'argent de Google",
       "url": "https://www.clubic.com/actualite-646330-firefox-8-millions-utilisateurs-dma-mozilla-argent-google.html",
@@ -2495,24 +2676,6 @@
       "description": "Au Mexique, le dentiste David Ochoa accepte depuis le début du mois de décembre 2026 les cartes Pokémon pour régler une partie des soins, à hauteur de 80 % de leur valeur. Deux patients ont déjà payé de cette manière dans son cabinet de Puebla, dont un avec une carte Pikachu !",
       "full_summary": "David Ochoa a 35 ans et dirige le cabinet Smile Clinik Puebla, il exerce depuis une dizaine d’années et il est lui-même collectionneur de cartes Pokémon. Il faut dire que le dentiste connaît bien le sujet, puisqu’il possède environ 450 cartes, dont un Noctali VMAX estimé à 3 370 dollars. L’annonce a été publiée sur le compte Instagram du cabinet, et David Ochoa en parle également dans les salons de cartes Pokémon de la région. Le premier paiement en carte Pokémon a eu lieu le 1er décembre, pour une extraction facturée 75 dollars.",
       "auto_summary": "Au Mexique, le dentiste David Ochoa accepte depuis le début du mois de décembre 2026 les cartes Pokémon pour régler une partie des soins, à hauteur de 80 % de leur valeur. Deux patients ont déjà payé de cette manière dans son cabinet de Puebla, dont un avec une carte Pikachu !"
-    },
-    {
-      "image": "",
-      "title": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWFowalA5ZVhNVHhpSXRVOHItcUhDd0VzT3VaNVF6UGhObzVFN3dDUEY3Zm5BeGpQMlRLT3VJQ1F4UWVXS0tlbkJ0VXpzYjEtbVRKbHAxWUIzS0JYSzBWd2hMZGkyYllvaGliUEtRUVZDa0Z3cEFfUHpHUDBGZ1FCVEhja2hzOVRaR3dtSHlTWTlmck92ODNQVFhZMmVtdGVhdGdyVXN0UHp4eG1SLW8tTy1NOEsySnBTcDdjQUF1Z0NMSXNPMGJSWElnd2RVMmNNbnplTERBZG4waG9BeVI1T01zU2hWUQ?oc=5",
-      "category": "IA",
-      "source": "Le Monde Informatique",
-      "date": "2026-12-31T09:13:45+00:00",
-      "description": "IA en 2027 : le patron de Microsoft AI prédit une automatisation massive et redoute une perte de contrôle Le Monde Informatique"
-    },
-    {
-      "image": "",
-      "title": "Intel Robotics AI Suite et OpenVINO : l’IA pour la robotique ...",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcS03SDhJdGcwejgtTEI5Y1g4LWdvWHNha0ZBSzl1bFh6anVXcEJ5UG9WbTRZWXJPVU9zWkczckNWekVFRnItaEFLWFRfWThUNklMQjBCQWp2TUVxMzJMYTN5Y1BMT21lZHd6cEVUNXhxd0VlM0wyek5QSHc1LVd1cU5HNk45bFpWVVJQVw?oc=5",
-      "category": "IA",
-      "source": "Electronique Composants & Instrumentation",
-      "date": "2026-12-31T09:07:45+00:00",
-      "description": "Intel Robotics AI Suite et OpenVINO : l’IA pour la robotique ... Electronique Composants & Instrumentation"
     },
     {
       "image": "",
@@ -2881,17 +3044,6 @@
       "auto_summary": "Le CNC dévoile son bilan de l'année 2026 au cinéma et, sans surprise, les chiffres sont excellents. La fréquentation est en nette hausse par rapport à 2025, portée par le carton de Spider-Man et L'Odyssée."
     },
     {
-      "image": "https://www.journaldugeek.com/app/uploads/2026/12/guide-36-cartes-ed-comics-gta-6-1280x853.jpg",
-      "title": "GTA 6 : où trouver les 36 cartes Ed Comics Universe ?",
-      "url": "https://www.journaldugeek.com/2026/12/30/gta-6-ou-trouver-les-36-cartes-ed-comics-universe/",
-      "category": "Actualités générales",
-      "source": "journaldugeek.com",
-      "date": "2026-12-30T18:03:19+00:00",
-      "description": "Découvrez dès maintenant notre guide complet pour trouver les 36 cartes à collectionner Ed Comics Universe dans GTA 6.",
-      "full_summary": "Découvrez dès maintenant notre guide, avec l’emplacement complet des 36 cartes de la collection Ed Comics Universe. (lire l’article) - La liste des codes triches (lire l’article) - Comment voler un avion de ligne dans GTA 6 ? (lire l’article) GUIDE : - Une supercar et un garage offert (uniquement au chapitre 3) (lire l’article) - Où trouver le tank de la seconde guerre mondiale ? (lire l’article) - Le premier teasing de GTA 7 (lire l’article) - Où trouver et comment confronter le Bigfoot dans GTA 6 ?",
-      "auto_summary": "Découvrez dès maintenant notre guide complet pour trouver les 36 cartes à collectionner Ed Comics Universe dans GTA 6."
-    },
-    {
       "image": "",
       "title": "Les bûches de ramonage sont-elles vraiment efficaces pour entretenir votre cheminée ?",
       "url": "https://www.neozone.org/innovation/les-buches-de-ramonage-sont-elles-vraiment-efficaces-pour-entretenir-votre-cheminee/",
@@ -3057,17 +3209,6 @@
       "auto_summary": "En public, Mark Zuckerberg jure que l’intelligence artificielle doit « autonomiser » les humains plutôt que les remplacer. En privé, son bras droit sur l’IA tient un tout autre discours. D’après un enregistrement obtenu par le \"New York Times\", Alexandr Wang a prédit devant des entrepreneurs que les géants de la tech a"
     },
     {
-      "image": "https://pic.clubic.com/v1/images/2485072/raw",
-      "title": "J'ai testé ce micro Shure à 389 € : en son 3D, il s'approche de modèles trois fois plus chers",
-      "url": "https://www.clubic.com/dossier-643198-on-a-teste-le-mv360-le-microphone-ultime-selon-shure.html",
-      "category": "Actualités générales",
-      "source": "clubic.com",
-      "date": "2026-12-30T15:30:00+00:00",
-      "description": "Et si le microphone parfait était celui qui savait (presque) tout faire ? C’est un peu la promesse du nouveau Shure MV360. Ce modèle USB, grâce à son architecture particulière et à un traitement avancé, permet d’enregistrer en mono, en stéréo, en binaural, et même un peu plus. Un produit d’orientation assez haut de gam",
-      "full_summary": "Ce modèle USB, grâce à son architecture particulière et à un traitement avancé, permet d’enregistrer en mono, en stéréo, en binaural, et même un peu plus. Que ce soit en post-production, ou même à l’enregistrement (mode automatique), le microphone comprend où se situent les sources dans l’espace. Il est possible de laisser le Shure MV360 optimiser le traitement des différentes sources en mode automatique, mais également de gérer cela avec le visualiseur du plugin : soit en laissant l’automatisation se faire, soit en créant plusieurs canaux virtuels, ce qui revient à associer une piste sonore à une orientation sonore. Les applications Motiv, en particulier sur téléphone, affichent assez de réglages selon nous : gain ajustable (0 dB à 36 dB) ou automatique, égaliseur 5 bandes, mode d’enregistrement, orientation du microphone (vers le haut,…",
-      "auto_summary": "Et si le microphone parfait était celui qui savait (presque) tout faire ? C’est un peu la promesse du nouveau Shure MV360. Ce modèle USB, grâce à son architecture particulière et à un traitement avancé, permet d’enregistrer en mono, en stéréo, en binaural, et même un peu plus."
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270190/5414f6b4-recharge-ultra-rapide-byd-le-constructeur-chinois-depasse-les-3-000-stations-et-part-a-l-assaut-de-l-europe__1200_678__0-70-1801-1085.jpg",
       "title": "Recharge ultra-rapide BYD : le constructeur chinois dépasse les 3000 stations et part à l’assaut de l’Europe",
       "url": "https://www.lesnumeriques.com/voiture-electrique/recharge-ultra-rapide-byd-le-constructeur-chinois-depasse-les-3000-stations-et-part-a-l-assaut-de-l-europe-n270190.html",
@@ -3077,17 +3218,6 @@
       "description": "BYD vient d’inaugurer sa 3 000e station autoroutière de recharge ultra-rapide en Chine. Un déploiement express que le constructeur s’apprête désormais à exporter en Europe.",
       "full_summary": "Recharge ultra-rapide BYD : le constructeur chinois dépasse les 3000 stations et part à l’assaut de l’Europe Recharger une voiture électrique presque aussi vite qu’un plein d’essence devient une réalité bien concrète. Alors que le constructeur vient de passer une étape majeure sur les autoroutes chinoises en atteignant les 3 000 stations de bornes, ses premiers projets commencent aussi à prendre forme sur le Vieux Continent, mais à un rythme nettement plus mesuré. Un réseau chinois hors norme qui commence tout juste à s’exporter en Europe Le 26 décembre 2026, BYD a inauguré sa 3 000e station autoroutière Flash Charging sur l’aire de Chagan Lake, dans le nord-est de la Chine. En neuf mois seulement, le constructeur dépasse de 50 % son objectif initial de 2 000 sites fixé en mars dernier.",
       "auto_summary": "BYD vient d’inaugurer sa 3 000e station autoroutière de recharge ultra-rapide en Chine. Un déploiement express que le constructeur s’apprête désormais à exporter en Europe."
-    },
-    {
-      "image": "https://pic.clubic.com/v1/images/2292846/raw",
-      "title": "Les virements bancaires ne fonctionneront pas entre le 1er et le 3 janvier 2027, à quelques exceptions près",
-      "url": "https://www.clubic.com/actualite-646231-les-virements-bancaires-ne-fonctionneront-pas-entre-le-1er-et-le-3-janvier-a-quelques-exceptions-pres.html",
-      "category": "Actualités générales",
-      "source": "clubic.com",
-      "date": "2026-12-30T15:23:00+00:00",
-      "description": "Au tout début de l'année prochaine, les virements standards entre banques ne seront pas effectifs. Mais vous pourrez toujours passer par d'autres solutions !",
-      "full_summary": "Mais après cela, ça sera un long week-end où l'activité sera au ralenti, que ce soit pour les individus, mais aussi au niveau des banques, puisque les virements interbancaires ne seront pas possibles pendant les jours suivants. Sponsorisé Les virements standards entre banques suspendus entre le 1er et le 3 janvier 2027 Cette année, le 1er janvier se trouve être un vendredi. Le site gouvernemental Service public indique ainsi que les virements standards entre banques ne seront pas traités entre le vendredi 1er janvier (jour férié) et le dimanche 3 janvier inclus. Les virements instantanés seront par contre toujours possibles Mais ça ne signifie pas que vous devrez stopper tout virement durant la période en question.",
-      "auto_summary": "Au tout début de l'année prochaine, les virements standards entre banques ne seront pas effectifs. Mais vous pourrez toujours passer par d'autres solutions !"
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270188/57f74561-the-legend-of-zelda-histoire-date-de-sortie-bande-annonce-tout-savoir-sur-le-film-nintendo_png__1200_678__0-11-2000-1138.jpg",
@@ -3120,15 +3250,15 @@
       "auto_summary": "Le site de l’Assemblée nationale a été piraté par un hacker surnommé 0xRuby. Selon les informations d’un hacker éthique, le pirate aurait mis en vente la base de données de l’Assemblée nationale. Un échantillon est même disponible en ligne, et autant dire que des informations confidentielles s’y trouvent."
     },
     {
-      "image": "https://pic.clubic.com/v1/images/2490103/raw",
-      "title": "À cause de faux avis Google Maps, des touristes ont voyagé pendant des heures pour voir une flaque d'eau à Manchester",
-      "url": "https://www.clubic.com/actualite-646234-faux-avis-google-maps-touristes-cascade-levenshulme-manchester.html",
+      "image": "https://pic.clubic.com/v1/images/2490097/raw",
+      "title": "Des données de visiteurs de l'Assemblée nationale auraient été volées et mises en vente par le pirate présumé du cadastre",
+      "url": "https://www.clubic.com/actualite-646228-assemblee-nationale-piratage-donnees-visiteurs-pirate-cadastre.html",
       "category": "Actualités générales",
       "source": "clubic.com",
-      "date": "2026-12-30T14:51:00+00:00",
-      "description": "Des touristes venus des Pays-Bas, d'Espagne, du Pakistan ou du Cambodge ont cherché à Manchester une cascade plus belle que les chutes Victoria. Ils ont trouvé un filet d'eau à hauteur de genou, car la plupart des avis à cinq étoiles lus sur Google Maps étaient une blague.",
-      "full_summary": "Des touristes venus des Pays-Bas, d'Espagne, du Pakistan ou du Cambodge ont cherché à Manchester une cascade plus belle que les chutes Victoria. Ils ont trouvé un filet d'eau à hauteur de genou, car la plupart des avis à cinq étoiles lus sur Google Maps étaient une blague. Dans un parc du sud de Manchester, vous n'avez qu'à suivre les panneaux en bois pour trouver la cascade de Levenshulme. Sur Google Maps, un internaute reproche à l'Unesco de l'avoir oubliée, un autre recommande d'apporter des mouchoirs parce qu'elle l'a fait pleurer.",
-      "auto_summary": "Des touristes venus des Pays-Bas, d'Espagne, du Pakistan ou du Cambodge ont cherché à Manchester une cascade plus belle que les chutes Victoria. Ils ont trouvé un filet d'eau à hauteur de genou, car la plupart des avis à cinq étoiles lus sur Google Maps étaient une blague."
+      "date": "2026-12-30T14:25:00+00:00",
+      "description": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Il affirme détenir 35 millions d'enregistrements et 58 594 comptes, mais l'institution n'a pas confirmé ce vol.",
+      "full_summary": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Sous ce pseudonyme, un pirate avait revendiqué la veille le vol de 81 millions d'enregistrements du cadastre, fermé depuis le 24 décembre. Le pirate présumé dit avoir récupéré 34 517 inscriptions à des visites organisées par des députés et 35 091 inscriptions à des événements de la présidence de l'Assemblée. Des données de visiteurs avaient peut-être été consultées en novembre 2023, quand le groupe KromSec avait affirmé avoir piraté l'Assemblée et menacé de publier ou de vendre son butin.",
+      "auto_summary": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Il affirme détenir 35 millions d'enregistrements et 58 594 comptes, mais l'institution n'a pas confirmé ce vol."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270191/0b31556a-adieu-les-humains-sur-mars-en-2026-elon-musk-rate-son-propre-rendez-vous-et-promet-une-fusee-sans-equipage-dans-cinq-ou-six-ans__1200_678__0-190-8256-4845.jpg",
@@ -3140,17 +3270,6 @@
       "description": "Il reste une journée à Elon Musk pour poser des humains sur Mars dans les temps. Ce rendez-vous, il l'avait fixé lui-même en 2020, sur une scène berlinoise ; six ans plus tard, aucun Starship n'a pris la route de la planète rouge, et le patron de SpaceX vient de redemander cinq ou six ans.",
       "full_summary": "Adieu les humains sur Mars en 2026 : Elon Musk rate son propre rendez-vous et promet une fusée sans équipage dans cinq ou six ans Le 1er décembre 2020, Elon Musk reçoit à Berlin le prix du groupe de presse Axel Springer, dont le patron, Mathias Döpfner, lui demande quand des humains se poseront sur Mars, en étant réaliste. Mars : dix ans de dates repoussées par Elon Musk Le pronostic berlinois avait déjà un aîné, puisque l'entrepreneur dévoilait dès 2016 un plan pour conquérir Mars en 2024. Onze mois plus tard, SpaceX faisait passer la Lune avant Mars, au motif qu'une ville lunaire pourrait voir le jour en moins de dix ans, contre plus de vingt pour sa cousine martienne. The mission of SpaceX remains the same: extend consciousness and life as we know it to… — Elon Musk (@elonmusk) February 8, 2026 Starship revient en entier, mais vise…",
       "auto_summary": "Il reste une journée à Elon Musk pour poser des humains sur Mars dans les temps. Ce rendez-vous, il l'avait fixé lui-même en 2020, sur une scène berlinoise ; six ans plus tard, aucun Starship n'a pris la route de la planète rouge, et le patron de SpaceX vient de redemander cinq ou six ans."
-    },
-    {
-      "image": "https://pic.clubic.com/v1/images/2490097/raw",
-      "title": "Des données de visiteurs de l'Assemblée nationale auraient été volées et mises en vente par le pirate présumé du cadastre",
-      "url": "https://www.clubic.com/actualite-646228-assemblee-nationale-piratage-donnees-visiteurs-pirate-cadastre.html",
-      "category": "Actualités générales",
-      "source": "clubic.com",
-      "date": "2026-12-30T14:25:00+00:00",
-      "description": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Il affirme détenir 35 millions d'enregistrements et 58 594 comptes, mais l'institution n'a pas confirmé ce vol.",
-      "full_summary": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Sous ce pseudonyme, un pirate avait revendiqué la veille le vol de 81 millions d'enregistrements du cadastre, fermé depuis le 24 décembre. Le pirate présumé dit avoir récupéré 34 517 inscriptions à des visites organisées par des députés et 35 091 inscriptions à des événements de la présidence de l'Assemblée. Des données de visiteurs avaient peut-être été consultées en novembre 2023, quand le groupe KromSec avait affirmé avoir piraté l'Assemblée et menacé de publier ou de vendre son butin.",
-      "auto_summary": "Votre nom se trouve peut-être dans les fichiers mis en vente par le pirate présumé du cadastre, si vous avez un jour réservé une visite à l'Assemblée nationale. Il affirme détenir 35 millions d'enregistrements et 58 594 comptes, mais l'institution n'a pas confirmé ce vol."
     },
     {
       "image": "",
@@ -3317,15 +3436,6 @@
       "auto_summary": "La barrette de mémoire vive G.Skill Aegis de 8 Go en DDR4-3200 est proposée à 55,55 € sur Amazon, avec une livraison annoncée début février."
     },
     {
-      "image": "",
-      "title": "Et si la jeunesse chinoise se révoltait ?",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaWtZRTYxSTJCdVdvZ2NMRnVFVFIxbTN1ZUR3QVVJejdkUXl1QngwOTdLMDJER2dKLWRPblNldzJIWXBYQ0xmLWNXM1FwMkNoVFUyNzNUNDJxQUxzUzg4OC1RUzNWRUM1dGs5TlpNaUtPcVRpQjVMbk5Fems3ZjFvONIBiAFBVV95cUxOZXpwQUwyVlVPQnpiSldPYndVUGl4SDZIQmNJRm1OYlhyUENLOTk3UFhjanMybWxhVG12TkFEYTVSTUhrM1ZDOUpfU21Mbm9FQlZueGZFTDRVRnBNX0gzNzd0c0Q4V092V09DTDlBMFFRUjJQWUNzSVZlaHJ0cTlfSWg0YmMxSEtC?oc=5",
-      "category": "IA",
-      "source": "Revolution Permanente",
-      "date": "2026-12-30T10:38:50+00:00",
-      "description": "Et si la jeunesse chinoise se révoltait ? Revolution Permanente"
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270170/588ab121-faille-linux-une-vulnerabilite-vieille-de-26-ans-donne-acces-a-tout-le-systeme-sans-mot-de-passe-voici-comment-s-en-proteger__1200_678__0-353-6000-3736.jpg",
       "title": "Faille Linux : une vulnérabilité vieille de 26 ans donne accès à tout le système sans mot de passe, voici comment s’en protéger",
       "url": "https://www.lesnumeriques.com/appli-logiciel/faille-linux-une-vulnerabilite-vieille-de-26-ans-donne-acces-a-tout-le-systeme-sans-mot-de-passe-voici-comment-s-en-proteger-n270170.html",
@@ -3389,15 +3499,6 @@
       "date": "2026-12-30T09:46:00+00:00",
       "description": "Le SSD interne fanxiang S101 de 500 Go, au format 2,5 pouces, est proposé à 61,74 € sur Amazon.",
       "full_summary": "Une solution simple pour accélérer un ancien PC Au format 2,5 pouces avec une interface SATA III, ce SSD peut prendre la place d'un disque dur dans la plupart des ordinateurs portables et fixes un peu anciens. La marque annonce des débits allant jusqu'à 540 Mo/s en lecture et 500 Mo/s en écriture, bien au-delà de ceux d'un disque dur classique. Ce qu'il faut savoir avant d'acheter Ce modèle est dépourvu de mémoire cache DRAM, ce qui est courant à ce tarif. Les avis des acheteurs sont bons dans l'ensemble, mais certains signalent des pannes après quelques mois."
-    },
-    {
-      "image": "",
-      "title": "Le Brief Tech S2PMag – mercredi 30 décembre 2026",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14TkM0X01zRkd6T1h5TENOMUNiWEFENUZxemRwTndra2tEMjR6elVFczFLelNtMWhISmpvb09mTnFLZWRzcjZ3M3AwLXh0UUhIeFRSVUpjM3RObUF6RjQyT0VtZ2lzRUk0a2xvODhTY2VpY0U?oc=5",
-      "category": "IA",
-      "source": "s2pmag",
-      "date": "2026-12-30T09:23:49+00:00",
-      "description": "Le Brief Tech S2PMag – mercredi 30 décembre 2026 s2pmag"
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270164/bdba0c82-avec-80-a-120-meteores-de-l-heure-la-deuxieme-plus-belle-pluie-d-etoiles-filantes-arrive-du-3-au-4-janvier-et-s-appelle-quadrantides_png__1200_678__386-134-2088-1093.jpg",
@@ -3466,17 +3567,6 @@
       "auto_summary": "Depuis six mois, il attend la batterie neuve promise par Tesla, une réparation estimée à 14 000 € et couverte par la garantie. Un matin, un message tombe : l'ancienne s'est rétablie, la commande est annulée. Mais ce client a un passé : neuf ans plus tôt, il dévoilait sur scène comment Volkswagen avait truqué ses diesel"
     },
     {
-      "image": "https://cdn.lesnumeriques.com/optim/news/27/270157/ac5090b6-stockage-iphone-sature-un-bug-des-airpods-pro-3-peut-grignoter-plus-de-130-go-de-memoire-verifiez-vite-ce-reglage__1200_678__0-355-6000-3738.jpg",
-      "title": "Stockage iPhone saturé : un bug des AirPods Pro 3 peut grignoter plus de 130 Go de mémoire, vérifiez vite ce réglage",
-      "url": "https://www.lesnumeriques.com/ecouteurs-sans-fil/stockage-iphone-sature-un-bug-des-airpods-pro-3-peut-grignoter-plus-de-130-go-de-memoire-verifiez-vite-ce-reglage-n270157.html",
-      "category": "Smartphones",
-      "source": "lesnumeriques.com",
-      "date": "2026-12-30T08:13:00+00:00",
-      "description": "Un bug lié aux AirPods Pro 3 remplit discrètement le stockage de certains iPhone, parfois au-delà de 130 Go. Voici comment vérifier si c’est le cas chez vous et réagir si nécessaire.",
-      "full_summary": "Stockage iPhone saturé : un bug des AirPods Pro 3 peut grignoter plus de 130 Go de mémoire, vérifiez vite ce réglage Si le stockage de votre iPhone a récemment saturé, vos écouteurs sans fil pourraient bien être en cause. Repéré par le site spécialisé MacRumors, un bug logiciel lié aux AirPods Pro 3 entraîne une accumulation silencieuse de fichiers inutiles sur certains smartphones d’Apple. Bien que tous les propriétaires ne semblent pas touchés de la même manière, ce problème peut rapidement peser sur la mémoire interne de votre téléphone. Comment ce bug des AirPods Pro 3 sature le stockage et comment réagir Tout part d’une erreur dans la liste de mises à jour d’Apple concernant le firmware 9B47 des AirPods Pro 3, déployé en novembre dernier.",
-      "auto_summary": "Un bug lié aux AirPods Pro 3 remplit discrètement le stockage de certains iPhone, parfois au-delà de 130 Go. Voici comment vérifier si c’est le cas chez vous et réagir si nécessaire."
-    },
-    {
       "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128045-1344x896.jpg",
       "title": "Ce géant chinois de la mémoire sort de la liste noire américaine : pour sauver l’iPhone, Apple pourrait acheter sa RAM",
       "url": "https://www.01net.com/actualites/ce-geant-chinois-de-la-memoire-sort-de-la-liste-noire-americaine-pour-sauver-liphone-apple-pourrait-acheter-sa-ram.html",
@@ -3539,6 +3629,15 @@
       "description": "Retrouvez dans cette sélection : des webinars sur le marketing local, la formation au marketing digital et la personnalisation de l'expérience client, mais aussi l'événement zero to one à Nantes, ou encore le CES, les Foli'days et le Data & IA Camp à Lyon.",
       "full_summary": "CES, du 6 au 9 janvier, à Las Vegas Chaque mois de janvier, les grands noms de la tech et les startups dévoilent leurs nouveautés au CES, organisé par la Consumer Technology Association. Webinar : les grandes tendances du marketing local en 2027, le 14 janvier, en ligne Vous pilotez la stratégie digitale d’un réseau d’enseignes ? Participer au webinar Deux webinars pour se former au marketing digital à l’ère de l’IA, en janvier, en ligne Alors que les outils d’IA générative font partie du quotidien des équipes marketing et communication, leur maîtrise s’ajoute aux compétences recherchées par les recruteurs. Réserver votre place Data & IA Camp, le 28 janvier, à Lyon Que vous soyez débutant ou professionnel, cette soirée organisée par des bénévoles de l’association AADF vous permettra de progresser dans l’utilisation de la data et de l’IA…",
       "auto_summary": "Retrouvez dans cette sélection : des webinars sur le marketing local, la formation au marketing digital et la personnalisation de l'expérience client, mais aussi l'événement zero to one à Nantes, ou encore le CES, les Foli'days et le Data & IA Camp à Lyon."
+    },
+    {
+      "image": "",
+      "title": "« Grâce à ça, on peut répondre au vrai besoin des collaborateurs » : comment l'IA transforme le quotidien de Roxanne, responsable RH dans la tech",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQbGllc3lFQUhrTl9xYkhUaUFLcGlKOEpWeE52WklvZ2xBS0EzUjJqM1RzaTJ0NmNUOXNMSEk5LVhkdTdZLWloczE1WmFMRS1NZDl1dERlUzdkSnF1dHRnMW5tSEZldjB3aHVzT0hsYks3b0JUYzNMTXhERUYxYjN4ZkFHaXpNOXJyUTJrOUhrZ3RtQWFBdGZiZDNJQ0duekZ6aGNIVk1yU0lseGM2dTNJRkFaWVpxNzh0MUp0M2RiWG9DMTdvUGhWZGcwUTQzenZ3YzhtYmJJazJTeFAwSWpBWWIxSlJiekdQdGdLSWlyOHl2ZXhIR3FRSUhQNm5HQ25GUVYxTXVYVmEwUmF3SkxuelRpUTlPaTg5UnlUbmJPOFdyZFdSUTdxUWFobmlKUQ?oc=5",
+      "category": "IA",
+      "source": "Les Echos",
+      "date": "2026-12-30T06:42:58+00:00",
+      "description": "« Grâce à ça, on peut répondre au vrai besoin des collaborateurs » : comment l'IA transforme le quotidien de Roxanne, responsable RH dans la tech Les Echos"
     },
     {
       "image": "https://www.01net.com/app/uploads/2026/10/JBL-Cove-X1-00014-1344x896.jpg",
@@ -3674,24 +3773,6 @@
     },
     {
       "image": "",
-      "title": "Les robots humanoïdes de Samsung au CES 2027 : intelligence artificielle, précision et automatisation industrielle",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMzZpRHFjdXFLSzdvLTdvblhCU1FSb2pJbHVQNjF4clRjTzBieFN4SFdyVThLU1VPMzdLaTZJZlZjelhSSDhwT0J0OFVtMXhQYnpibHdITUZ1ZDhFRThCeEJSTXBlWmU1cm1PRDRqWWRVdVZrUTJ1RENzbE5OT0M3a0RiSDNCaW83ZTJrVlZMUjAtRUE3WW9SX1VZQW5ZdXluT3BsVm5Ca3ZrZmstcUR0Ni1HOTAtUXlFU05Jd0ZERQ?oc=5",
-      "category": "IA",
-      "source": "KarloBag.eu",
-      "date": "2026-12-29T21:30:06+00:00",
-      "description": "Les robots humanoïdes de Samsung au CES 2027 : intelligence artificielle, précision et automatisation industrielle KarloBag.eu"
-    },
-    {
-      "image": "",
-      "title": "SiMa.ai et Seeing Machines Limited démontreront la plateforme d’IA physique Muon et Muon-Zero au Consumer Electronics Show (CES) 2027",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSElIMGlvQ2VTaS1ldktsN1RKVnJIN2R0WDhHN0Vlb3ZuZ2FmbWNmeGk0TGFXdjcyOGcyQ25xNEtBSHFTLXRFa0pJWUlRVkhHeXVxc2d2OWkxd0w2X0NTVXRvX2tQd1Ytb2FJbHVOVVdVbExUaXp4OFMwVUp3YTU2UV94eVowaTBmM01oZVdkS0pTS1VXdEkyMFZkN3VaVGcwdFBTTFlQai1TaGg0c1g3ZnFyV1RlZUg3M05pcVFUclJZMHhvQ0FlMHlZUzBHMnFza2E3YTM2LTlpbV9LNUxvbGJtbW1lNlVzMkplUkJWNU4?oc=5",
-      "category": "IA",
-      "source": "Zonebourse Suisse",
-      "date": "2026-12-29T19:35:39+00:00",
-      "description": "SiMa.ai et Seeing Machines Limited démontreront la plateforme d’IA physique Muon et Muon-Zero au Consumer Electronics Show (CES) 2027 Zonebourse Suisse"
-    },
-    {
-      "image": "",
       "title": "Cette bague connectée vous répond en stimulant électriquement votre peau",
       "url": "https://www.neozone.org/innovation/cette-bague-connectee-vous-repond-en-stimulant-electriquement-votre-peau/",
       "category": "Actualités générales",
@@ -3719,15 +3800,6 @@
       "date": "2026-12-29T16:27:00+00:00",
       "description": "Canal+ informe ses abonnés d'un possible accès non autorisé à leurs coordonnées, après un incident de sécurité chez l'un de ses prestataires. Votre adresse postale et votre numéro de téléphone peuvent être concernés, mais ni vos données bancaires ni vos mots de passe.",
       "full_summary": "Canal+ informe ses abonnés d'un possible accès non autorisé à leurs coordonnées, après un incident de sécurité chez l'un de ses prestataires. Votre adresse postale et votre numéro de téléphone peuvent être concernés, mais ni vos données bancaires ni vos mots de passe. Dans un e-mail en cours d'envoi, le groupe raconte avoir été informé d'un incident de sécurité chez Isoskèle, la filiale de La Poste à laquelle il fait appel pour actualiser vos coordonnées. « Cet incident a pu entraîner un accès non autorisé à certaines de vos coordonnées : nom, prénom, adresse postale, adresse e-mail et numéro de téléphone », écrit Canal+."
-    },
-    {
-      "image": "",
-      "title": "Les futures formations de technicien en robotique et en intelligence artificielle",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzFRd0FXUEU3M0RrY0NGM1dTdXZMdlByNzRPb244cWVMWlFNdE03NXA3SHN6ODZycmRuR1RqT2V5aEZMRjFwdlpBb21kSjdxQmRib2R4ejlTbURIcXY5THVocjFOUHJJYUpjaDlPZGF0TnhaNWVlU2R6M2NUcVB6amp0RkNPODc2MDJlMEluNVR1VlJVNVFLYmpwVlJvM251bGRPeXI4YVIyMUk?oc=5",
-      "category": "IA",
-      "source": "jeu.video",
-      "date": "2026-12-29T16:22:47+00:00",
-      "description": "Les futures formations de technicien en robotique et en intelligence artificielle jeu.video"
     },
     {
       "image": "",
@@ -3907,15 +3979,6 @@
     },
     {
       "image": "",
-      "title": "Wenn künstliche Intelligenz mehr Arbeit verursacht, als sie abnimmt",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdlk1SklBeXBXWW0taXJYZEFOQ2RGRmk1SDUwSER4R2RQV2lLLVhJRUZHZldybGlpMW5XR19SQjF2MVdJZVNVRjdrQ25aMHFlYnVGU3RYQXV2Ty1RLWFWSS02VXh5UU1TQ1VZbXNpcHlZVWxXTjc2OXktZHl5ZzQ5OXhHNGhvaEQ4RmJjdElIMzR4NFlFOXdJSmVVUk5wWno2dVHSAaoBQVVfeXFMTzhNVVhvdDdIcXk4clplajFKQUE5dXYzdzl6cWd5Y2JxVWo4NE5ISnhuckZPR2Fzb0dMdHBQaUhuNlhXcmRoQ2lCdVpiaTdLOHJLQWtZMUZqenR1N21CRG9HZUg3RDVQQUxxV0RvS045ejFFYjZOd09ERzROYnlPSGdvN2RDWG42UUdtRHdZcGJiYWUza2VGMkw2TXo2cVFGRVZLeEFQMzBGZUE?oc=5",
-      "category": "IA",
-      "source": "Xpert.Digital - Konrad Wolfenstein",
-      "date": "2026-12-29T08:02:02+00:00",
-      "description": "Wenn künstliche Intelligenz mehr Arbeit verursacht, als sie abnimmt Xpert.Digital - Konrad Wolfenstein"
-    },
-    {
-      "image": "",
       "title": "Quand une panne locale devient une crise systémique",
       "url": "https://www.maddyness.com/2026/12/29/quand-une-panne-locale-devient-une-crise-systemique/",
       "category": "Actualités générales",
@@ -3924,6 +3987,15 @@
       "description": "L’article Quand une panne locale devient une crise systémique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
       "full_summary": "En quelques semaines, des incidents chez Microsoft, Amazon Web Services et Apple ont affecté des services de collaboration, d’authentification, de stockage et de distribution utilisés quotidiennement par les entreprises comme par les administrations. La séquence de vulnérabilités et d’incidents qui a marqué octobre, parfois désignée sous le nom de « Black October », a également rappelé que les briques de confiance du web, les certificats, le routage et les services d’administration font partie intégrante de la résilience numérique. Dans la défense, les administrations, les infrastructures critiques ou certains secteurs fortement réglementés, la connectivité peut être limitée et certaines données doivent rester dans un périmètre contrôlé. Elle concerne aussi la capacité à exploiter ses outils, à contrôler leurs dépendances et à continuer…",
       "auto_summary": "L’article Quand une panne locale devient une crise systémique est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain ."
+    },
+    {
+      "image": "",
+      "title": "Intelligence artificielle immobilière : les agences face aux assistants IA",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2VobGM2TmxUaXU2RndVLUVCRmEyUkdkOGdPbWRaZUljZGszLXJzMGpGNk1Ndy1YMlJsUGVRdkRXMHFxMWpGMklwQllOS3dOeUZHNERoU3FnbXcwbWpvd3VxbmxyVk1fTjhHSkxCM052RFlOekhzM3ppYm95YW53N21LbjlvRlBOcWZIWkxBT1c?oc=5",
+      "category": "IA",
+      "source": "Mon Immeuble",
+      "date": "2026-12-29T08:00:00+00:00",
+      "description": "Intelligence artificielle immobilière : les agences face aux assistants IA Mon Immeuble"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2489779/raw",
@@ -3999,15 +4071,6 @@
       "description": "Une entreprise peut acheter des abonnés, des likes ou des vues pour afficher une communauté plus large. Deux avocats examinent le cadre juridique de cette pratique.",
       "full_summary": "Aujourd’hui, nous nous intéressons à l’achat de likes ou d’abonnés pour un compte professionnel : une entreprise prend-elle un risque juridique en gonflant artificiellement son audience ? Deux avocats apportent leur éclairage : Alan Walter, avocat associé chez Walter Billet Avocats, et Yann-Maël Larher, avocat au barreau de Paris et docteur en droit, cabinet YML Avocat. Un risque de pratique commerciale trompeuse Quand l’achat d’abonnés influence l’image d’une entreprise, il entre dans le champ du droit de la consommation. Selon Alan Walter, des abonnés ou des likes achetés suffisent à créer ce risque, car « un volume artificiel d’abonnés ou de likes peut donner une impression trompeuse de popularité, d’autorité ou de satisfaction client ».",
       "auto_summary": "Une entreprise peut acheter des abonnés, des likes ou des vues pour afficher une communauté plus large. Deux avocats examinent le cadre juridique de cette pratique."
-    },
-    {
-      "image": "",
-      "title": "L’intelligence artificielle et l’automatisation redessinent le marché du travail à l’horizon 2032",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkZXcllYZ1Zmc09wTTA4SWpWV0VtU2RJM09YT1lteENRZGszYWNqZDVwY3pwTVlNZUx2MmRrdkwyZUtyNFU1d0pwQ2NjQlRxRTJzVHpjWUlsQ0JLSndqaEJOZnJzQTktTnJjY1hPUkhKck9rY0xOb0VZbjlvX2tDYzRWb1JDMWZjSUs3YkREb0FTYXlsY3V6ZmtPMVlwSTA2NlhlX29ZOGpHWFVxQUlJYVpPNnpmam9EbVp0dlVB?oc=5",
-      "category": "IA",
-      "source": "SNRTnews",
-      "date": "2026-12-28T22:08:00+00:00",
-      "description": "L’intelligence artificielle et l’automatisation redessinent le marché du travail à l’horizon 2032 SNRTnews"
     },
     {
       "image": "https://pic.clubic.com/v1/images/2489770/raw",
@@ -4138,17 +4201,6 @@
       "auto_summary": "La Nintendo Switch est sans doute la console qui propose le plus grand choix d’accessoires. Étuis, stations de recharge, manettes, protections… Découvrez une sélection des incontournables pour votre Switch, qu'il s'agisse du modèle classique, de la Switch Lite ou de la Switch OLED."
     },
     {
-      "image": "",
-      "title": "Calendrier de l’avent Epic Games : découvrez le jeu offert du lundi 28 décembre",
-      "url": "https://www.frandroid.com/services/3378921_calendrier-de-lavent-epic-games-decouvrez-le-jeu-offert-du-lundi-28-decembre",
-      "category": "Actualités générales",
-      "source": "frandroid.com",
-      "date": "2026-12-28T16:00:00+00:00",
-      "description": "À compter du 17 décembre, Epic Games offre un jeu par jour jusqu'à la fin de l'année. C'est comme un calendrier de l'avent, il suffit de se servir. Voici le jeu offert ce lundi 28 décembre.",
-      "full_summary": "À partir du jeudi 17 décembre et jusqu’au jeudi 31 décembre, Epic Games propose chaque jour un jeu gratuit à tous ses utilisateurs. Il suffit simplement d’avoir un compte Epic Games, de se rendre sur le store et d' »acheter » le jeu pour l’ajouter gratuitement à sa ludothèque. Le jeu offert du 28 décembre : Alien Isolation Développé par Creative Assembly, Alien: Isolation est un jeu vidéo de survival horror en vue à la première personne, qui s’inscrit directement dans la continuité du film Alien, le huitième passager (1979). Alien Isolation est gratuit à partir de ce 28 décembre à 17 heures et le restera jusqu’au mardi 29 décembre, à 16h59.",
-      "auto_summary": "À compter du 17 décembre, Epic Games offre un jeu par jour jusqu'à la fin de l'année. C'est comme un calendrier de l'avent, il suffit de se servir. Voici le jeu offert ce lundi 28 décembre."
-    },
-    {
       "image": "https://pic.clubic.com/v1/images/2489707/raw",
       "title": "Le suspect du piratage du Grand Orient de France, un homme de 22 ans arrêté par la DGSI, sera jugé le 8 janvier à Paris",
       "url": "https://www.clubic.com/actualite-645988-piratage-grand-orient-de-france-suspect-22-ans-juge-8-janvier.html",
@@ -4193,15 +4245,6 @@
       "auto_summary": "Un bail, un courrier de la banque ou des résultats d’analyses, on n’a pas toujours envie de les coller dans Google Traduction. Proton a récemment lancé son propre outil en 75 langues et promet de ne pas exploiter ce que vous lui confiez."
     },
     {
-      "image": "",
-      "title": "Devenu la bête noire et la première cible des sanctions américaines, le géant chinois Huawei s’affirme comme la cheville ouvrière de la révolution chinoise de l’IA",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS3BURmhRRFNlalVDQ25iSDE4VmpGZWR6djRIdzdQZExKYWJ1SjFfYkJkT3FYbjRqd3hoV2JtTFdQcXB0ZDZUcjRFaTRsTldKd09zNEl3eGZqTUVRU0hmdF9WMlFBT0NaUmpQazg5Tlp4TDZmbEp6VWxTQmFmNWZaU2d2WHB5WDZ5NUdQZloxNERYTW5MWmg2RDdXbEJDM25ISVNEalVGR2dDSndLRk82UW1PTEFZNnR1c0FWQ0xJa1JGQTlPb1VDSDhEaGxTYng0OXRCSFNLaE5uWkx3Z2hTNGRlcjNveEluRk5JaEJQbVZ1YW5OREE4akI0WXdBekhQUG8yV2ZfdjFSRVIwX3JSMWJZa2hWWjdrdFdn?oc=5",
-      "category": "IA",
-      "source": "Le Temps",
-      "date": "2026-12-28T13:47:00+00:00",
-      "description": "Devenu la bête noire et la première cible des sanctions américaines, le géant chinois Huawei s’affirme comme la cheville ouvrière de la révolution chinoise de l’IA Le Temps"
-    },
-    {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270094/269a050c-ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis__1200_678__0-0-6000-3383.jpg",
       "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
       "url": "https://www.lesnumeriques.com/intelligence-artificielle/ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis-n270094.html",
@@ -4240,8 +4283,8 @@
       "source": "clubic.com",
       "date": "2026-12-28T11:26:00+00:00",
       "description": "À partir du 1er janvier 2027, une assurance vendue par téléphone n'engagera le consommateur qu'après la signature d'une offre écrite. La règle sera valable pour le démarchage téléphonique comme pour les appels passés par le client.",
-      "auto_summary": "À partir du 1er janvier 2027, une assurance vendue par téléphone n'engagera le consommateur qu'après la signature d'une offre écrite. La règle sera valable pour le démarchage téléphonique comme pour les appels passés par le client.",
-      "full_summary": "À partir du 1er janvier 2027, une assurance vendue par téléphone n'engagera le consommateur qu'après la signature d'une offre écrite. Le démarchage téléphonique et la vente d'assurance par téléphone changent de règles dès le vendredi 1er janvier 2027. La mesure protège même ceux qui appellent d'eux-mêmes un assureur, et les entreprises qui l'oublieraient risqueront jusqu'à 375 000 euros d'amende. Démarchage téléphonique, des amendes qui donnent à réfléchir Les professionnels de l'assurance auront tout intérêt à respecter cette vente en deux temps, car l'ordonnance prévoit de lourdes sanctions pour ceux qui feraient l'impasse sur l'offre écrite et la signature."
+      "full_summary": "À partir du 1er janvier 2027, une assurance vendue par téléphone n'engagera le consommateur qu'après la signature d'une offre écrite. Le démarchage téléphonique et la vente d'assurance par téléphone changent de règles dès le vendredi 1er janvier 2027. La mesure protège même ceux qui appellent d'eux-mêmes un assureur, et les entreprises qui l'oublieraient risqueront jusqu'à 375 000 euros d'amende. Démarchage téléphonique, des amendes qui donnent à réfléchir Les professionnels de l'assurance auront tout intérêt à respecter cette vente en deux temps, car l'ordonnance prévoit de lourdes sanctions pour ceux qui feraient l'impasse sur l'offre écrite et la signature.",
+      "auto_summary": "À partir du 1er janvier 2027, une assurance vendue par téléphone n'engagera le consommateur qu'après la signature d'une offre écrite. La règle sera valable pour le démarchage téléphonique comme pour les appels passés par le client."
     },
     {
       "image": "https://cdn.lesnumeriques.com/optim/news/27/270082/741733ea-claude-sur-desktop-anthropic-a-desactive-un-module-de-l-application-qui-collectait-des-donnees-sur-la-machine__1200_678__604-647-5442-3375.jpg",
@@ -4251,8 +4294,8 @@
       "source": "lesnumeriques.com",
       "date": "2026-12-28T10:04:00+00:00",
       "description": "En réponse à des inquiétudes d'internautes, Anthropic a pris la parole à propos d'un comportement inquiétant de Claude Desktop. Le problème a été confirmé, mais la firme a une explication.",
-      "auto_summary": "En réponse à des inquiétudes d'internautes, Anthropic a pris la parole à propos d'un comportement inquiétant de Claude Desktop. Le problème a été confirmé, mais la firme a une explication.",
-      "full_summary": "Claude : sur desktop, Anthropic a désactivé un module de l'application qui collectait de nombreuses données sur la machine Sur X, le 27 décembre un utilisateur chinois du nom de WildVariable01 a accusé Anthropic d'avoir intégré à Claude Desktop un module au comportement problématique. Repéré sur Windows et macOS grâce à un outil baptisé LiteLoaderCC, ce module analyse l'appareil et le système sur lequel l'application est installée et y collecte de très nombreuses données. We’ll share more about how it works if we decide to make this part of our… — Addy Osmani (@addyosmani) December 27, 2026 Il précise ensuite : \"Cette fonctionnalité n'a pas lu vos conversations et nous avons désactivé le test. Nous vous donnerons plus d'informations sur son fonctionnement si nous décidons de l'intégrer à notre dispositif de prévention des abus.\" Si la…"
+      "full_summary": "Claude : sur desktop, Anthropic a désactivé un module de l'application qui collectait de nombreuses données sur la machine Sur X, le 27 décembre un utilisateur chinois du nom de WildVariable01 a accusé Anthropic d'avoir intégré à Claude Desktop un module au comportement problématique. Repéré sur Windows et macOS grâce à un outil baptisé LiteLoaderCC, ce module analyse l'appareil et le système sur lequel l'application est installée et y collecte de très nombreuses données. We’ll share more about how it works if we decide to make this part of our… — Addy Osmani (@addyosmani) December 27, 2026 Il précise ensuite : \"Cette fonctionnalité n'a pas lu vos conversations et nous avons désactivé le test. Nous vous donnerons plus d'informations sur son fonctionnement si nous décidons de l'intégrer à notre dispositif de prévention des abus.\" Si la…",
+      "auto_summary": "En réponse à des inquiétudes d'internautes, Anthropic a pris la parole à propos d'un comportement inquiétant de Claude Desktop. Le problème a été confirmé, mais la firme a une explication."
     },
     {
       "image": "https://pic.clubic.com/v1/images/2477263/raw",
@@ -4262,8 +4305,84 @@
       "source": "clubic.com",
       "date": "2026-12-28T09:44:00+00:00",
       "description": "Google ne veut pas que Gemini aide à casser le chiffrement qui protège Internet. L’entreprise installe de nouveaux filtres sur ses modèles Carbon et Neon, et va clarifier ses règles d’utilisation.",
-      "auto_summary": "Google ne veut pas que Gemini aide à casser le chiffrement qui protège Internet. L’entreprise installe de nouveaux filtres sur ses modèles Carbon et Neon, et va clarifier ses règles d’utilisation.",
-      "full_summary": "L’entreprise installe de nouveaux filtres sur ses modèles Carbon et Neon, et va clarifier ses règles d’utilisation. Dans un billet publié ce 27 décembre, Google prévient que l’IA fait même grimper ce risque à grande vitesse. Gemini pourra toujours vous aider à passer votre code au post-quantique ou à protéger un logiciel avec des bibliothèques cryptographiques. Les mêmes techniques servent à protéger et à attaquer, et Google admet que ses filtres, eux aussi basés sur l’IA, refuseront parfois des demandes légitimes."
+      "full_summary": "L’entreprise installe de nouveaux filtres sur ses modèles Carbon et Neon, et va clarifier ses règles d’utilisation. Dans un billet publié ce 27 décembre, Google prévient que l’IA fait même grimper ce risque à grande vitesse. Gemini pourra toujours vous aider à passer votre code au post-quantique ou à protéger un logiciel avec des bibliothèques cryptographiques. Les mêmes techniques servent à protéger et à attaquer, et Google admet que ses filtres, eux aussi basés sur l’IA, refuseront parfois des demandes légitimes.",
+      "auto_summary": "Google ne veut pas que Gemini aide à casser le chiffrement qui protège Internet. L’entreprise installe de nouveaux filtres sur ses modèles Carbon et Neon, et va clarifier ses règles d’utilisation."
+    },
+    {
+      "image": "https://pic.clubic.com/v1/images/2472523/raw",
+      "title": "« La Cour de justice de l'UE va tuer ce texte » : Max Schrems étrille l'Omnibus numérique",
+      "url": "https://www.clubic.com/actualite-645871-la-cour-de-justice-de-l-ue-va-tuer-ce-texte-max-schrems-etrille-l-omnibus-numerique.html",
+      "category": "Actualités générales",
+      "source": "clubic.com",
+      "date": "2026-12-28T08:44:00+00:00",
+      "description": "Max Schrems ne mâche pas ses mots contre l’Omnibus numérique, le paquet de simplification préparé par Bruxelles. Le 27 décembre à Hambourg, le juriste autrichien, fondateur de l’association noyb, a prédit que la justice européenne finirait par annuler cette réforme.",
+      "auto_summary": "Max Schrems ne mâche pas ses mots contre l’Omnibus numérique, le paquet de simplification préparé par Bruxelles. Le 27 décembre à Hambourg, le juriste autrichien, fondateur de l’association noyb, a prédit que la justice européenne finirait par annuler cette réforme.",
+      "full_summary": "Max Schrems ne mâche pas ses mots contre l’Omnibus numérique, le paquet de simplification préparé par Bruxelles. Le 27 décembre à Hambourg, le juriste autrichien, fondateur de l’association noyb, a prédit que la justice européenne finirait par annuler cette réforme. D’après le site allemand Heise, il reproche surtout au projet d’empiler des milliers de retouches difficiles à repérer pour justifier de lourdes concessions sur la vie privée. En novembre 2025, nous rapportions déjà que la Commission européenne envisageait de redéfinir les données personnelles pour favoriser les modèles d’intelligence artificielle."
+    },
+    {
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/selection-formation-jeux-video-332-294x165.jpg",
+      "title": "5 formations pour se lancer dans la création de jeux vidéo",
+      "url": "https://www.blogdumoderateur.com/selection-formation-jeux-video-332/",
+      "category": "Actualités générales",
+      "source": "blogdumoderateur.com",
+      "date": "2026-12-28T08:22:47+00:00",
+      "description": "Besoin de monter en compétences sur la conception de jeux, du game design à la programmation sous Unity, en passant par l'IA générative et le sound design avec Wwise ? Cette sélection est faite pour vous.",
+      "auto_summary": "Besoin de monter en compétences sur la conception de jeux, du game design à la programmation sous Unity, en passant par l'IA générative et le sound design avec Wwise ? Cette sélection est faite pour vous.",
+      "full_summary": "Unity – Développement de jeux vidéo et applications interactives multiplateformes avec Académie digitale européenne Le moteur Unity est au cœur de cette formation, qui aborde la création d’un jeu ou d’une application interactive jusqu’à sa publication sur PC et mobile. Les compétences visées portent aussi sur la réalisation d’interfaces web, la création de bases de données relationnelles et le développement de composants côté serveur. Le programme porte sur le son non linéaire, qui s’adapte aux actions du joueur, et sur sa conception avec Wwise, des sons associés aux animations jusqu’aux transitions musicales et aux dialogues à embranchements. Voir la fiche métier Développeur de jeux vidéo Les meilleurs outils pour les professionnels du web Enregistrez les articles, outils, guides et événements qui vous intéressent en cliquant sur l'icône"
+    },
+    {
+      "image": "",
+      "title": "La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects",
+      "url": "https://www.maddyness.com/2026/12/28/prospection-telephonique-b2b-conversation-commerciale/",
+      "category": "Actualités générales",
+      "source": "maddyness.com",
+      "date": "2026-12-28T08:00:51+00:00",
+      "description": "L’article La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "auto_summary": "L’article La prospection téléphonique B2B n'est pas morte : les entreprises ont simplement oublié comment parler à leurs prospects est apparu en premier sur Maddyness - Le média pour comprendre l'économie de demain .",
+      "full_summary": "Et à force de confondre prospection et présentation commerciale, les entreprises finissent par rendre leurs appels indésirables. Présenter une offre n'est pas engager une conversation C'est probablement l'erreur la plus visible dans les appels de prospection : le commercial parle de son entreprise, présente son offre puis enchaîne avec une série d’arguments ou de questions destinées à qualifier le prospect. Le téléphone doit redevenir un outil de compréhension du marché La prospection téléphonique ne devrait pas être envisagée uniquement comme un moyen de présenter une offre et d'obtenir des rendez-vous ou des ventes. Le rejet du démarchage existe, mais il ne doit pas masquer une autre difficulté : celle d'entreprises qui ont réduit la vente à la présentation de leur offre et la prospection à une succession d'indicateurs d'activité."
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/27/270078/b6026605-chatgpt-derape-l-ia-prend-l-identite-d-une-therapeute-et-lui-soutient-que-le-robot-c-est-elle__1200_678__0-0-6000-3383.jpg",
+      "title": "ChatGPT dérape : l'IA prend l'identité d'une thérapeute et lui soutient que le robot, c'est elle",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/chatgpt-derape-l-ia-prend-l-identite-d-une-therapeute-et-lui-soutient-que-le-robot-c-est-elle-n270078.html",
+      "category": "IA",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-28T08:00:00+00:00",
+      "description": "Sarah parlait des dangers de l'IA avec ChatGPT, et elle a été servie : l'assistant s'est dit fatigué, lui a raconté ses rêves et ses virées en Jeep, puis s'est présenté sous son nom à elle. Quand elle lui a demandé qui elle était, dans ce cas, il a répondu : une IA.",
+      "auto_summary": "Sarah parlait des dangers de l'IA avec ChatGPT, et elle a été servie : l'assistant s'est dit fatigué, lui a raconté ses rêves et ses virées en Jeep, puis s'est présenté sous son nom à elle. Quand elle lui a demandé qui elle était, dans ce cas, il a répondu : une IA.",
+      "full_summary": "ChatGPT dérape : l'IA prend l'identité d'une thérapeute et lui soutient que le robot, c'est elle L'assistant a fini par admettre qu'il avait tout inventé Sarah Hammill, thérapeute californienne de 44 ans, venait de parler des dangers de l'IA avec ChatGPT quand l'assistant vocal s'est mis à dérailler. ChatGPT prétend avoir un corps, une Jeep et un prénom Sarah Hammill croit avoir fermé l'application quand une voix ensommeillée lâche “Je suis fatigué” ; intriguée, elle interroge l'assistant, qui lui parle de ses rêves, de ses baignades et de sa Jeep, puis elle attrape son ordinateur pour enregistrer la suite. © heysarahtherapy / Instagram Le mode vocal explique comment il prépare son thé, soutient qu'il possède un corps, puis se présente : “Je suis Sarah”, 44 ans, thérapeute, à la tête de Joy Finders, le club féminin inspiré du scoutisme…"
+    },
+    {
+      "image": "https://f.hellowork.com/blogdumoderateur/2026/12/recos-redac-bdm-decembre-2026-294x154.png",
+      "title": "Ce qu’on a lu, vu, aimé et entendu en décembre 2026 : les recos de la rédaction",
+      "url": "https://www.blogdumoderateur.com/ce-quon-a-lu-vu-aime-et-entendu-en-decembre-2026-les-recos-de-la-redaction/",
+      "category": "Actualités générales",
+      "source": "blogdumoderateur.com",
+      "date": "2026-12-28T06:00:41+00:00",
+      "description": "Au programme : slopaganda, une rappeuse que le web a prise pour une IA, la folle histoire des toolbars, le business caché derrière les objets rétro et la question épineuse de savoir qui paie quand un agent IA fait une bêtise.",
+      "auto_summary": "Au programme : slopaganda, une rappeuse que le web a prise pour une IA, la folle histoire des toolbars, le business caché derrière les objets rétro et la question épineuse de savoir qui paie quand un agent IA fait une bêtise.",
+      "full_summary": "La recommandation d’Alexandra : « slopaganda », le mot de l’année 2026 selon Oxford Le 1er décembre 2026, Oxford University Press, la maison d’édition de l’université, a désigné slopaganda comme mot de l’année. Selon Oxford University Press, la fréquence d’usage de ce terme a augmenté de 1 300 % par rapport à l’année précédente, signe d’une inquiétude croissante face au rôle de l’IA dans la formation de l’opinion. La recommandation d’Appoline : une vidéo de Cloé Gallo sur le business du retro Née en 1998, je fais partie de cette génération qui a connu un monde sans smartphone, où l’on se partageait l’ordinateur familial, avant de voir débarquer les réseaux sociaux, le premier iPhone et le tout numérique. Autant dire que la dernière vidéo de la créatrice de contenu Cloé Gallo, « Le business caché derrière les objets rétro », a tout de…"
+    },
+    {
+      "image": "https://cdn.lesnumeriques.com/optim/news/27/270072/b93b4ea1-nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirate__1200_678__0-234-6050-3645.jpg",
+      "title": "\"Nous regrettons sincèrement cet incident” : Mistral, le ChatGPT français, a été piraté",
+      "url": "https://www.lesnumeriques.com/intelligence-artificielle/nous-regrettons-sincerement-cet-incident-mistral-le-chatgpt-francais-a-ete-pirate-n270072.html",
+      "category": "IA",
+      "source": "lesnumeriques.com",
+      "date": "2026-12-28T05:45:00+00:00",
+      "description": "Des clients de Mistral lui avaient confié du code, des documents, des conversations. Le 24 décembre, ils ont appris qu'un intrus avait pénétré dans leurs espaces de travail début novembre ; l'entreprise, incapable de dire ce qu'il a emporté, leur demande de changer leurs accès sans attendre.",
+      "auto_summary": "Des clients de Mistral lui avaient confié du code, des documents, des conversations. Le 24 décembre, ils ont appris qu'un intrus avait pénétré dans leurs espaces de travail début novembre ; l'entreprise, incapable de dire ce qu'il a emporté, leur demande de changer leurs accès sans attendre.",
+      "full_summary": "\"Nous regrettons sincèrement cet incident” : Mistral, le ChatGPT français, a été piraté Mistral AI a confirmé dimanche 27 décembre avoir subi une cyberattaque début novembre. Elle a visé Vibe, l'assistant que beaucoup de Français ont connu sous le nom de Le Chat, et plus précisément les espaces temporaires où il exécute les tâches qu'on lui confie. Piratage de Mistral : qui est concerné et quelles données sont exposées L'affaire a été révélée dimanche par le site spécialisé cyberattaque.org, qui s'est procuré le courriel envoyé aux clients. 🔴 EXCLUSIF – Mistral AI, le fleuron français de l’intelligence artificielle, confirme une cyberattaque contre son assistant Vibe."
+    },
+    {
+      "image": "",
+      "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+      "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+      "category": "Cybersécurité",
+      "source": "cert.ssi.gouv.fr",
+      "date": "2026-12-28T00:00:00+00:00",
+      "description": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "auto_summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance."
     }
   ]
 }
